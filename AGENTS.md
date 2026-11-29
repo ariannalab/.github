@@ -11,6 +11,14 @@ Repository fondativa: https://github.com/ariannalab/.github
 Progetto applicativo: https://github.com/pyragogy/Arianna.ai  
 Sito: https://arianna.pyragogy.org/
 
+## Architettura di riferimento
+
+La collaborazione multi-agente di Arianna Lab segue l'**Arianna Collaborative Agent Architecture (ACAA)** — [docs/architecture/MULTI_AGENT_ARCHITECTURE.md](./docs/architecture/MULTI_AGENT_ARCHITECTURE.md).
+
+ACAA distingue sei componenti: Governance umana, Master Agent Protocol, Master Agent Runtime, Agenti operativi, Shared Workspace (GitHub) e Memoria organizzativa versionata.
+
+Questo documento (AGENTS.md) e i documenti in `agents/` costituiscono l'applicazione operativa del protocollo definito da ACAA.
+
 ## Documenti da leggere all'arrivo
 
 Ogni agente che entra nel workspace deve leggere integralmente questi documenti, nell'ordine indicato:
@@ -25,11 +33,12 @@ Ogni agente che entra nel workspace deve leggere integralmente questi documenti,
 8. `docs/ORGANIZATION_BLUEPRINT.md` — Architettura organizzativa e strategia repository
 9. `docs/WORKING_GROUPS.md` — Mandati dei gruppi di lavoro
 10. `AGENTS.md` (questo documento) — Punto di ingresso per agenti
-11. `agents/MASTER_AGENT.md` — Mandato dell'agente coordinatore
-12. `agents/AGENT_PROTOCOL.md` — Ciclo operativo comune
-13. `agents/AGENT_REGISTRY.md` — Anagrafe degli agenti
-14. `agents/HANDOFF_PROTOCOL.md` — Trasferimento attività tra agenti
-15. `agents/PERMISSIONS.md` — Principio del minimo privilegio
+11. `docs/architecture/MULTI_AGENT_ARCHITECTURE.md` — Architettura generale ACAA
+12. `agents/MASTER_AGENT.md` — Mandato dell'agente coordinatore
+13. `agents/AGENT_PROTOCOL.md` — Ciclo operativo comune
+14. `agents/AGENT_REGISTRY.md` — Anagrafe degli agenti
+15. `agents/HANDOFF_PROTOCOL.md` — Trasferimento attività tra agenti
+16. `agents/PERMISSIONS.md` — Principio del minimo privilegio
 
 Se esiste una versione in italiano e una in inglese, prevale la versione italiana in caso di dubbio. Le eventuali divergenze vanno segnalate come issue.
 

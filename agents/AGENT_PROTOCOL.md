@@ -1,6 +1,8 @@
 # AGENT_PROTOCOL.md — Ciclo operativo comune
 
-Questo protocollo definisce il ciclo operativo che ogni agente AI deve seguire per ogni attività all'interno di Arianna Lab. È indipendente dal framework AI e applicabile a Pi, Codex, Claude Code e qualsiasi agente futuro.
+> Riferimento architetturale: [ACAA — Sezione 5 Ciclo di lavoro e concorrenza](../docs/architecture/MULTI_AGENT_ARCHITECTURE.md#5-ciclo-di-lavoro-e-concorrenza)
+
+Questo protocollo definisce il ciclo operativo che ogni agente AI deve seguire per ogni attività all'interno di Arianna Lab. È indipendente dal framework AI e applicabile a Pi, Codex, Claude Code e qualsiasi agente futuro, in linea con il *Master Agent Protocol* descritto in ACAA.
 
 ## Il ciclo in 9 fasi
 

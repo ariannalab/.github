@@ -1,8 +1,10 @@
 # PERMISSIONS.md — Principio del minimo privilegio
 
+> Riferimento architetturale: [ACAA — Sezione 6 Identità, autorizzazioni e sicurezza](../docs/architecture/MULTI_AGENT_ARCHITECTURE.md#6-identit%C3%A0-autorizzazioni-e-sicurezza)
+
 Questo documento definisce la tassonomia delle autorizzazioni per gli agenti AI all'interno di Arianna Lab.
 
-**La documentazione delle autorizzazioni non sostituisce i controlli tecnici effettivi di GitHub e dell'infrastruttura.**
+**La documentazione delle autorizzazioni non sostituisce i controlli tecnici effettivi di GitHub e dell'infrastruttura.** Un registro Markdown non è un sistema di autenticazione.
 
 Nessun agente deve ottenere accesso a dati sanitari reali per contribuire allo sviluppo pubblico.
 
@@ -80,7 +82,7 @@ Nessun agente deve ottenere accesso a dati sanitari reali per contribuire allo s
 
 | Agente | Permesso attuale | Note |
 |---|---|---|
-| `pi-coordinator-001` | LETTURA, PROPOSTA, SCRITTURA_BRANCH (su `ariannalab/.github`), APERTURA_PR | Candidato. Permessi limitati alla repository fondativa. |
+| `pi-coordinator-001` | LETTURA, PROPOSTA, SCRITTURA_BRANCH (su `ariannalab/.github`), APERTURA_PR | Designato. Permessi limitati alla repository fondativa, senza merge autonomo. |
 
 ## Modifica dei permessi
 

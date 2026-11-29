@@ -1,6 +1,8 @@
 # HANDOFF_PROTOCOL.md — Trasferimento attività tra agenti
 
-Questo protocollo definisce il formato standard per trasferire un'attività da un agente a un altro senza perdita di contesto.
+> Riferimento architetturale: [ACAA — Sezione 5 Handoff](../docs/architecture/MULTI_AGENT_ARCHITECTURE.md#handoff)
+
+Questo protocollo definisce il formato standard per trasferire un'attività da un agente a un altro senza perdita di contesto, in linea con i criteri ACAA. **Nessun handoff trasferisce automaticamente credenziali, privilegi o nuove autorizzazioni.**
 
 ## Quando usare l'handoff
 

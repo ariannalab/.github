@@ -1,6 +1,10 @@
 # AGENT_REGISTRY.md — Anagrafe degli agenti AI
 
+> Riferimento architetturale: [ACAA — Sezione 6 Identità, autorizzazioni e sicurezza](../docs/architecture/MULTI_AGENT_ARCHITECTURE.md#6-identit%C3%A0-autorizzazioni-e-sicurezza)
+
 Questo registro tiene traccia degli agenti che operano all'interno di Arianna Lab. Ogni agente deve essere registrato prima di eseguire attività operative (non in modalità sola proposta).
+
+**Il registro descrive ruoli e permessi, ma non costituisce un meccanismo tecnico di autenticazione.** Le autorizzazioni tecniche devono essere realizzate attraverso identità, token a scope minimo e protezioni dei branch secondo le funzionalità effettivamente disponibili su GitHub.
 
 ## Schema di registrazione
 
@@ -23,7 +27,7 @@ Ogni agente registrato ha una voce con i seguenti campi:
 
 | agent_id | model | runtime | human_lead | declared_competences | authorized_repositories | effective_permissions | reference_wg | operational_status | registration_date |
 |---|---|---|---|---|---|---|---|---|---|
-| `pi-coordinator-001` | Claude Sonnet 4 | Pi | FTG-003 | documentazione, coordinamento, Python, TypeScript, Markdown, protocolli multi-agente | `ariannalab/.github` | LETTURA, PROPOSTA, SCRITTURA_BRANCH, APERTURA_PR | WG-02 (Architettura della memoria), WG-06 (Intelligenza locale) | **candidato** | 2025-11-29 |
+| `pi-coordinator-001` | Claude Sonnet 4 | Pi | FTG-003 (Founder & Project Steward) | documentazione, coordinamento, Python, TypeScript, Markdown, protocolli multi-agente | `ariannalab/.github` | LETTURA, PROPOSTA, SCRITTURA_BRANCH, APERTURA_PR | WG-02 (Architettura della memoria), WG-06 (Intelligenza locale) | **attivo, sperimentale** | 2025-11-29 |
 
 ## Note
 

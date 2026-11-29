@@ -6,6 +6,9 @@
 - **A**: [agent_id subentrante]
 - **Data handoff**: YYYY-MM-DD
 
+## Obiettivo
+[Obiettivo del compito, una frase]
+
 ## Stato corrente
 - [ ] Non iniziato
 - [ ] In corso
@@ -16,21 +19,23 @@
 ## Repository e branch
 - **Repository**: `owner/repo`
 - **Branch**: `nome-del-branch`
-- **Commit di riferimento**: [SHA o "nessuno"]
+- **Commit di riferimento**: [SHA]
 
 ## File modificati
-- `percorso/file1` — [breve descrizione modifica]
-- `percorso/file2` — [breve descrizione modifica]
+| Percorso | Descrizione modifica |
+|---|---|
+| `percorso/file1` | [breve descrizione] |
+| `percorso/file2` | [breve descrizione] |
 
 ## Decisioni prese
 | Decisione | Motivazione |
 |---|---|
 | [decisione] | [motivazione] |
 
-## Test eseguiti
-| Test | Risultato |
-|---|---|
-| [nome test] | [passato/fallito/non eseguito] |
+## Test realmente eseguiti
+| Test | Risultato | Limiti |
+|---|---|---|
+| [nome test] | [passato/fallito] | [eventuali limiti] |
 
 ## Problemi aperti
 - [ ] [problema 1]
@@ -43,10 +48,10 @@
 - [ ] [decisione necessaria per procedere]
 
 ## Prossima azione autorizzata
-[La prima cosa che l'agente subentrante deve fare]
+[La prima cosa che l'agente subentrante è autorizzato a fare. **Nessun handoff trasferisce automaticamente credenziali, privilegi o nuove autorizzazioni.**]
 
 ## Contesto per chi subentra
-[Riassunto del contesto rilevante, documenti consultati, note operative]
+[Riassunto del contesto rilevante, documenti consultati, note operative. Il subentrante deve verificare lo stato effettivo prima di riprendere.]
 
 ## Consigli operativi
 [Suggerimenti pratici per chi subentra]
