@@ -9,25 +9,15 @@
   <a href="https://github.com/ariannalab/.github/blob/main/MANIFESTO.md"><img src="https://img.shields.io/badge/Ricerca-Aperta-2B7A9C?style=flat-square&labelColor=1A4A5E" alt="Ricerca aperta"></a>
   <a href="https://github.com/ariannalab/.github/blob/main/ROADMAP.md"><img src="https://img.shields.io/badge/Fase-Fondativa-8B5CF6?style=flat-square&labelColor=4C1D95" alt="Fase fondativa"></a>
   <a href="https://github.com/ariannalab/.github/blob/main/SECURITY.md"><img src="https://img.shields.io/badge/Privacy-By%20Design-0EA5E9?style=flat-square&labelColor=0369A1" alt="Privacy by design"></a>
+  <a href="https://pyragogy.org/"><img src="https://img.shields.io/badge/Co--creazione-Umano%E2%80%93AI-6266AF?style=flat-square&labelColor=41457C" alt="Co-creazione umano–AI"></a>
   <a href="https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contribuisci-Welcome-22C55E?style=flat-square&labelColor=166534" alt="Contribuisci — Welcome"></a>
 </p>
 
-<blockquote>
-  <p align="center"><em>La continuità della cura non coincide con la disponibilità dei documenti. Significa poter ricostruire la storia della persona nel tempo e attraverso incontri diversi, preservando contesto, provenienza e incertezza.</em></p>
-  <p align="center">— Manifesto di Arianna Lab</p>
-</blockquote>
+**Arianna Lab** è un laboratorio aperto di ricerca e sviluppo sulla continuità della cura. **Arianna.ai** è il primo prototipo da cui prende avvio il lavoro.
 
----
-
-> **Una precisazione sui nomi:** *Arianna Lab* è il laboratorio di ricerca e sviluppo — l'organizzazione che ospita i gruppi di lavoro, i documenti e le repository. *Arianna.ai* è il prototipo applicativo che stiamo costruendo: il Patient Continuity Layer. Il laboratorio esiste per rispondere alle domande che il prototipo solleva.
-
----
-
-**Tre modi per iniziare subito:**
-
-- **Raccontaci un problema che conosci** → [apri una issue](https://github.com/ariannalab/.github/issues)
-- **Esplora il prototipo** → [arianna.pyragogy.org](https://arianna.pyragogy.org/)
-- **Scopri come contribuire** → [pagina Partecipa](https://arianna.pyragogy.org/partecipa/)
+<p align="center">
+  <a href="https://arianna.pyragogy.org/partecipa/">Partecipa</a> · <a href="https://arianna.pyragogy.org/">Esplora il prototipo</a> · <a href="https://github.com/ariannalab/.github/issues">Contribuisci su GitHub</a> · <a href="https://github.com/ariannalab/.github/blob/main/en/profile.md">English</a>
+</p>
 
 ---
 
@@ -38,8 +28,6 @@ Un esame viene prescritto, prenotato, eseguito e refertato. Il documento è nel 
 Chi ha vissuto un percorso di cura, o ha accompagnato un familiare, conosce bene questo lavoro.
 
 Arianna.ai nasce a Bergamo, nell'ambito di [Pyragogy](https://pyragogy.org/), per capire se la tecnologia possa renderlo un po' più semplice.
-
-*Se anche tu hai vissuto una situazione simile, raccontarcela in una [discussione](https://github.com/ariannalab/.github/issues): ci aiuta a capire meglio il problema.*
 
 ---
 
@@ -60,8 +48,6 @@ Oggi esiste un [prototipo esplorabile](https://arianna.pyragogy.org/) con due vi
   <br><em>Arianna.ai — Le due prospettive della continuità della cura: Assistito e Professionista.</em>
 </p>
 
-*Vuoi vedere come stanno prendendo forma queste idee? [Esplora il prototipo](https://arianna.pyragogy.org/).*
-
 ---
 
 ## Perché un laboratorio
@@ -70,15 +56,11 @@ Lavorando ad Arianna ci siamo accorti che alcune domande vanno ben oltre lo svil
 
 Servono competenze diverse. Per questo nasce **Arianna Lab**, uno spazio di ricerca e sviluppo aperto a chi vuole approfondire questi problemi insieme a noi.
 
-Preferiamo dividere le responsabilità e le domande di ricerca prima di dividere il codice.
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema.svg"
-       alt="Arianna Lab e i sette gruppi di lavoro proposti. Sette nodi numerati da 1 a 7, ciascuno con un colore distinto: 1 Piattaforma Core (verde), 2 Architettura della memoria (blu), 3 Privacy e sicurezza (azzurro), 4 Validazione clinica (viola), 5 Interoperabilità (indaco), 6 Intelligenza locale (ambra), 7 Esperienza umana (rosa)."
+  <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-gruppi.svg"
+       alt="Arianna Lab e i sette gruppi di lavoro proposti, numerati da 1 a 7 come nella tabella seguente."
        width="660" style="max-width: 100%; height: auto;">
 </p>
-
-*Se lavori in uno di questi ambiti e vuoi contribuire, [scrivi una proposta](https://arianna.pyragogy.org/partecipa/).*
 
 ---
 
@@ -88,17 +70,15 @@ La continuità della cura richiede competenze diverse. Proponiamo sette gruppi d
 
 | # | Gruppo | Perché esiste | Su cosa lavorerà | Chi può contribuire |
 |:---:|:---|:---|:---|:---|
-| **1** | **Piattaforma Core** | Per rendere Arianna stabile e modulare. | Evoluzione del prototipo, integrazione delle componenti e test. | Sviluppatori, progettisti software, tester. |
-| **2** | **Architettura della memoria** | Per non perdere il filo della storia sanitaria nel tempo. | Memory Layer, collegamento degli eventi, fonti e incertezza. | Ricercatori, informatici, esperti di gestione della conoscenza. |
-| **3** | **Privacy e sicurezza** | Per dare alla persona il controllo dei propri dati. | Cifratura, accessi, portabilità e de-identificazione. | Esperti di sicurezza, privacy e diritto. |
-| **4** | **Validazione clinica** | Per capire se Arianna aiuta davvero, senza nuovi rischi. | Protocolli di valutazione, utilità, sicurezza e carico di lavoro. | Clinici, ricercatori, metodologi, statistici. |
-| **5** | **Interoperabilità** | Per evitare che Arianna diventi un altro sistema isolato. | Studio del FSE, FHIR e scambio dei dati. | Esperti di informatica sanitaria e integrazione. |
-| **6** | **Intelligenza locale** | Per usare l'AI riducendo la dipendenza dal cloud. | Sperimentazione e confronto di modelli locali su dati sintetici. | Ricercatori AI, sviluppatori ML, esperti di inferenza locale. |
-| **7** | **Esperienza umana** | Per costruire qualcosa che le persone riescano e desiderino usare. | Progettazione partecipata, accessibilità, usabilità e carico di lavoro. | Assistiti, caregiver, professionisti, designer e ricercatori sociali. |
+| <img src="https://img.shields.io/badge/1-C94F55?style=flat-square" alt="1"> | **Piattaforma Core** | Per rendere Arianna stabile e semplice da usare. | Evoluzione del prototipo, integrazione delle componenti e test. | Sviluppatori, progettisti software, tester. |
+| <img src="https://img.shields.io/badge/2-D88B43?style=flat-square" alt="2"> | **Architettura della memoria** | Per non perdere il filo della storia sanitaria nel tempo. | Memory Layer, collegamento degli eventi, fonti e incertezza. | Ricercatori, informatici, esperti di gestione della conoscenza. |
+| <img src="https://img.shields.io/badge/3-C5A12B?style=flat-square" alt="3"> | **Privacy e sicurezza** | Per dare alla persona il controllo dei propri dati. | Cifratura, accessi, portabilità e de-identificazione. | Esperti di sicurezza, privacy e diritto. |
+| <img src="https://img.shields.io/badge/4-469367?style=flat-square" alt="4"> | **Validazione clinica** | Per capire se Arianna aiuta davvero e quali rischi introduce. | Protocolli di valutazione, utilità, sicurezza e carico di lavoro. | Clinici, ricercatori, metodologi, statistici. |
+| <img src="https://img.shields.io/badge/5-4789C2?style=flat-square" alt="5"> | **Interoperabilità** | Per evitare che Arianna diventi un altro sistema isolato. | Studio del Fascicolo sanitario elettronico (FSE), FHIR e scambio dei dati. | Esperti di informatica sanitaria e integrazione. |
+| <img src="https://img.shields.io/badge/6-6266AF?style=flat-square" alt="6"> | **Intelligenza locale** | Per usare l'AI riducendo la dipendenza dal cloud. | Sperimentazione e confronto di modelli locali su dati sintetici. | Ricercatori AI, sviluppatori ML, esperti di inferenza locale. |
+| <img src="https://img.shields.io/badge/7-9760AE?style=flat-square" alt="7"> | **Esperienza umana** | Per costruire qualcosa che le persone riescano e desiderino usare. | Progettazione partecipata, accessibilità, usabilità e carico di lavoro. | Assistiti, caregiver, professionisti, designer e ricercatori sociali. |
 
 I gruppi lavoreranno sullo stesso progetto, non su sette prodotti separati. Vorremmo partire dalla memoria, dalla protezione dei dati e dalla validazione clinica, con il contributo trasversale dell'esperienza umana.
-
-*Se ti riconosci in uno di questi profili, raccontacelo in una [discussione](https://github.com/ariannalab/.github/issues) o dalla [pagina Partecipa](https://arianna.pyragogy.org/partecipa/).*
 
 Approfondisci: [mandati dei gruppi](https://github.com/ariannalab/.github/blob/main/docs/WORKING_GROUPS.md) e [proposta organizzativa](https://github.com/ariannalab/.github/blob/main/docs/ORGANIZATION_BLUEPRINT.md).
 
@@ -112,17 +92,11 @@ Non sappiamo ancora se tutte le soluzioni che stiamo immaginando funzioneranno. 
 
 Se uno strumento fa risparmiare tempo al professionista ma aggiunge un carico ingiustificato alla persona assistita, dovremo ripensarlo.
 
-*Hai un'idea su come rendere la memoria più verificabile o più utile? [Apri una discussione](https://github.com/ariannalab/.github/issues).*
-
 ---
 
 ## Il codice e le repository
 
 Il [codice del prototipo](https://github.com/pyragogy/Arianna.ai) è aperto e resta nella repository originaria. Questa organizzazione ospita per ora i documenti fondativi; i nuovi spazi di lavoro nasceranno quando saranno necessari.
-
-Per chi desidera approfondire: [roadmap](https://github.com/ariannalab/.github/blob/main/ROADMAP.md) · [proposta organizzativa](https://github.com/ariannalab/.github/blob/main/docs/ORGANIZATION_BLUEPRINT.md).
-
-*Se vuoi contribuire al codice, il prototipo è [qui](https://github.com/pyragogy/Arianna.ai).*
 
 ---
 
@@ -130,7 +104,7 @@ Per chi desidera approfondire: [roadmap](https://github.com/ariannalab/.github/b
 
 Non occorre essere programmatori, né conoscere già il progetto. Se hai vissuto un percorso di cura, lavori in ambito sanitario o hai semplicemente un'idea, una domanda o una critica, ci piacerebbe ascoltarti.
 
-Puoi iniziare dalla [pagina Partecipa](https://arianna.pyragogy.org/partecipa/), esplorare il [prototipo](https://arianna.pyragogy.org/) oppure aprire una [discussione nelle issue](https://github.com/ariannalab/.github/issues).
+Raccontaci un problema che conosci nella [pagina Partecipa](https://arianna.pyragogy.org/partecipa/). Se vuoi contribuire alla ricerca o al codice, trovi uno spazio di confronto nelle [issue su GitHub](https://github.com/ariannalab/.github/issues).
 
 **Non inserire dati sanitari reali o informazioni personali negli spazi pubblici.**
 
@@ -140,6 +114,7 @@ Puoi iniziare dalla [pagina Partecipa](https://arianna.pyragogy.org/partecipa/),
 
 <p align="center">
   <a href="https://github.com/ariannalab/.github/blob/main/MANIFESTO.md">Manifesto</a> ·
+  <a href="https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw">Quaderno di ricerca</a> ·
   <a href="https://github.com/ariannalab/.github/blob/main/GOVERNANCE.md">Governance</a> ·
   <a href="https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md">Contribuire</a> ·
   <a href="https://github.com/ariannalab/.github/blob/main/CODE_OF_CONDUCT.md">Codice di condotta</a> ·
