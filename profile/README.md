@@ -1,9 +1,7 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/branding/arianna-lab-banner.png">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/branding/arianna-lab-banner.png">
-    <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/branding/arianna-lab-banner.png" alt="Arianna Lab — Open Health Continuity Lab" width="780" style="max-width: 100%; height: auto;">
-  </picture>
+  <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/branding/arianna-lab-banner.png"
+       alt="Arianna Lab — Open Health Continuity Lab"
+       width="780" style="max-width: 100%; height: auto;">
 </p>
 
 <p align="center">
@@ -11,18 +9,7 @@
   <a href="https://github.com/ariannalab/.github/blob/main/MANIFESTO.md"><img src="https://img.shields.io/badge/Ricerca-Aperta-2B7A9C?style=flat-square&labelColor=1A4A5E" alt="Ricerca aperta"></a>
   <a href="https://github.com/ariannalab/.github/blob/main/ROADMAP.md"><img src="https://img.shields.io/badge/Fase-Fondativa-8B5CF6?style=flat-square&labelColor=4C1D95" alt="Fase fondativa"></a>
   <a href="https://github.com/ariannalab/.github/blob/main/SECURITY.md"><img src="https://img.shields.io/badge/Privacy-By%20Design-0EA5E9?style=flat-square&labelColor=0369A1" alt="Privacy by design"></a>
-  <a href="https://pyragogy.org/"><img src="https://img.shields.io/badge/Co--creazione-Umano%E2%80%93AI-EAB308?style=flat-square&labelColor=854D0E" alt="Co-creazione umano-AI"></a>
-  <br>
-  <a href="https://arianna.pyragogy.org/"><img src="https://img.shields.io/badge/Patient%20Continuity-Layer-EC4899?style=flat-square&labelColor=9D174D" alt="Patient Continuity Layer"></a>
   <a href="https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contribuisci-Welcome-22C55E?style=flat-square&labelColor=166534" alt="Contribuisci — Welcome"></a>
-  <a href="https://github.com/ariannalab/.github/issues"><img src="https://img.shields.io/badge/Discuti-su-GitHub-6B7280?style=flat-square&labelColor=374151" alt="Discuti su GitHub"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/ariannalab/.github/issues">Apri una discussione</a> ·
-  <a href="https://arianna.pyragogy.org/">Esplora il prototipo</a> ·
-  <a href="https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw">Manifesto in preparazione</a> ·
-  <a href="https://github.com/ariannalab/.github/blob/main/en/profile.md">English</a>
 </p>
 
 <blockquote>
@@ -52,7 +39,7 @@ Chi ha vissuto un percorso di cura, o ha accompagnato un familiare, conosce bene
 
 Arianna.ai nasce a Bergamo, nell'ambito di [Pyragogy](https://pyragogy.org/), per capire se la tecnologia possa renderlo un po' più semplice.
 
-*Se anche tu hai vissuto una situazione simile, raccontarcela in una [discussione](https://github.com/ariannalab/.github/issues) ci aiuta a capire meglio il problema.*
+*Se anche tu hai vissuto una situazione simile, raccontarcela in una [discussione](https://github.com/ariannalab/.github/issues): ci aiuta a capire meglio il problema.*
 
 ---
 
@@ -67,11 +54,9 @@ Chiamiamo questa proposta **Patient Continuity Layer**. Non intendiamo sostituir
 Oggi esiste un [prototipo esplorabile](https://arianna.pyragogy.org/) con due viste, una per l'assistito e una per il professionista, e dati inventati. La condivisione tra profili distinti, la tracciabilità degli accessi, la revoca e l'utilità nella pratica clinica sono ancora da verificare.
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/screenshots/Confronto_viste.webp">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/screenshots/Confronto_viste.webp">
-    <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/screenshots/Confronto_viste.webp" alt="Arianna.ai — Le due prospettive della continuità della cura: Assistito e Professionista" width="780" style="max-width: 100%; height: auto;">
-  </picture>
+  <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/screenshots/Confronto_viste.webp"
+       alt="Arianna.ai — Le due prospettive della continuità della cura: Assistito e Professionista"
+       width="780" style="max-width: 100%; height: auto;">
   <br><em>Arianna.ai — Le due prospettive della continuità della cura: Assistito e Professionista.</em>
 </p>
 
@@ -88,7 +73,9 @@ Servono competenze diverse. Per questo nasce **Arianna Lab**, uno spazio di rice
 Preferiamo dividere le responsabilità e le domande di ricerca prima di dividere il codice.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema.svg" alt="Arianna Lab e i sette gruppi di lavoro proposti. Sette nodi numerati da 1 a 7, ciascuno con un colore distinto: Piattaforma Core (verde), Architettura della memoria (blu), Privacy e sicurezza (azzurro), Validazione clinica (viola), Interoperabilità (indaco), Intelligenza locale (ambra), Esperienza umana (rosa)." width="660" style="max-width: 100%; height: auto;">
+  <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema.svg"
+       alt="Arianna Lab e i sette gruppi di lavoro proposti. Sette nodi numerati da 1 a 7, ciascuno con un colore distinto: 1 Piattaforma Core (verde), 2 Architettura della memoria (blu), 3 Privacy e sicurezza (azzurro), 4 Validazione clinica (viola), 5 Interoperabilità (indaco), 6 Intelligenza locale (ambra), 7 Esperienza umana (rosa)."
+       width="660" style="max-width: 100%; height: auto;">
 </p>
 
 *Se lavori in uno di questi ambiti e vuoi contribuire, [scrivi una proposta](https://arianna.pyragogy.org/partecipa/).*
@@ -97,17 +84,17 @@ Preferiamo dividere le responsabilità e le domande di ricerca prima di dividere
 
 ## I gruppi che vogliamo costruire
 
-La continuità della cura richiede competenze diverse. Proponiamo sette gruppi di lavoro, ancora da costituire insieme a chi vorrà partecipare.
+La continuità della cura richiede competenze diverse. Proponiamo sette gruppi di lavoro, ancora da costituire insieme a chi vorrà partecipare. I numeri corrispondono ai nodi del diagramma qui sopra.
 
-| Gruppo | Perché esiste | Su cosa lavorerà | Chi può contribuire |
-|:---|:---|:---|:---|
-| **Piattaforma Core** | Per rendere Arianna stabile e modulare. | Evoluzione del prototipo, integrazione delle componenti e test. | Sviluppatori, progettisti software, tester. |
-| **Architettura della memoria** | Per non perdere il filo della storia sanitaria nel tempo. | Memory Layer, collegamento degli eventi, fonti e incertezza. | Ricercatori, informatici, esperti di gestione della conoscenza. |
-| **Privacy e sicurezza** | Per dare alla persona il controllo dei propri dati. | Cifratura, accessi, portabilità e de-identificazione. | Esperti di sicurezza, privacy e diritto. |
-| **Validazione clinica** | Per capire se Arianna aiuta davvero, senza nuovi rischi. | Protocolli di valutazione, utilità, sicurezza e carico di lavoro. | Clinici, ricercatori, metodologi, statistici. |
-| **Interoperabilità** | Per evitare che Arianna diventi un altro sistema isolato. | Studio del FSE, FHIR e scambio dei dati. | Esperti di informatica sanitaria e integrazione. |
-| **Intelligenza locale** | Per usare l'AI riducendo la dipendenza dal cloud. | Sperimentazione e confronto di modelli locali su dati sintetici. | Ricercatori AI, sviluppatori ML, esperti di inferenza locale. |
-| **Esperienza umana** | Per costruire qualcosa che le persone riescano e desiderino usare. | Progettazione partecipata, accessibilità, usabilità e carico di lavoro. | Assistiti, caregiver, professionisti, designer e ricercatori sociali. |
+| # | Gruppo | Perché esiste | Su cosa lavorerà | Chi può contribuire |
+|:---:|:---|:---|:---|:---|
+| **1** | **Piattaforma Core** | Per rendere Arianna stabile e modulare. | Evoluzione del prototipo, integrazione delle componenti e test. | Sviluppatori, progettisti software, tester. |
+| **2** | **Architettura della memoria** | Per non perdere il filo della storia sanitaria nel tempo. | Memory Layer, collegamento degli eventi, fonti e incertezza. | Ricercatori, informatici, esperti di gestione della conoscenza. |
+| **3** | **Privacy e sicurezza** | Per dare alla persona il controllo dei propri dati. | Cifratura, accessi, portabilità e de-identificazione. | Esperti di sicurezza, privacy e diritto. |
+| **4** | **Validazione clinica** | Per capire se Arianna aiuta davvero, senza nuovi rischi. | Protocolli di valutazione, utilità, sicurezza e carico di lavoro. | Clinici, ricercatori, metodologi, statistici. |
+| **5** | **Interoperabilità** | Per evitare che Arianna diventi un altro sistema isolato. | Studio del FSE, FHIR e scambio dei dati. | Esperti di informatica sanitaria e integrazione. |
+| **6** | **Intelligenza locale** | Per usare l'AI riducendo la dipendenza dal cloud. | Sperimentazione e confronto di modelli locali su dati sintetici. | Ricercatori AI, sviluppatori ML, esperti di inferenza locale. |
+| **7** | **Esperienza umana** | Per costruire qualcosa che le persone riescano e desiderino usare. | Progettazione partecipata, accessibilità, usabilità e carico di lavoro. | Assistiti, caregiver, professionisti, designer e ricercatori sociali. |
 
 I gruppi lavoreranno sullo stesso progetto, non su sette prodotti separati. Vorremmo partire dalla memoria, dalla protezione dei dati e dalla validazione clinica, con il contributo trasversale dell'esperienza umana.
 
@@ -145,7 +132,7 @@ Non occorre essere programmatori, né conoscere già il progetto. Se hai vissuto
 
 Puoi iniziare dalla [pagina Partecipa](https://arianna.pyragogy.org/partecipa/), esplorare il [prototipo](https://arianna.pyragogy.org/) oppure aprire una [discussione nelle issue](https://github.com/ariannalab/.github/issues).
 
-Non inserire dati sanitari reali o informazioni personali negli spazi pubblici.
+**Non inserire dati sanitari reali o informazioni personali negli spazi pubblici.**
 
 ---
 
@@ -157,7 +144,8 @@ Non inserire dati sanitari reali o informazioni personali negli spazi pubblici.
   <a href="https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md">Contribuire</a> ·
   <a href="https://github.com/ariannalab/.github/blob/main/CODE_OF_CONDUCT.md">Codice di condotta</a> ·
   <a href="https://github.com/ariannalab/.github/blob/main/SECURITY.md">Sicurezza</a> ·
-  <a href="https://github.com/ariannalab/.github/blob/main/ROADMAP.md">Roadmap</a>
+  <a href="https://github.com/ariannalab/.github/blob/main/ROADMAP.md">Roadmap</a> ·
+  <a href="https://github.com/ariannalab/.github/blob/main/LICENSE">Licenza</a>
 </p>
 
 ---
