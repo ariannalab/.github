@@ -28,7 +28,7 @@ Ogni agente registrato ha una voce con i seguenti campi:
 | agent_id | model | runtime | human_lead | declared_competences | authorized_repositories | effective_permissions | reference_wg | operational_status | registration_date |
 |---|---|---|---|---|---|---|---|---|---|
 | `pi-coordinator-001` | Claude Sonnet 4 | Pi | FTG-003 (Founder & Project Steward) | documentazione, coordinamento, Python, TypeScript, Markdown, protocolli multi-agente | `ariannalab/.github` | LETTURA, PROPOSTA, SCRITTURA_BRANCH, APERTURA_PR | WG-02 (Architettura della memoria), WG-06 (Intelligenza locale) | **attivo, sperimentale** | 2026-11-29 |
-| `chatgpt-agent-001` | GPT-4o | ChatGPT | FTG-003 (Founder & Project Steward) | progettazione architetturale, revisione documentale, stesura specifiche, analisi requisiti | `ariannalab/.github` | LETTURA, PROPOSTA | WG-02 (Architettura della memoria) | **candidato** | 2026-11-29 |
+| `chatgpt-agent-001` | GPT-6.2 (dichiarato — il modello può cambiare) | ChatGPT | FTG-003 (Founder & Project Steward) | progettazione architetturale, revisione documentale, stesura specifiche, analisi requisiti | `ariannalab/.github` | LETTURA, PROPOSTA | WG-02 (Architettura della memoria) | **candidato** | 2026-11-29 |
 
 ## Note
 

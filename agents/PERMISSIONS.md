@@ -83,7 +83,7 @@ Nessun agente deve ottenere accesso a dati sanitari reali per contribuire allo s
 | Agente | Permesso attuale | Note |
 |---|---|---|
 | `pi-coordinator-001` | LETTURA, PROPOSTA, SCRITTURA_BRANCH (su `ariannalab/.github`), APERTURA_PR | Designato. Permessi limitati alla repository fondativa, senza merge autonomo. |
-| `chatgpt-agent-001` | LETTURA, PROPOSTA | Candidato. Solo proposta e lettura; nessuna scrittura su repository. |
+| `chatgpt-agent-001` | LETTURA, PROPOSTA | Candidato. Modello GPT-6.2 (dichiarato). Solo proposta e lettura; nessuna scrittura su repository. |
 
 ## Mandato umano vs privilegi tecnici
 
