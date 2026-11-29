@@ -32,6 +32,10 @@
 
 ---
 
+> **Una precisazione sui nomi:** *Arianna Lab* è il laboratorio di ricerca e sviluppo — l'organizzazione che ospita i gruppi di lavoro, i documenti e le repository. *Arianna.ai* è il prototipo applicativo che stiamo costruendo: il Patient Continuity Layer. Il laboratorio esiste per rispondere alle domande che il prototipo solleva.
+
+---
+
 ## Tenere il filo della cura
 
 Un esame viene prescritto, prenotato, eseguito e refertato. Il documento è nel fascicolo, ma magari nessuno ne ha ancora parlato con la persona. Alla visita successiva bisogna ritrovare il referto, ricordare le indicazioni ricevute e spiegare da capo il motivo di una domanda.
@@ -87,15 +91,13 @@ Preferiamo dividere le responsabilità e le domande di ricerca prima di dividere
 
 Non sono gruppi già operativi. Li proponiamo come punti di partenza, da definire con le persone interessate a partecipare.
 
-| Gruppo | Su cosa vorremmo lavorare |
-|:---|---|
-| **Piattaforma Core** | Rendere il prototipo più solido e definire come integrare le nuove componenti. |
-| **Architettura della memoria** | Studiare il Memory Layer: come conservare la storia personale, distinguere le fonti e rappresentare ciò che è ancora incerto. |
-| **Privacy e sicurezza** | Proteggere i dati, studiare cifratura, gestione degli accessi e de-identificazione prima dell'elaborazione AI. |
-| **Validazione clinica** | Capire, attraverso prove riproducibili, se Arianna sia utile e sicura e quale lavoro richieda a persone e professionisti. |
-| **Interoperabilità** | Studiare il dialogo con il FSE, gli standard FHIR e gli altri sistemi sanitari. |
-| **Intelligenza locale** | Sperimentare modelli locali e sostituibili, senza affidare loro la custodia della memoria. |
-| **Esperienza umana** | Coinvolgere assistiti, caregiver e professionisti nella progettazione, con attenzione all'accessibilità e al carico di lavoro. |
+> **Piattaforma Core** — Rendere il prototipo più solido e definire come integrare le nuove componenti.
+> **Architettura della memoria** — Studiare il Memory Layer: come conservare la storia personale, distinguere le fonti e rappresentare ciò che è ancora incerto.
+> **Privacy e sicurezza** — Proteggere i dati, studiare cifratura, gestione degli accessi e de-identificazione prima dell'elaborazione AI.
+> **Validazione clinica** — Capire, attraverso prove riproducibili, se Arianna sia utile e sicura e quale lavoro richieda a persone e professionisti.
+> **Interoperabilità** — Studiare il dialogo con il FSE, gli standard FHIR e gli altri sistemi sanitari.
+> **Intelligenza locale** — Sperimentare modelli locali e sostituibili, senza affidare loro la custodia della memoria.
+> **Esperienza umana** — Coinvolgere assistiti, caregiver e professionisti nella progettazione, con attenzione all'accessibilità e al carico di lavoro.
 
 Vorremmo partire dalla memoria, dalla protezione dei dati e dalla validazione clinica. Il gruppo dedicato all'esperienza umana dovrebbe contribuire a tutte le altre attività.
 
@@ -134,6 +136,13 @@ Non occorre essere programmatori. Ci interessa confrontarci con chi vive ogni gi
 
 > *Se qualcosa del progetto non ti convince, raccontaci perché. Se riconosci un problema che conosci bene, possiamo partire da quello.*
 
+| Se sei… | Puoi… |
+| :--- | :--- |
+| **Una persona con esperienza di cura** | Raccontarci un problema che conosci bene nelle [issue](https://github.com/ariannalab/.github/issues). |
+| **Uno sviluppatore** | Esplorare il [prototipo](https://arianna.pyragogy.org/) e leggere la [roadmap](https://github.com/ariannalab/.github/blob/main/ROADMAP.md). |
+| **Un esperto di privacy o sicurezza** | Contribuire al threat model in `arianna-privacy` quando sarà attiva. |
+| **Un clinico o ricercatore** | Leggere la [proposta di validazione](https://github.com/ariannalab/.github/blob/main/docs/WORKING_GROUPS.md) e aprire un tema. |
+
 Puoi intervenire nella [pagina Partecipa](https://arianna.pyragogy.org/partecipa/) oppure proporre un tema nelle [issue GitHub](https://github.com/ariannalab/.github/issues). Per favore, non inserire dati sanitari reali o informazioni personali nelle discussioni pubbliche.
 
 ---
@@ -156,5 +165,7 @@ Puoi intervenire nella [pagina Partecipa](https://arianna.pyragogy.org/partecipa
 <p align="center">Il codice è distribuito con licenza <a href="https://github.com/ariannalab/.github/blob/main/LICENSE">Apache 2.0</a> nel rispetto dei componenti preesistenti, incluso Health Assistant. La licenza del manoscritto resta da definire separatamente.</p>
 
 ---
+
+<p align="center">This profile is also available in <a href="https://github.com/ariannalab/.github/blob/main/en/profile.md">English</a>.</p>
 
 <p align="center"><em>Un progetto nato da <a href="https://pyragogy.org/">Pyragogy.org</a> · Bergamo, Italia</em></p>
