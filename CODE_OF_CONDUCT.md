@@ -1,19 +1,21 @@
-# Code of conduct
+# Codice di condotta
 
-We aim for respectful, evidence-oriented collaboration across disciplines and backgrounds.
+[English](en/CODE_OF_CONDUCT.md)
 
-## Expected behaviour
+Promuoviamo una collaborazione rispettosa, orientata alle evidenze e aperta a discipline ed esperienze differenti.
 
-Critique ideas, not people. Welcome questions and disagreement. Respect boundaries, confidentiality, accessibility and attribution. Distinguish expertise from opinion.
+## Comportamenti attesi
 
-## Unacceptable behaviour
+Criticare le idee, non le persone. Accogliere domande e dissenso. Rispettare confini personali, riservatezza, accessibilità e attribuzione. Distinguere competenza e opinione.
 
-Harassment, discrimination, threats, doxxing, unwanted sexual attention, deliberate misrepresentation, retaliation, and disclosure of personal or clinical information are unacceptable.
+## Comportamenti inaccettabili
 
-## Reporting and enforcement
+Molestie, discriminazioni, minacce, diffusione non autorizzata di informazioni personali, attenzioni sessuali indesiderate, falsificazione intenzionale, ritorsioni e divulgazione di informazioni cliniche o personali.
 
-Contact an organization owner privately through an established private channel. Do not disclose sensitive details in public issues. A dedicated reporting contact and independent escalation route must be established before broad community onboarding.
+## Segnalazione e applicazione
 
-Review reports confidentially on a need-to-know basis, seek impartial review where available, and provide a proportionate response: guidance, warning, temporary restriction or removal. Reporters must not face retaliation. Appeals should be reviewed by a person not involved in the original decision where feasible.
+Contattare privatamente un titolare dell'organizzazione attraverso un canale verificato. Non pubblicare dettagli sensibili nelle issue. Prima dell'apertura a una comunità più ampia devono essere definiti un contatto dedicato e un percorso di escalation indipendente.
 
-This is an initial policy proposal; enforcement capacity is limited during formation.
+Trattare le segnalazioni con riservatezza, limitando l'accesso a chi ne ha necessità. Ricercare una revisione imparziale quando disponibile e adottare misure proporzionate: indicazioni correttive, avvertimento, restrizione temporanea o esclusione. Non sono ammesse ritorsioni. Ove praticabile, il ricorso è esaminato da una persona estranea alla decisione iniziale.
+
+Questa politica è una proposta iniziale; la capacità di applicazione è limitata durante la costituzione.

@@ -1,15 +1,17 @@
-# Working groups
+# Gruppi di lavoro
 
-All groups are proposed; no members or leads are assumed appointed. Each charter must define scope, exclusions, deliverables, interfaces, reviewer and stop criteria.
+[English](../en/docs/WORKING_GROUPS.md)
 
-| Group | Mandate | First deliverable |
+Tutti i gruppi sono proposti; nessuna nomina di membri o responsabili è presunta. Ogni mandato deve definire ambito, esclusioni, risultati attesi, interfacce, revisore e criteri di arresto.
+
+| Gruppo | Mandato | Primo risultato |
 |---|---|---|
-| WG-01 Core Platform | Maintain application and integration contracts | Dependency map |
-| WG-02 Memory Architecture | Longitudinal memory, provenance, uncertainty | Memory specification RFC |
-| WG-03 Privacy & Security | Threat modelling, custody, de-identification | Threat model and synthetic test suite |
-| WG-04 Clinical Validation | Clinical usefulness, safety and workload | Evaluation protocol with qualified review |
-| WG-05 Interoperability | FSE/FHIR and data exchange | Standards and interface inventory |
-| WG-06 Local Intelligence | Model-independent local inference | Reproducible synthetic benchmark |
-| WG-07 Human Experience | Patient, caregiver and clinician usability | Accessibility and usability research plan |
+| WG-01 Piattaforma Core | Applicazione e contratti di integrazione | Mappa delle dipendenze |
+| WG-02 Architettura della memoria | Memoria longitudinale, provenienza, incertezza | RFC di specifica |
+| WG-03 Privacy e sicurezza | Threat model, custodia, de-identificazione | Modello delle minacce e test sintetici |
+| WG-04 Validazione clinica | Utilità, sicurezza e carico di lavoro | Protocollo con revisione qualificata |
+| WG-05 Interoperabilità | FSE/FHIR e scambio di dati | Inventario standard e interfacce |
+| WG-06 Intelligenza locale | Inferenza locale indipendente dal modello | Benchmark sintetico riproducibile |
+| WG-07 Esperienza umana | Usabilità per assistiti, caregiver e clinici | Piano di ricerca su accessibilità e usabilità |
 
-Groups may work independently within their charter, but cross-cutting changes require an RFC. Security and clinical gates cannot be waived by another group. Each group records evidence, dissent, dependencies and open questions. Start with WG-02, WG-03 and WG-04 research spaces; defer operational claims until leads and review capacity exist.
+I gruppi operano autonomamente nei limiti del mandato; le modifiche trasversali richiedono una RFC. Nessun gruppo può derogare ai controlli clinici e di sicurezza. Ogni gruppo registra evidenze, dissenso, dipendenze e questioni aperte. Iniziare dagli spazi di ricerca WG-02, WG-03 e WG-04; non dichiararli operativi prima di avere responsabili e capacità di revisione.

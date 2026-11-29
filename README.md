@@ -1,16 +1,20 @@
-# Arianna Lab — Organization repository
+# Arianna Lab — Documenti fondativi
 
-Foundational documents and community-wide guidelines for Arianna Lab. Version 0.1 — proposed for adoption.
+[Profilo pubblico](profile/README.md) · [English](en/README.md)
 
-| Document | Purpose |
+Questa repository raccoglie principi, regole di collaborazione e architettura organizzativa di [Arianna Lab](https://github.com/ariannalab). Non contiene l'applicazione e non gestisce deployment.
+
+| Documento | Funzione |
 |---|---|
-| [Manifesto](MANIFESTO.md) | Mission and principles |
-| [Governance](GOVERNANCE.md) | Roles and decision-making |
-| [Contributing](CONTRIBUTING.md) | Participation workflow |
-| [Code of conduct](CODE_OF_CONDUCT.md) | Community standards |
-| [Security](SECURITY.md) | Responsible reporting |
-| [Roadmap](ROADMAP.md) | Development stages |
-| [Organization blueprint](docs/ORGANIZATION_BLUEPRINT.md) | Architecture and repository strategy |
-| [Working groups](docs/WORKING_GROUPS.md) | Proposed mandates |
+| [Manifesto](MANIFESTO.md) | Missione e principi |
+| [Governance](GOVERNANCE.md) | Ruoli e decisioni |
+| [Partecipazione](CONTRIBUTING.md) | Come contribuire |
+| [Codice di condotta](CODE_OF_CONDUCT.md) | Regole della comunità |
+| [Sicurezza](SECURITY.md) | Segnalazioni e vincoli |
+| [Roadmap](ROADMAP.md) | Fasi di sviluppo |
+| [Blueprint](docs/ORGANIZATION_BLUEPRINT.md) | Architettura organizzativa |
+| [Gruppi di lavoro](docs/WORKING_GROUPS.md) | Mandati proposti |
 
-The existing Arianna.ai application remains in its original repository. This repository does not deploy software. See [LICENSE](LICENSE).
+L'italiano è la lingua principale; le versioni inglesi favoriscono la collaborazione internazionale. Eventuali divergenze vanno discusse e corrette in entrambe le versioni.
+
+I documenti sono proposte fondative da consolidare con i partecipanti. Il codice attuale rimane in [pyragogy/Arianna.ai](https://github.com/pyragogy/Arianna.ai). Licenza: [Apache 2.0](LICENSE).

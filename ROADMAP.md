@@ -1,17 +1,19 @@
 # Roadmap
 
-Proposed milestones, not delivery commitments.
+[English](en/ROADMAP.md)
 
-| Phase | Work | Exit criteria |
+Traguardi proposti, non impegni di consegna.
+
+| Fase | Attività | Criteri di completamento |
 |---|---|---|
-| 0 Foundation | Profile, governance, policies | Owner review and adoption |
-| 1 Research | Memory, privacy, clinical protocols | Charters, accountable leads or explicit vacancies, RFCs |
-| 2 Mapping | Existing core dependencies and data flows | Reviewed module boundaries and threat model |
-| 3 Prototypes | Memory contracts, de-identification tests | Synthetic fixtures, traceable results and failure tests |
-| 4 Integration | Controlled interfaces | Authorization and regression tests; qualified review |
-| 5 Migration | Evaluate transfer of existing repository | Deployment, credentials, webhooks and rollback verified |
-| 6 Community | Broader onboarding | Reporting channels and delegated responsibilities ready |
+| 0 Fondazione | Profilo, governance, politiche | Revisione e adozione del titolare |
+| 1 Ricerca | Memoria, privacy, protocolli clinici | Mandati, responsabili o ruoli vacanti espliciti, RFC |
+| 2 Mappatura | Dipendenze e flussi dati del core | Confini modulari e threat model revisionati |
+| 3 Prototipi | Contratti memoria, test de-identificazione | Dati sintetici, risultati tracciabili e test di fallimento |
+| 4 Integrazione | Interfacce controllate | Test di autorizzazione e regressione; revisione qualificata |
+| 5 Migrazione | Valutare trasferimento repository esistente | Deployment, credenziali, webhook e rollback verificati |
+| 6 Comunità | Apertura più ampia | Canali di segnalazione e responsabilità delegate definiti |
 
-Initial RFCs: governance adoption; memory taxonomy and provenance; privacy boundary and threat model; clinical evaluation protocol; repository boundaries and migration criteria.
+RFC iniziali: adozione della governance; tassonomia e provenienza della memoria; confine privacy e modello delle minacce; protocollo di valutazione clinica; confini delle repository e criteri di migrazione.
 
-Stop if patient data exposure, unsafe clinical claims, missing qualified review or uncontrolled dependencies are identified. No production migration is authorized by this roadmap.
+Arrestare le attività interessate in caso di esposizione di dati sanitari, affermazioni cliniche non sicure, assenza di revisione qualificata o dipendenze incontrollate. La roadmap non autorizza migrazioni in produzione.

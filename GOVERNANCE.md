@@ -1,27 +1,23 @@
 # Governance
 
-Proposed founding model v0.1; not a legal charter.
+*Modello fondativo proposto v0.1; non costituisce uno statuto giuridico. · [English](en/GOVERNANCE.md)*
 
-## Roles and authority
+## Ruoli e autorità
 
-The organization owner retains administrative responsibility. The founder acts as initial project steward, curating mission and coordination. Working group leads and maintainers are appointed only after explicit acceptance; unfilled roles remain vacant. Contributors retain attribution. AI agents may assist but have no independent decision authority.
+Il titolare dell'organizzazione conserva la responsabilità amministrativa. Il fondatore svolge inizialmente il ruolo di Project Steward, curando missione e coordinamento. Responsabili dei gruppi e maintainer sono nominati solo dopo accettazione esplicita; i ruoli non assegnati restano vacanti. I contributori conservano il riconoscimento del proprio lavoro. Gli agenti AI possono assistere, ma non hanno autorità decisionale autonoma.
 
-## Decisions
+## Decisioni
 
-Routine changes: issue or pull request, scoped maintainer review and recorded rationale. Cross-group changes: RFC with problem, alternatives, risks, dependencies, evaluation and affected groups' review. Security or clinical-risk changes require qualified review before deployment. Where such review is unavailable, the relevant deployment is blocked.
+Le modifiche ordinarie passano attraverso issue o pull request, revisione del maintainer competente e motivazione documentata. Le modifiche trasversali richiedono una RFC con problema, alternative, rischi, dipendenze, valutazione e revisione dei gruppi coinvolti. Le modifiche con rischi clinici o di sicurezza richiedono revisione qualificata prima del deployment; in sua assenza, il deployment interessato è bloccato.
 
-Seek consensus; unresolved decisions are recorded with objections and steward rationale. Conflicts of interest must be disclosed. Recusal and an independent reviewer are required where feasible; unresolved conflicts block sensitive decisions.
+Si ricerca il consenso. Le decisioni controverse riportano obiezioni e motivazione dello steward. I conflitti d'interesse vanno dichiarati; astensione e revisore indipendente sono richiesti quando praticabili. Conflitti irrisolti bloccano le decisioni sensibili.
 
-## Operational rules
+## Regole operative
 
-Use least privilege, individual accounts, 2FA, protected main branches and review gates where supported. Keep public discussion free of personal health information. Review access periodically and revoke it on departure. Emergency containment may precede review, with a subsequent written incident record.
+Applicare il minimo privilegio, account individuali, 2FA, protezione dei branch principali e controlli di revisione ove supportati. Escludere dati sanitari personali dalle discussioni pubbliche. Riesaminare gli accessi periodicamente e revocarli all'uscita dei membri. Il contenimento urgente può precedere la revisione, con successiva registrazione scritta dell'incidente.
 
-During bootstrap, the owner may approve documentation changes when no independent reviewer exists; record this exception. It does not substitute for clinical or security validation.
+Durante la costituzione, il titolare può approvare modifiche documentali senza un revisore indipendente, registrando l'eccezione. Ciò non sostituisce la validazione clinica o di sicurezza.
 
-## Amendments
+## Modifiche alla governance
 
-Propose amendments through an RFC and pull request. Record adoption date and decision. Review governance when new maintainers join.
-
-## Italiano
-
-Il fondatore coordina la visione iniziale; le responsabilità vengono delegate solo con accettazione esplicita. Le decisioni sono documentate, le divergenze preservate e le modifiche ad alto rischio subordinate a revisione competente. Nessun gruppo è dichiarato operativo prima della sua effettiva costituzione.
+Proporre modifiche mediante RFC e pull request, registrando decisione e data di adozione. Riesaminare la governance all'ingresso di nuovi maintainer.

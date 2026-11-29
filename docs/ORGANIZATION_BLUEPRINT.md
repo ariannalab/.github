@@ -1,52 +1,52 @@
-# Organization & Governance Blueprint
+# Blueprint organizzativo e governance
 
-Version 0.1 — founding proposal.
+*Versione 0.1 — proposta fondativa · [English](../en/docs/ORGANIZATION_BLUEPRINT.md)*
 
-## Mission and structure
+## Missione e struttura
 
-Arianna Lab originates from Pyragogy and explores patient-centred health continuity. Separate responsibilities and research questions before separating runtime services.
+Arianna Lab nasce da Pyragogy e studia la continuità della salute centrata sulla persona. Separare responsabilità e domande di ricerca prima di separare i servizi in esecuzione.
 
 ```mermaid
 graph TD
  P[Pyragogy] --> L[Arianna Lab]
- L --> C[Core Platform]
- L --> M[Memory Architecture]
- L --> S[Privacy and Security]
- L --> R[Clinical Research]
- L --> I[Interoperability]
- L --> A[Local Intelligence]
- L --> H[Human Experience]
+ L --> C[Piattaforma Core]
+ L --> M[Architettura della memoria]
+ L --> S[Privacy e sicurezza]
+ L --> R[Ricerca clinica]
+ L --> I[Interoperabilita]
+ L --> A[Intelligenza locale]
+ L --> H[Esperienza umana]
 ```
 
-## Repository strategy
+## Strategia delle repository
 
-| Repository | Scope | Stage |
+| Repository | Ambito | Fase |
 |---|---|---|
-| .github | Foundation | Initial |
-| arianna-memory | Memory tiers and provenance | Proposed next |
-| arianna-privacy | De-identification and security | Proposed next |
-| arianna-research | Protocols and evaluation | Proposed next |
-| arianna-core | Existing application, eventual transfer | Deferred |
-| arianna-vault | Custody and portability | Deferred |
-| arianna-local-ai | Local inference | Deferred |
-| arianna-interoperability | FSE and FHIR research | Deferred |
-| arianna-design | UX and accessibility | Deferred |
-| arianna-infrastructure | Deployment | Deferred |
+| .github | Fondazione | Iniziale |
+| arianna-memory | Tier e provenienza | Proposta successiva |
+| arianna-privacy | De-identificazione e sicurezza | Proposta successiva |
+| arianna-research | Protocolli e valutazione | Proposta successiva |
+| arianna-core | Applicazione esistente, eventuale trasferimento | Differita |
+| arianna-vault | Custodia e portabilità | Differita |
+| arianna-local-ai | Inferenza locale | Differita |
+| arianna-interoperability | Ricerca FSE e FHIR | Differita |
+| arianna-design | UX e accessibilità | Differita |
+| arianna-infrastructure | Deployment | Differita |
 
-Keep the existing application in pyragogy/Arianna.ai until a separate migration decision. Start with a modular monolith; extract services only for demonstrated needs. Define versioned contracts and ownership before integration.
+Mantenere l'applicazione esistente in pyragogy/Arianna.ai fino a decisione separata. Partire da un monolite modulare; estrarre servizi solo per necessità dimostrate. Definire contratti versionati e responsabilità prima dell'integrazione.
 
-## Standard repository structure
+## Struttura standard
 
-README, CHARTER, ROADMAP, CONTRIBUTING, SECURITY, LICENSE, CODEOWNERS when maintainers are assigned, docs/architecture, docs/research, docs/decisions, specifications, prototypes and tests as applicable.
+README, CHARTER, ROADMAP, CONTRIBUTING, SECURITY, LICENSE, CODEOWNERS quando i maintainer saranno assegnati; docs/architecture, docs/research, docs/decisions, specifications, prototypes e tests secondo necessità.
 
-## Research architecture
+## Architettura di ricerca
 
-The proposed memory layer distinguishes source, working, episodic, semantic, reflective and shared memory. Shared memory may be an authorized view rather than a separate store. AI receives minimized, de-identified projections through a mandatory gateway; it must not own the memory. These are hypotheses, not validated implementation claims.
+Il Memory Layer proposto distingue memoria di fonte, di lavoro, episodica, semantica, riflessiva e condivisa. La memoria condivisa può essere una vista autorizzata anziché un deposito separato. L'AI riceve proiezioni minimizzate e de-identificate attraverso un gateway obbligatorio; non è proprietaria della memoria. Sono ipotesi, non implementazioni validate.
 
-## Migration gate
+## Condizioni per la migrazione
 
-Inventory dependencies, upstream licenses, deployment hooks, credentials and access. Establish backup and rollback; test in isolation. Obtain owner approval before changing production.
+Inventariare dipendenze, licenze upstream, hook di deployment, credenziali e accessi. Definire backup e rollback; testare in isolamento. Ottenere l'approvazione del titolare prima di modificare la produzione.
 
-## Open questions
+## Questioni aperte
 
-Group leadership, legal structure, research authorship, clinical review capacity, data governance and funding remain open.
+Responsabili dei gruppi, struttura giuridica, autorialità scientifica, capacità di revisione clinica, governance dei dati e finanziamento.
