@@ -52,6 +52,15 @@ Chiamiamo questa proposta **Patient Continuity Layer**. Non intendiamo sostituir
 
 Oggi esiste un [prototipo esplorabile](https://arianna.pyragogy.org/) con due viste, una per l'assistito e una per il professionista, e dati inventati. La condivisione tra profili distinti, la tracciabilità degli accessi, la revoca e l'utilità nella pratica clinica sono ancora da verificare.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/screenshots/Confronto_viste.webp">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/screenshots/Confronto_viste.webp">
+    <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/screenshots/Confronto_viste.webp" alt="Arianna.ai — Le due prospettive della continuità della cura: Assistito e Professionista" width="780" style="max-width: 100%; height: auto;">
+  </picture>
+  <br><em>Arianna.ai — Le due prospettive della continuità della cura: Assistito e Professionista.</em>
+</p>
+
 Nel [manifesto progettuale in preparazione](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw) raccontiamo più diffusamente da dove nasce il progetto e quali domande restano aperte.
 
 ---
