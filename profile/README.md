@@ -19,9 +19,9 @@
 </p>
 
 <p align="center">
-  <a href="https://arianna.pyragogy.org/">Il progetto</a> ·
+  <a href="https://github.com/ariannalab/.github/issues">Apri una discussione</a> ·
+  <a href="https://arianna.pyragogy.org/">Esplora il prototipo</a> ·
   <a href="https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw">Manifesto in preparazione</a> ·
-  <a href="https://arianna.pyragogy.org/partecipa/">Partecipa</a> ·
   <a href="https://github.com/ariannalab/.github/blob/main/en/profile.md">English</a>
 </p>
 
@@ -36,13 +36,23 @@
 
 ---
 
+**Tre modi per iniziare subito:**
+
+- **Raccontaci un problema che conosci** → [apri una issue](https://github.com/ariannalab/.github/issues)
+- **Esplora il prototipo** → [arianna.pyragogy.org](https://arianna.pyragogy.org/)
+- **Scopri come contribuire** → [pagina Partecipa](https://arianna.pyragogy.org/partecipa/)
+
+---
+
 ## Tenere il filo della cura
 
 Un esame viene prescritto, prenotato, eseguito e refertato. Il documento è nel fascicolo, ma magari nessuno ne ha ancora parlato con la persona. Alla visita successiva bisogna ritrovare il referto, ricordare le indicazioni ricevute e spiegare da capo il motivo di una domanda.
 
 Chi ha vissuto un percorso di cura, o ha accompagnato un familiare, conosce bene questo lavoro.
 
-Arianna.ai nasce a Bergamo, nell'ambito di [Pyragogy](https://pyragogy.org/), proprio per capire se la tecnologia possa renderlo un po' più semplice.
+Arianna.ai nasce a Bergamo, nell'ambito di [Pyragogy](https://pyragogy.org/), per capire se la tecnologia possa renderlo un po' più semplice.
+
+*Se anche tu hai vissuto una situazione simile, raccontarcela in una [discussione](https://github.com/ariannalab/.github/issues) ci aiuta a capire meglio il problema.*
 
 ---
 
@@ -65,7 +75,7 @@ Oggi esiste un [prototipo esplorabile](https://arianna.pyragogy.org/) con due vi
   <br><em>Arianna.ai — Le due prospettive della continuità della cura: Assistito e Professionista.</em>
 </p>
 
-Nel [manifesto progettuale in preparazione](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw) raccontiamo più diffusamente da dove nasce il progetto e quali domande restano aperte.
+*Vuoi vedere come stanno prendendo forma queste idee? [Esplora il prototipo](https://arianna.pyragogy.org/).*
 
 ---
 
@@ -85,6 +95,8 @@ Preferiamo dividere le responsabilità e le domande di ricerca prima di dividere
   </picture>
 </p>
 
+*Se lavori in uno di questi ambiti e vuoi contribuire, [scrivi una proposta](https://arianna.pyragogy.org/partecipa/).*
+
 ---
 
 ## I gruppi che vogliamo costruire
@@ -93,17 +105,19 @@ La continuità della cura richiede competenze diverse. Proponiamo sette gruppi d
 
 | Gruppo | Perché esiste | Su cosa lavorerà | Chi può contribuire |
 |:---|:---|:---|:---|
-| <img src="https://img.shields.io/badge/%20-C94F55?style=flat-square" alt="Rosso" width="20" height="14"> **Piattaforma Core** | Per rendere Arianna stabile e semplice da usare. | Evoluzione del prototipo, integrazione delle componenti e test. | Sviluppatori, progettisti software, tester. |
-| <img src="https://img.shields.io/badge/%20-D88B43?style=flat-square" alt="Arancione" width="20" height="14"> **Architettura della memoria** | Per non perdere il filo della storia sanitaria nel tempo. | Memory Layer, collegamento degli eventi, fonti e incertezza. | Ricercatori, informatici, esperti di gestione della conoscenza. |
-| <img src="https://img.shields.io/badge/%20-C5A12B?style=flat-square" alt="Giallo" width="20" height="14"> **Privacy e sicurezza** | Per dare alla persona il controllo dei propri dati. | Cifratura, accessi, portabilità e de-identificazione. | Esperti di sicurezza, privacy e diritto. |
-| <img src="https://img.shields.io/badge/%20-469367?style=flat-square" alt="Verde" width="20" height="14"> **Validazione clinica** | Per capire se Arianna aiuta davvero, senza introdurre nuovi rischi. | Protocolli di valutazione, utilità, sicurezza e carico di lavoro. | Clinici, ricercatori, metodologi, statistici. |
-| <img src="https://img.shields.io/badge/%20-4789C2?style=flat-square" alt="Blu" width="20" height="14"> **Interoperabilità** | Per evitare che Arianna diventi un altro sistema isolato. | Studio del Fascicolo sanitario elettronico, FHIR e scambio dei dati. | Esperti di informatica sanitaria e integrazione. |
-| <img src="https://img.shields.io/badge/%20-6266AF?style=flat-square" alt="Indaco" width="20" height="14"> **Intelligenza locale** | Per usare l'AI riducendo la dipendenza dal cloud. | Sperimentazione e confronto di modelli locali su dati sintetici. | Ricercatori AI, sviluppatori ML, esperti di inferenza locale. |
-| <img src="https://img.shields.io/badge/%20-9760AE?style=flat-square" alt="Viola" width="20" height="14"> **Esperienza umana** | Per costruire qualcosa che le persone riescano e desiderino usare. | Progettazione partecipata, accessibilità, usabilità e carico di lavoro. | Assistiti, caregiver, professionisti, designer e ricercatori sociali. |
+| **Piattaforma Core** | Per rendere Arianna stabile e modulare. | Evoluzione del prototipo, integrazione delle componenti e test. | Sviluppatori, progettisti software, tester. |
+| **Architettura della memoria** | Per non perdere il filo della storia sanitaria nel tempo. | Memory Layer, collegamento degli eventi, fonti e incertezza. | Ricercatori, informatici, esperti di gestione della conoscenza. |
+| **Privacy e sicurezza** | Per dare alla persona il controllo dei propri dati. | Cifratura, accessi, portabilità e de-identificazione. | Esperti di sicurezza, privacy e diritto. |
+| **Validazione clinica** | Per capire se Arianna aiuta davvero, senza nuovi rischi. | Protocolli di valutazione, utilità, sicurezza e carico di lavoro. | Clinici, ricercatori, metodologi, statistici. |
+| **Interoperabilità** | Per evitare che Arianna diventi un altro sistema isolato. | Studio del FSE, FHIR e scambio dei dati. | Esperti di informatica sanitaria e integrazione. |
+| **Intelligenza locale** | Per usare l'AI riducendo la dipendenza dal cloud. | Sperimentazione e confronto di modelli locali su dati sintetici. | Ricercatori AI, sviluppatori ML, esperti di inferenza locale. |
+| **Esperienza umana** | Per costruire qualcosa che le persone riescano e desiderino usare. | Progettazione partecipata, accessibilità, usabilità e carico di lavoro. | Assistiti, caregiver, professionisti, designer e ricercatori sociali. |
 
 I gruppi lavoreranno sullo stesso progetto, non su sette prodotti separati. Vorremmo partire dalla memoria, dalla protezione dei dati e dalla validazione clinica, con il contributo trasversale dell'esperienza umana.
 
-[Mandati dei gruppi](https://github.com/ariannalab/.github/blob/main/docs/WORKING_GROUPS.md) · [Proposta organizzativa](https://github.com/ariannalab/.github/blob/main/docs/ORGANIZATION_BLUEPRINT.md)
+*Se ti riconosci in uno di questi profili, raccontacelo in una [discussione](https://github.com/ariannalab/.github/issues) o dalla [pagina Partecipa](https://arianna.pyragogy.org/partecipa/).*
+
+Approfondisci: [mandati dei gruppi](https://github.com/ariannalab/.github/blob/main/docs/WORKING_GROUPS.md) e [proposta organizzativa](https://github.com/ariannalab/.github/blob/main/docs/ORGANIZATION_BLUEPRINT.md).
 
 ---
 
@@ -115,6 +129,8 @@ Non sappiamo ancora se tutte le soluzioni che stiamo immaginando funzioneranno. 
 
 Se uno strumento fa risparmiare tempo al professionista ma aggiunge un carico ingiustificato alla persona assistita, dovremo ripensarlo.
 
+*Hai un'idea su come rendere la memoria più verificabile o più utile? [Apri una discussione](https://github.com/ariannalab/.github/issues).*
+
 ---
 
 ## Il codice e le repository
@@ -122,6 +138,8 @@ Se uno strumento fa risparmiare tempo al professionista ma aggiunge un carico in
 Il [codice del prototipo](https://github.com/pyragogy/Arianna.ai) è aperto e resta nella repository originaria. Questa organizzazione ospita per ora i documenti fondativi; i nuovi spazi di lavoro nasceranno quando saranno necessari.
 
 Per chi desidera approfondire: [roadmap](https://github.com/ariannalab/.github/blob/main/ROADMAP.md) · [proposta organizzativa](https://github.com/ariannalab/.github/blob/main/docs/ORGANIZATION_BLUEPRINT.md).
+
+*Se vuoi contribuire al codice, il prototipo è [qui](https://github.com/pyragogy/Arianna.ai).*
 
 ---
 
@@ -149,8 +167,6 @@ Non inserire dati sanitari reali o informazioni personali negli spazi pubblici.
 ---
 
 <p align="center"><strong>Arianna Lab</strong> è un'iniziativa indipendente in fase di costituzione, non un ente giuridico autonomo. Arianna.ai è un prototipo sperimentale, non un servizio sanitario: non è clinicamente validato, non diagnostica e non prescrive. Nello sviluppo pubblico utilizziamo esclusivamente dati sintetici. Le proposte di de-identificazione non garantiscono anonimato o conformità normativa.</p>
-
-<p align="center">Il codice è distribuito con licenza <a href="https://github.com/ariannalab/.github/blob/main/LICENSE">Apache 2.0</a> nel rispetto dei componenti preesistenti, incluso Health Assistant. La licenza del manoscritto resta da definire separatamente.</p>
 
 ---
 
