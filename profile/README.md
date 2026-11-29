@@ -87,77 +87,23 @@ Preferiamo dividere le responsabilità e le domande di ricerca prima di dividere
 
 ---
 
-## I gruppi che vorremmo costituire
+## I gruppi che vogliamo costruire
 
-Immaginiamo una persona che riceve un nuovo referto e vuole prepararsi alla prossima visita. Deve poter conservare il documento, ritrovarlo nel contesto della propria storia, decidere con chi condividerlo e comprenderne il contenuto senza confondere un'interpretazione dell'AI con il parere del medico.
+La continuità della cura richiede competenze diverse. Proponiamo sette gruppi di lavoro, ancora da costituire insieme a chi vorrà partecipare.
 
-Dietro un gesto apparentemente semplice ci sono problemi di natura molto diversa. È da questi problemi che nascono i sette gruppi di lavoro di Arianna Lab.
+| Gruppo | Perché esiste | Su cosa lavorerà | Chi può contribuire |
+|:---|:---|:---|:---|
+| <img src="https://img.shields.io/badge/%20-C94F55?style=flat-square" alt="Rosso" width="20" height="14"> **Piattaforma Core** | Per rendere Arianna stabile e semplice da usare. | Evoluzione del prototipo, integrazione delle componenti e test. | Sviluppatori, progettisti software, tester. |
+| <img src="https://img.shields.io/badge/%20-D88B43?style=flat-square" alt="Arancione" width="20" height="14"> **Architettura della memoria** | Per non perdere il filo della storia sanitaria nel tempo. | Memory Layer, collegamento degli eventi, fonti e incertezza. | Ricercatori, informatici, esperti di gestione della conoscenza. |
+| <img src="https://img.shields.io/badge/%20-C5A12B?style=flat-square" alt="Giallo" width="20" height="14"> **Privacy e sicurezza** | Per dare alla persona il controllo dei propri dati. | Cifratura, accessi, portabilità e de-identificazione. | Esperti di sicurezza, privacy e diritto. |
+| <img src="https://img.shields.io/badge/%20-469367?style=flat-square" alt="Verde" width="20" height="14"> **Validazione clinica** | Per capire se Arianna aiuta davvero, senza introdurre nuovi rischi. | Protocolli di valutazione, utilità, sicurezza e carico di lavoro. | Clinici, ricercatori, metodologi, statistici. |
+| <img src="https://img.shields.io/badge/%20-4789C2?style=flat-square" alt="Blu" width="20" height="14"> **Interoperabilità** | Per evitare che Arianna diventi un altro sistema isolato. | Studio del Fascicolo sanitario elettronico, FHIR e scambio dei dati. | Esperti di informatica sanitaria e integrazione. |
+| <img src="https://img.shields.io/badge/%20-6266AF?style=flat-square" alt="Indaco" width="20" height="14"> **Intelligenza locale** | Per usare l'AI riducendo la dipendenza dal cloud. | Sperimentazione e confronto di modelli locali su dati sintetici. | Ricercatori AI, sviluppatori ML, esperti di inferenza locale. |
+| <img src="https://img.shields.io/badge/%20-9760AE?style=flat-square" alt="Viola" width="20" height="14"> **Esperienza umana** | Per costruire qualcosa che le persone riescano e desiderino usare. | Progettazione partecipata, accessibilità, usabilità e carico di lavoro. | Assistiti, caregiver, professionisti, designer e ricercatori sociali. |
 
-I gruppi sono ancora da costituire: i nomi, le attività e i primi obiettivi sono una base di lavoro da discutere con chi vorrà partecipare.
+I gruppi lavoreranno sullo stesso progetto, non su sette prodotti separati. Vorremmo partire dalla memoria, dalla protezione dei dati e dalla validazione clinica, con il contributo trasversale dell'esperienza umana.
 
-### 1. Sviluppo della piattaforma (Core)
-
-Il prototipo esiste già, ma aggiungere nuove funzionalità non basta. Occorre renderlo affidabile, facile da mantenere e capace di accogliere il lavoro degli altri gruppi senza compromettere ciò che funziona.
-
-Il primo lavoro sarà capire come sono collegate le componenti attuali e dove intervenire. Un esempio concreto è rendere più semplice il percorso che va dal caricamento di un referto alla preparazione di una visita, anche quando qualcosa non va come previsto.
-
-**Con chi vorremmo lavorare:** sviluppatori, progettisti software ed esperti di testing.
-
-### 2. Memoria sanitaria personale
-
-Un referto racconta una parte della storia. Una terapia cambia, un sintomo ricompare, una domanda rimane senza risposta. Come si tengono insieme queste informazioni anche a distanza di anni, senza confondere i documenti originali con i ricordi della persona o le interpretazioni dell'AI?
-
-Vogliamo progettare l'Arianna Memory Layer: una memoria personale che conservi le fonti, la successione degli eventi e le informazioni ancora incerte. Il primo risultato sarà una specifica aperta, da discutere e verificare su casi sintetici.
-
-**Con chi vorremmo lavorare:** ricercatori, informatici ed esperti di rappresentazione della conoscenza e architetture della memoria.
-
-### 3. Privacy e sicurezza
-
-Se una persona raccoglie in Arianna la propria storia sanitaria, deve poter sapere dove sono custoditi i dati, chi può accedervi e che cosa accade quando decide di condividerli.
-
-Studieremo la cifratura, il controllo degli accessi, la portabilità e la de-identificazione dei dati prima di un'eventuale elaborazione AI. Il primo passo sarà individuare le possibili minacce e verificare le protezioni con dati inventati. Non daremo per scontato che rimuovere gli identificativi renda un documento anonimo.
-
-**Con chi vorremmo lavorare:** esperti di sicurezza informatica, crittografia, protezione dei dati e diritto.
-
-### 4. Ricerca e validazione clinica
-
-Una sintesi sanitaria può essere comoda da leggere e tuttavia omettere un'informazione importante. Come facciamo a capire se Arianna aiuta davvero il professionista e la persona assistita?
-
-Vogliamo costruire protocolli di valutazione, confrontare i percorsi con e senza Arianna e misurare utilità, errori, rischi e tempo richiesto. Il primo obiettivo è un protocollo sottoposto a revisione qualificata, non una dichiarazione di efficacia clinica.
-
-**Con chi vorremmo lavorare:** professionisti sanitari, ricercatori, metodologi e statistici.
-
-### 5. Interoperabilità sanitaria
-
-Non ha senso chiedere alla persona di ricopiare informazioni già disponibili altrove. Arianna dovrebbe poter dialogare, dove tecnicamente e giuridicamente possibile, con i sistemi sanitari esistenti.
-
-Partiremo dallo studio del Fascicolo sanitario elettronico, delle cartelle cliniche e degli standard di scambio come FHIR. Vogliamo capire quali informazioni possono essere importate o esportate conservando il significato e la provenienza, senza promettere integrazioni che oggi non esistono.
-
-**Con chi vorremmo lavorare:** esperti di informatica sanitaria, standard e integrazione dei sistemi.
-
-### 6. Intelligenza artificiale locale
-
-Per organizzare una storia sanitaria è davvero necessario inviarla a un servizio AI esterno? Quanto può fare un modello eseguito sul dispositivo della persona?
-
-Vogliamo sperimentare modelli locali e confrontarne qualità, errori, tempi di risposta e risorse necessarie. La memoria sanitaria dovrà rimanere accessibile anche cambiando modello o rinunciando del tutto all'AI. Inizieremo con prove riproducibili su dati sintetici.
-
-**Con chi vorremmo lavorare:** ricercatori AI, sviluppatori di modelli linguistici ed esperti di inferenza locale.
-
-### 7. Esperienza umana
-
-Chi deve gestire una malattia, accompagnare un familiare o lavorare in un ambulatorio non dovrebbe dover imparare un sistema complicato per tenere insieme le informazioni.
-
-Vogliamo coinvolgere queste persone nella progettazione, capire dove incontrano difficoltà e osservare se le soluzioni proposte riducono davvero il lavoro necessario. Questo gruppo contribuirà trasversalmente agli altri sei, a partire da un piano di ricerca sull'usabilità e l'accessibilità.
-
-**Con chi vorremmo lavorare:** assistiti, caregiver, professionisti sanitari, designer e ricercatori delle scienze umane e sociali.
-
-### Un lavoro comune
-
-I sette gruppi non nascono per costruire sette prodotti diversi. Affrontano aspetti differenti dello stesso percorso di cura e dovranno confrontarsi sulle proprie scelte.
-
-Vorremmo iniziare dalla memoria sanitaria, dalla protezione dei dati e dalla validazione clinica, coinvolgendo fin dall'inizio le persone a cui il progetto si rivolge. Non occorre avere già tutte le risposte per partecipare: anche una domanda ben formulata o una critica fondata può cambiare la direzione del lavoro.
-
-Per approfondire: [mandati dei gruppi](https://github.com/ariannalab/.github/blob/main/docs/WORKING_GROUPS.md) · [proposta organizzativa](https://github.com/ariannalab/.github/blob/main/docs/ORGANIZATION_BLUEPRINT.md) · [partecipa alla discussione](https://github.com/ariannalab/.github/issues).
+[Mandati dei gruppi](https://github.com/ariannalab/.github/blob/main/docs/WORKING_GROUPS.md) · [Proposta organizzativa](https://github.com/ariannalab/.github/blob/main/docs/ORGANIZATION_BLUEPRINT.md)
 
 ---
 
@@ -173,33 +119,19 @@ Se uno strumento fa risparmiare tempo al professionista ma aggiunge un carico in
 
 ## Il codice e le repository
 
-Il [codice attuale](https://github.com/pyragogy/Arianna.ai) resta nella repository originaria. Non intendiamo spostarlo o frammentarlo prima di averne valutato le conseguenze.
+Il [codice del prototipo](https://github.com/pyragogy/Arianna.ai) è aperto e resta nella repository originaria. Questa organizzazione ospita per ora i documenti fondativi; i nuovi spazi di lavoro nasceranno quando saranno necessari.
 
-| Repository | Stato e finalità |
-|:---|---|
-| [`.github`](https://github.com/ariannalab/.github) | Attiva: documenti fondativi del laboratorio |
-| `arianna-memory` | Pianificata: memoria longitudinale |
-| `arianna-privacy` | Pianificata: privacy e sicurezza |
-| `arianna-research` | Pianificata: ricerca e validazione |
-
-Le altre componenti previste — piattaforma, vault, intelligenza locale, interoperabilità, design e infrastruttura — sono descritte nella [proposta organizzativa](https://github.com/ariannalab/.github/blob/main/docs/ORGANIZATION_BLUEPRINT.md). Le apriremo quando avranno un mandato e una ragione concreta per esistere.
+Per chi desidera approfondire: [roadmap](https://github.com/ariannalab/.github/blob/main/ROADMAP.md) · [proposta organizzativa](https://github.com/ariannalab/.github/blob/main/docs/ORGANIZATION_BLUEPRINT.md).
 
 ---
 
 ## Il tavolo è aperto
 
-Non occorre essere programmatori. Ci interessa confrontarci con chi vive ogni giorno i percorsi di cura, con chi lavora in ambito sanitario, con chi studia questi problemi e con chi può aiutarci a costruire e verificare le soluzioni.
+Non occorre essere programmatori, né conoscere già il progetto. Se hai vissuto un percorso di cura, lavori in ambito sanitario o hai semplicemente un'idea, una domanda o una critica, ci piacerebbe ascoltarti.
 
-> *Se qualcosa del progetto non ti convince, raccontaci perché. Se riconosci un problema che conosci bene, possiamo partire da quello.*
+Puoi iniziare dalla [pagina Partecipa](https://arianna.pyragogy.org/partecipa/), esplorare il [prototipo](https://arianna.pyragogy.org/) oppure aprire una [discussione nelle issue](https://github.com/ariannalab/.github/issues).
 
-| Se sei… | Puoi… |
-| :--- | :--- |
-| **Una persona con esperienza di cura** | Raccontarci un problema che conosci bene nelle [issue](https://github.com/ariannalab/.github/issues). |
-| **Uno sviluppatore** | Esplorare il [prototipo](https://arianna.pyragogy.org/) e leggere la [roadmap](https://github.com/ariannalab/.github/blob/main/ROADMAP.md). |
-| **Un esperto di privacy o sicurezza** | Contribuire al threat model in `arianna-privacy` quando sarà attiva. |
-| **Un clinico o ricercatore** | Leggere la [proposta di validazione](https://github.com/ariannalab/.github/blob/main/docs/WORKING_GROUPS.md) e aprire un tema. |
-
-Puoi intervenire nella [pagina Partecipa](https://arianna.pyragogy.org/partecipa/) oppure proporre un tema nelle [issue GitHub](https://github.com/ariannalab/.github/issues). Per favore, non inserire dati sanitari reali o informazioni personali nelle discussioni pubbliche.
+Non inserire dati sanitari reali o informazioni personali negli spazi pubblici.
 
 ---
 
