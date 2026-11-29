@@ -65,24 +65,47 @@ Nessun agente deve ottenere accesso a dati sanitari reali per contribuire allo s
 
 ## Tabella riassuntiva
 
-| Permesso | Lettura | Proposta | Scrittura branch | Apertura PR | Merge | Deployment | Infrastruttura | Credenziali | Dati |
+| Permesso | Lettura | Proposta | Scrittura branch | Merge | Deployment | Infrastruttura | Credenziali | Dati |
 |---|---|---|---|---|---|---|---|---|---|
-| Leggere documentazione | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — |
-| Aprire issue | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — |
-| Creare branch | — | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — |
-| Commit su branch dedicati | — | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — |
-| Aprire PR | — | — | — | ✓ | ✓ | ✓ | ✓ | ✓ | — |
-| Fare merge | — | — | — | — | ✓ | ✓ | ✓ | ✓ | — |
-| Deployment | — | — | — | — | — | ✓ | ✓ | ✓ | — |
-| Modifiche infrastrutturali | — | — | — | — | — | — | ✓ | ✓ | — |
-| Gestire credenziali | — | — | — | — | — | — | — | ✓ | — |
-| Accedere a dati reali | — | — | — | — | — | — | — | — | ✓ |
+| Leggere documentazione | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — |
+| Aprire issue | — | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | — |
+| Creare branch | — | — | ✓ | ✓ | ✓ | ✓ | ✓ | — |
+| Commit su branch dedicati | — | — | ✓ | ✓ | ✓ | ✓ | ✓ | — |
+| Aprire PR | — | — | ✓ | ✓ | ✓ | ✓ | ✓ | — |
+| Fare merge | — | — | — | ✓ | ✓ | ✓ | ✓ | — |
+| Deployment | — | — | — | — | ✓ | ✓ | ✓ | — |
+| Modifiche infrastrutturali | — | — | — | — | — | ✓ | ✓ | — |
+| Gestire credenziali | — | — | — | — | — | — | ✓ | — |
+| Accedere a dati reali | — | — | — | — | — | — | — | ✓ |
 
 ## Matrice agenti-permessi
 
 | Agente | Permesso attuale | Note |
 |---|---|---|
 | `pi-coordinator-001` | LETTURA, PROPOSTA, SCRITTURA_BRANCH (su `ariannalab/.github`), APERTURA_PR | Designato. Permessi limitati alla repository fondativa, senza merge autonomo. |
+| `chatgpt-agent-001` | LETTURA, PROPOSTA | Candidato. Solo proposta e lettura; nessuna scrittura su repository. |
+
+## Mandato umano vs privilegi tecnici
+
+Le autorizzazioni descritte in questo documento appartengono a due piani distinti:
+
+1. **Mandato umano**: ciò che l'agente è autorizzato a fare dal responsabile umano (documentato qui e in AGENT_REGISTRY.md).
+2. **Privilegi tecnici**: ciò che l'agente potrebbe tecnicamente fare con le credenziali a sua disposizione (token, SSH, accesso GitHub).
+
+**Un agente che dispone tecnicamente di più privilegi del proprio mandato non deve utilizzarli.**
+
+Esempio: un agente con token con scopo `repo` (privilegio tecnico) ma mandato SCRITTURA_BRANCH non deve effettuare merge, anche se tecnicamente potrebbe.
+
+## Configurazione attuale
+
+L'autenticazione attuale (account FTG-003, SSH, token con scopes `gist`, `read:org`, `repo`) è adeguata per il bootstrap ma non rappresenta il modello definitivo per un ecosistema multi-agente. Una proposta futura dovrà prevedere:
+
+- Identità distinguibili per ogni agente (es. GitHub App o token dedicati per bot).
+- Credenziali con privilegi minimi per ogni agente.
+- Autorizzazioni limitate alle repository pertinenti.
+- Revoca degli accessi indipendente per ogni agente.
+- Tracciabilità delle operazioni per agente.
+- Separazione tra ambiente di sviluppo e produzione.
 
 ## Modifica dei permessi
 

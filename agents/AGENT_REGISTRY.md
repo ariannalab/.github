@@ -27,12 +27,13 @@ Ogni agente registrato ha una voce con i seguenti campi:
 
 | agent_id | model | runtime | human_lead | declared_competences | authorized_repositories | effective_permissions | reference_wg | operational_status | registration_date |
 |---|---|---|---|---|---|---|---|---|---|
-| `pi-coordinator-001` | Claude Sonnet 4 | Pi | FTG-003 (Founder & Project Steward) | documentazione, coordinamento, Python, TypeScript, Markdown, protocolli multi-agente | `ariannalab/.github` | LETTURA, PROPOSTA, SCRITTURA_BRANCH, APERTURA_PR | WG-02 (Architettura della memoria), WG-06 (Intelligenza locale) | **attivo, sperimentale** | 2025-11-29 |
+| `pi-coordinator-001` | Claude Sonnet 4 | Pi | FTG-003 (Founder & Project Steward) | documentazione, coordinamento, Python, TypeScript, Markdown, protocolli multi-agente | `ariannalab/.github` | LETTURA, PROPOSTA, SCRITTURA_BRANCH, APERTURA_PR | WG-02 (Architettura della memoria), WG-06 (Intelligenza locale) | **attivo, sperimentale** | 2026-11-29 |
+| `chatgpt-agent-001` | GPT-4o | ChatGPT | FTG-003 (Founder & Project Steward) | progettazione architetturale, revisione documentale, stesura specifiche, analisi requisiti | `ariannalab/.github` | LETTURA, PROPOSTA | WG-02 (Architettura della memoria) | **candidato** | 2026-11-29 |
 
 ## Note
 
-- **Nessun agente è ancora registrato con stato "attivo"** in attesa di approvazione umana della presente proposta e definizione dei ruoli.
-- La colonna `operational_status` indica "candidato" per gli agenti in attesa di approvazione, "attivo" per quelli autorizzati, "sospeso" per quelli temporaneamente non operativi.
+- La colonna `operational_status` indica "candidato" per gli agenti in attesa di approvazione, "attivo" per quelli autorizzati (con eventuale qualifica come "sperimentale"), "sospeso" per quelli temporaneamente non operativi.
+- Attualmente `pi-coordinator-001` è l'unico agente registrato con stato **attivo, sperimentale**.
 - I permessi elencati devono essere verificati tecnicamente su GitHub (protezione branch, collaboratori, token scope) e non solo dichiarati.
 - **Non inserire segreti, token, credenziali o dettagli infrastrutturali riservati** in questo registro.
 - L'aggiunta di nuovi agenti richiede approvazione del responsabile umano e verifica dei permessi da parte del Master Agent.

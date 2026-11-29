@@ -1,7 +1,7 @@
 # ADR-002: Designazione sperimentale di Pi come primo coordinatore operativo
 
 - **Stato**: Accettata
-- **Data**: 2025-11-29
+- **Data**: 2026-11-29
 - **Riferimenti**: [MASTER_AGENT.md](../../agents/MASTER_AGENT.md), [ACAA Sezione 3.1](../architecture/MULTI_AGENT_ARCHITECTURE.md#31-il-coordinatore), [AGENT_REGISTRY.md](../../agents/AGENT_REGISTRY.md)
 
 ## Contesto

@@ -1,7 +1,7 @@
 # ADR-003: GitHub come memoria organizzativa condivisa
 
 - **Stato**: Accettata
-- **Data**: 2025-11-29
+- **Data**: 2026-11-29
 - **Riferimenti**: [ACAA Sezione 4](../architecture/MULTI_AGENT_ARCHITECTURE.md#4-il-repository-come-memoria-comune), [ORGANIZATION_BLUEPRINT.md](../ORGANIZATION_BLUEPRINT.md)
 
 ## Contesto
