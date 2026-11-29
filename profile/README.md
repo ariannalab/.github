@@ -75,9 +75,9 @@ Preferiamo dividere le responsabilità e le domande di ricerca prima di dividere
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema-v2-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema-v2.svg">
-    <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema-v2.svg" alt="Arianna Lab e i sette gruppi di lavoro proposti" width="780" style="max-width: 100%; height: auto;">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema-v3-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema-v3.svg">
+    <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema-v3.svg" alt="Arianna Lab e i sette gruppi di lavoro proposti" width="780" style="max-width: 100%; height: auto;">
   </picture>
 </p>
 
