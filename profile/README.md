@@ -48,7 +48,7 @@ Servono competenze diverse. Per questo nasce Arianna Lab, uno spazio di ricerca 
 
 Preferiamo dividere le responsabilità e le domande di ricerca prima di dividere il codice.
 
-<p align="center"><img src="https://raw.githubusercontent.com/ariannalab/.github/main/profile/assets/arianna-ecosistema.svg" alt="Arianna Lab e i sette gruppi di lavoro proposti" width="780"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema.svg" alt="Arianna Lab e i sette gruppi di lavoro proposti" width="780"></p>
 
 ## I gruppi che vorremmo costituire
 
