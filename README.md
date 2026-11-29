@@ -4,6 +4,14 @@
 
 Questa repository raccoglie principi, regole di collaborazione e architettura organizzativa di [Arianna Lab](https://github.com/ariannalab). Non contiene l'applicazione e non gestisce deployment.
 
+## Stato del progetto in 3 righe
+
+- **Cosa esiste oggi:** un [prototipo esplorabile](https://arianna.pyragogy.org/) con due viste, assistito e professionista, e dati sintetici; i documenti fondativi del laboratorio.
+- **Cosa è in costruzione:** l'architettura della memoria, i criteri di privacy e sicurezza e i protocolli di validazione clinica.
+- **Prossimo traguardo:** avviare il lavoro dei tre gruppi prioritari e definire le specifiche minime del *Patient Continuity Layer*.
+
+La mappa organizzativa comprende sette gruppi. Le priorità iniziali sono memoria (02), privacy e sicurezza (03) e validazione clinica (04), con il contributo trasversale dell'esperienza umana (07). I gruppi non sono ancora operativi; gli altri saranno attivati quando ci saranno contributori e competenze sufficienti.
+
 | Documento | Funzione |
 |---|---|
 | [Manifesto](MANIFESTO.md) | Missione e principi |
@@ -17,4 +25,4 @@ Questa repository raccoglie principi, regole di collaborazione e architettura or
 
 L'italiano è la lingua principale; le versioni inglesi favoriscono la collaborazione internazionale. Eventuali divergenze vanno discusse e corrette in entrambe le versioni.
 
-I documenti sono proposte fondative da consolidare con i partecipanti. Il codice attuale rimane in [pyragogy/Arianna.ai](https://github.com/pyragogy/Arianna.ai). Licenza: [Apache 2.0](LICENSE).
+I documenti sono proposte fondative da consolidare con i partecipanti. Il codice sorgente del prototipo sperimentale rimane in [pyragogy/Arianna.ai](https://github.com/pyragogy/Arianna.ai); qui trovi governance, coordinamento e riferimenti al [quaderno di ricerca](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw). Licenza: [Apache 2.0](LICENSE).

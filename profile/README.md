@@ -19,6 +19,12 @@
   <a href="https://arianna.pyragogy.org/partecipa/">Partecipa</a> · <a href="https://arianna.pyragogy.org/">Esplora il prototipo</a> · <a href="https://github.com/ariannalab/.github/issues">Contribuisci su GitHub</a> · <a href="https://github.com/ariannalab/.github/blob/main/en/profile.md">English</a>
 </p>
 
+## Stato del progetto in 3 righe
+
+- **Cosa esiste oggi:** un [prototipo esplorabile](https://arianna.pyragogy.org/) con due viste, assistito e professionista, e dati sintetici; i documenti fondativi del laboratorio.
+- **Cosa è in costruzione:** l'architettura della memoria, i criteri di privacy e sicurezza e i protocolli di validazione clinica.
+- **Prossimo traguardo:** avviare il lavoro dei tre gruppi prioritari e definire le specifiche minime del *Patient Continuity Layer*.
+
 ---
 
 ## Tenere il filo della cura
@@ -66,7 +72,7 @@ Servono competenze diverse. Per questo nasce **Arianna Lab**, uno spazio di rice
 
 ## I gruppi che vogliamo costruire
 
-La continuità della cura richiede competenze diverse. Proponiamo sette gruppi di lavoro, ancora da costituire insieme a chi vorrà partecipare. I numeri corrispondono ai nodi del diagramma qui sopra.
+I sette gruppi rappresentano la mappa complessiva del laboratorio. Gli spazi organizzativi su GitHub sono stati creati, ma i gruppi non sono ancora operativi. I numeri corrispondono ai nodi del diagramma.
 
 | # | Gruppo | Perché esiste | Su cosa lavorerà | Chi può contribuire |
 |:---:|:---|:---|:---|:---|
@@ -78,7 +84,7 @@ La continuità della cura richiede competenze diverse. Proponiamo sette gruppi d
 | <img src="https://img.shields.io/badge/6-6266AF?style=flat-square" alt="6"> | **[Intelligenza locale](https://github.com/orgs/ariannalab/teams/local-ai)** | Per usare l'AI riducendo la dipendenza dal cloud. | Sperimentazione e confronto di modelli locali su dati sintetici. | Ricercatori AI, sviluppatori ML, esperti di inferenza locale. |
 | <img src="https://img.shields.io/badge/7-9760AE?style=flat-square" alt="7"> | **[Esperienza umana](https://github.com/orgs/ariannalab/teams/human-experience)** | Per costruire qualcosa che le persone riescano e desiderino usare. | Progettazione partecipata, accessibilità, usabilità e carico di lavoro. | Assistiti, caregiver, professionisti, designer e ricercatori sociali. |
 
-I gruppi lavoreranno sullo stesso progetto, non su sette prodotti separati. Vorremmo partire dalla memoria, dalla protezione dei dati e dalla validazione clinica, con il contributo trasversale dell'esperienza umana.
+**Nella fase iniziale concentreremo il lavoro su tre gruppi:** 2. Architettura della memoria, 3. Privacy e sicurezza e 4. Validazione clinica, con il contributo trasversale del gruppo 7. Esperienza umana. Gli altri gruppi saranno attivati quando ci saranno abbastanza contributori e competenze per sostenere il lavoro e la sua revisione. L'obiettivo rimane comune: non sette prodotti separati.
 
 Approfondisci: [mandati dei gruppi](https://github.com/ariannalab/.github/blob/main/docs/WORKING_GROUPS.md) e [proposta organizzativa](https://github.com/ariannalab/.github/blob/main/docs/ORGANIZATION_BLUEPRINT.md).
 
@@ -96,7 +102,7 @@ Se uno strumento fa risparmiare tempo al professionista ma aggiunge un carico in
 
 ## Il codice e le repository
 
-Il [codice del prototipo](https://github.com/pyragogy/Arianna.ai) è aperto e resta nella repository originaria. Questa organizzazione ospita per ora i documenti fondativi; i nuovi spazi di lavoro nasceranno quando saranno necessari.
+In [Arianna.ai (`pyragogy/Arianna.ai`)](https://github.com/pyragogy/Arianna.ai) trovi il codice sorgente del prototipo sperimentale, comprese le interfacce assistito e professionista. In [`.github`](https://github.com/ariannalab/.github) trovi la governance, i riferimenti al [quaderno di ricerca](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw) e i documenti di coordinamento del laboratorio. Il codice applicativo resta nella repository originaria.
 
 ---
 
