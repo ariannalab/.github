@@ -166,7 +166,11 @@ Non inserire dati sanitari reali o informazioni personali negli spazi pubblici.
 
 ---
 
-<p align="center"><strong>Arianna Lab</strong> è un'iniziativa indipendente in fase di costituzione, non un ente giuridico autonomo. Arianna.ai è un prototipo sperimentale, non un servizio sanitario: non è clinicamente validato, non diagnostica e non prescrive. Nello sviluppo pubblico utilizziamo esclusivamente dati sintetici. Le proposte di de-identificazione non garantiscono anonimato o conformità normativa.</p>
+<p align="center">
+  <strong>Arianna Lab</strong> è un'iniziativa indipendente in fase di costituzione, non un ente giuridico autonomo.<br>
+  <strong>Arianna.ai</strong> è un prototipo sperimentale, non un servizio sanitario: non è clinicamente validato, non diagnostica e non prescrive.<br>
+  <strong>Dati sintetici</strong>: nello sviluppo pubblico non usiamo dati reali; la de-identificazione non garantisce anonimato o conformità normativa.
+</p>
 
 ---
 
