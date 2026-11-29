@@ -1,7 +1,7 @@
 # ADR-005: Separazione tra memoria organizzativa e memoria sanitaria
 
 - **Stato**: Accettata
-- **Data**: 2025-11-29
+- **Data**: 2026-11-29
 - **Riferimenti**: [ACAA Sezione 1](../architecture/MULTI_AGENT_ARCHITECTURE.md#1-perch%C3%A9-una-collaborazione-multi-agente), [MANIFESTO.md](../../MANIFESTO.md), [SECURITY.md](../../SECURITY.md)
 
 ## Contesto

@@ -1,7 +1,7 @@
 # ADR-001: Adozione iniziale dell'architettura ACAA
 
 - **Stato**: Accettata
-- **Data**: 2025-11-29
+- **Data**: 2026-11-29
 - **Riferimenti**: [ACAA v0.1](../architecture/MULTI_AGENT_ARCHITECTURE.md), [Bootstrap 001 PR #2](https://github.com/ariannalab/.github/pull/2)
 
 ## Contesto

@@ -1,7 +1,7 @@
 # ADR-004: Orchestrazione leggera prima dell'automazione
 
 - **Stato**: Accettata
-- **Data**: 2025-11-29
+- **Data**: 2026-11-29
 - **Riferimenti**: [ACAA Sezione 7](../architecture/MULTI_AGENT_ARCHITECTURE.md#7-runtime-e-sostituibilit%C3%A0), [ACAA Sezione 8 Fase 0-3](../architecture/MULTI_AGENT_ARCHITECTURE.md#8-bootstrap-e-validazione)
 
 ## Contesto
