@@ -88,11 +88,7 @@ Servono competenze diverse. Per questo nasce **Arianna Lab**, uno spazio di rice
 Preferiamo dividere le responsabilità e le domande di ricerca prima di dividere il codice.
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema.svg">
-    <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema.svg" alt="Arianna Lab e i sette gruppi di lavoro proposti" width="660" style="max-width: 100%; height: auto;">
-  </picture>
+  <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema.svg" alt="Arianna Lab e i sette gruppi di lavoro proposti. Sette nodi numerati da 1 a 7, ciascuno con un colore distinto: Piattaforma Core (verde), Architettura della memoria (blu), Privacy e sicurezza (azzurro), Validazione clinica (viola), Interoperabilità (indaco), Intelligenza locale (ambra), Esperienza umana (rosa)." width="660" style="max-width: 100%; height: auto;">
 </p>
 
 *Se lavori in uno di questi ambiti e vuoi contribuire, [scrivi una proposta](https://arianna.pyragogy.org/partecipa/).*
