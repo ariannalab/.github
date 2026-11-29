@@ -32,7 +32,7 @@ We would like people to be able to collect and organise their health history ove
 
 When needed, they should be able to share what they consider useful with a healthcare professional, without having to reconstruct everything from scratch. Professionals should be able to read a summary and trace it back to its sources, distinguishing documented information from the person's own account.
 
-We call this proposal the **Patient Continuity Layer**. It is not intended to replace electronic health records, clinical records or the relationship with a doctor.
+We call this proposal the **Patient Continuity Layer**. We want to design it from the outset to support interoperability across regional healthcare systems, so that a person's health history can follow them when they move between regions or care settings. The aim is to integrate with Italy's electronic health record (FSE) and existing systems, not replace them. Actual integrations remain to be studied and verified.
 
 An explorable prototype already exists, with patient and healthcare professional views and synthetic data. Sharing between separate profiles, access logging, revocation and usefulness in clinical practice remain to be verified.
 
@@ -65,7 +65,7 @@ The seven groups represent the lab's overall organisational map. Their GitHub sp
 | <img src="https://img.shields.io/badge/2-D88B43?style=flat-square" alt="2"> | **Memory Architecture** | Preserve the thread of a person's health history. | Memory Layer, connections between events, sources and uncertainty. | Researchers, computer scientists, knowledge management specialists. |
 | <img src="https://img.shields.io/badge/3-C5A12B?style=flat-square" alt="3"> | **Privacy and Security** | Give people control over their own data. | Encryption, access controls, portability and de-identification. | Security, privacy and legal specialists. |
 | <img src="https://img.shields.io/badge/4-469367?style=flat-square" alt="4"> | **Clinical Validation** | Find out whether Arianna helps and what risks it introduces. | Evaluation protocols, usefulness, safety and workload. | Clinicians, researchers, methodologists, statisticians. |
-| <img src="https://img.shields.io/badge/5-4789C2?style=flat-square" alt="5"> | **Interoperability** | Avoid creating another isolated system. | Electronic health records, FHIR and data exchange. | Health informatics and integration specialists. |
+| <img src="https://img.shields.io/badge/5-4789C2?style=flat-square" alt="5"> | **Interoperability** | Avoid creating another isolated system. | Electronic health records (FSE), FHIR standards and data exchange across regional healthcare systems. | Health informatics and integration specialists. |
 | <img src="https://img.shields.io/badge/6-6266AF?style=flat-square" alt="6"> | **Local AI** | Use AI while reducing reliance on cloud services. | Testing and comparing local models using synthetic data. | AI researchers, ML developers, local inference specialists. |
 | <img src="https://img.shields.io/badge/7-9760AE?style=flat-square" alt="7"> | **Human Experience** | Build something people can and want to use. | Participatory design, accessibility, usability and workload. | Patients, caregivers, professionals, designers and social researchers. |
 
@@ -87,7 +87,7 @@ If a tool saves a professional time but places an unjustified burden on the pati
 
 ## Code and repositories
 
-[Arianna.ai (`pyragogy/Arianna.ai`)](https://github.com/pyragogy/Arianna.ai) contains the experimental prototype's source code, including the patient and healthcare professional interfaces. [`.github`](https://github.com/ariannalab/.github) contains governance, references to the [research notebook](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw) and the lab's coordination documents. Application code remains in its original repository.
+The experimental prototype's source code is currently held in the private [Arianna.ai (`pyragogy/Arianna.ai`)](https://github.com/pyragogy/Arianna.ai) repository. It will be made available to Arianna Lab members in accordance with the lab's access arrangements. [`.github`](https://github.com/ariannalab/.github) contains governance, references to the [research notebook](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw) and the lab's coordination documents. Application code remains in its original repository.
 
 ---
 

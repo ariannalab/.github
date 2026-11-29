@@ -2,7 +2,7 @@
 
 [Public profile](profile.md) · [Italiano](../README.md)
 
-This repository brings together the principles, collaboration guidelines and organisational architecture of [Arianna Lab](https://github.com/ariannalab). It does not contain the application or manage deployments.
+This repository brings together the principles, collaboration guidelines and organisational architecture of [Arianna Lab](https://github.com/ariannalab). It does not contain the application or manage deployments. The research aims to support interoperability across regional healthcare systems and integration with existing systems, subject to further study and verification.
 
 ## Project status in three lines
 
@@ -25,4 +25,4 @@ The organisational map includes seven working groups. The initial priorities are
 
 Italian is the primary language; English versions support international collaboration. Any discrepancies should be discussed and corrected in both versions.
 
-These documents are foundational proposals to be developed with participants. The experimental prototype's source code remains in [pyragogy/Arianna.ai](https://github.com/pyragogy/Arianna.ai); this repository contains governance, coordination documents and references to the [research notebook](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw). Licence: [Apache 2.0](../LICENSE).
+These documents are foundational proposals to be developed with participants. The experimental prototype's source code remains in the private [pyragogy/Arianna.ai](https://github.com/pyragogy/Arianna.ai) repository and will be made available to lab members in accordance with the lab's access arrangements. This repository contains governance, coordination documents and references to the [research notebook](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw). Licence: [Apache 2.0](../LICENSE).

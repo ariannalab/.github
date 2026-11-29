@@ -2,7 +2,7 @@
 
 [Profilo pubblico](profile/README.md) · [English](en/README.md)
 
-Questa repository raccoglie principi, regole di collaborazione e architettura organizzativa di [Arianna Lab](https://github.com/ariannalab). Non contiene l'applicazione e non gestisce deployment.
+Questa repository raccoglie principi, regole di collaborazione e architettura organizzativa di [Arianna Lab](https://github.com/ariannalab). Non contiene l'applicazione e non gestisce deployment. La ricerca mira a favorire l'interoperabilità tra sistemi sanitari regionali e l'integrazione con quelli esistenti, da studiare e verificare.
 
 ## Stato del progetto in 3 righe
 
@@ -25,4 +25,4 @@ La mappa organizzativa comprende sette gruppi. Le priorità iniziali sono memori
 
 L'italiano è la lingua principale; le versioni inglesi favoriscono la collaborazione internazionale. Eventuali divergenze vanno discusse e corrette in entrambe le versioni.
 
-I documenti sono proposte fondative da consolidare con i partecipanti. Il codice sorgente del prototipo sperimentale rimane in [pyragogy/Arianna.ai](https://github.com/pyragogy/Arianna.ai); qui trovi governance, coordinamento e riferimenti al [quaderno di ricerca](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw). Licenza: [Apache 2.0](LICENSE).
+I documenti sono proposte fondative da consolidare con i partecipanti. Il codice sorgente del prototipo sperimentale rimane nella repository privata [pyragogy/Arianna.ai](https://github.com/pyragogy/Arianna.ai) e sarà messo a disposizione dei membri del laboratorio secondo le modalità di accesso previste. Qui trovi governance, coordinamento e riferimenti al [quaderno di ricerca](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw). Licenza: [Apache 2.0](LICENSE).

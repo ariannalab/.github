@@ -43,7 +43,7 @@ Vorremmo che una persona potesse raccogliere e organizzare la propria storia san
 
 E vorremmo che, quando serve, potesse condividere con il professionista ciò che ritiene utile, senza dover ogni volta ricostruire tutto da capo. Il medico dovrebbe poter leggere una sintesi e risalire alle fonti, distinguendo ciò che è documentato da ciò che la persona racconta.
 
-Chiamiamo questa proposta **Patient Continuity Layer**. Non intendiamo sostituire il Fascicolo sanitario elettronico, le cartelle cliniche o il rapporto con il medico.
+Chiamiamo questa proposta **Patient Continuity Layer**. Vorremmo progettarlo fin dall'inizio per favorire l'interoperabilità tra i sistemi sanitari delle diverse regioni, affinché la storia della persona possa accompagnarla anche quando cambia territorio o struttura di cura. L'obiettivo è integrarsi con il Fascicolo sanitario elettronico e i sistemi esistenti, non sostituirli. Le integrazioni effettive restano da studiare e verificare.
 
 Oggi esiste un [prototipo esplorabile](https://arianna.pyragogy.org/) con due viste, una per l'assistito e una per il professionista, e dati inventati. La condivisione tra profili distinti, la tracciabilità degli accessi, la revoca e l'utilità nella pratica clinica sono ancora da verificare.
 
@@ -80,7 +80,7 @@ I sette gruppi rappresentano la mappa complessiva del laboratorio. Gli spazi org
 | <img src="https://img.shields.io/badge/2-D88B43?style=flat-square" alt="2"> | **[Architettura della memoria](https://github.com/orgs/ariannalab/teams/memory)** | Per non perdere il filo della storia sanitaria nel tempo. | Memory Layer, collegamento degli eventi, fonti e incertezza. | Ricercatori, informatici, esperti di gestione della conoscenza. |
 | <img src="https://img.shields.io/badge/3-C5A12B?style=flat-square" alt="3"> | **[Privacy e sicurezza](https://github.com/orgs/ariannalab/teams/privacy)** | Per dare alla persona il controllo dei propri dati. | Cifratura, accessi, portabilità e de-identificazione. | Esperti di sicurezza, privacy e diritto. |
 | <img src="https://img.shields.io/badge/4-469367?style=flat-square" alt="4"> | **[Validazione clinica](https://github.com/orgs/ariannalab/teams/clinical-research)** | Per capire se Arianna aiuta davvero e quali rischi introduce. | Protocolli di valutazione, utilità, sicurezza e carico di lavoro. | Clinici, ricercatori, metodologi, statistici. |
-| <img src="https://img.shields.io/badge/5-4789C2?style=flat-square" alt="5"> | **[Interoperabilità](https://github.com/orgs/ariannalab/teams/interoperability)** | Per evitare che Arianna diventi un altro sistema isolato. | Studio del Fascicolo sanitario elettronico (FSE), FHIR e scambio dei dati. | Esperti di informatica sanitaria e integrazione. |
+| <img src="https://img.shields.io/badge/5-4789C2?style=flat-square" alt="5"> | **[Interoperabilità](https://github.com/orgs/ariannalab/teams/interoperability)** | Per evitare che Arianna diventi un altro sistema isolato. | Studio del FSE, degli standard FHIR e dello scambio di informazioni tra sistemi sanitari regionali. | Esperti di informatica sanitaria e integrazione. |
 | <img src="https://img.shields.io/badge/6-6266AF?style=flat-square" alt="6"> | **[Intelligenza locale](https://github.com/orgs/ariannalab/teams/local-ai)** | Per usare l'AI riducendo la dipendenza dal cloud. | Sperimentazione e confronto di modelli locali su dati sintetici. | Ricercatori AI, sviluppatori ML, esperti di inferenza locale. |
 | <img src="https://img.shields.io/badge/7-9760AE?style=flat-square" alt="7"> | **[Esperienza umana](https://github.com/orgs/ariannalab/teams/human-experience)** | Per costruire qualcosa che le persone riescano e desiderino usare. | Progettazione partecipata, accessibilità, usabilità e carico di lavoro. | Assistiti, caregiver, professionisti, designer e ricercatori sociali. |
 
@@ -102,7 +102,7 @@ Se uno strumento fa risparmiare tempo al professionista ma aggiunge un carico in
 
 ## Il codice e le repository
 
-In [Arianna.ai (`pyragogy/Arianna.ai`)](https://github.com/pyragogy/Arianna.ai) trovi il codice sorgente del prototipo sperimentale, comprese le interfacce assistito e professionista. In [`.github`](https://github.com/ariannalab/.github) trovi la governance, i riferimenti al [quaderno di ricerca](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw) e i documenti di coordinamento del laboratorio. Il codice applicativo resta nella repository originaria.
+Il codice sorgente del prototipo sperimentale è attualmente custodito nella repository privata [Arianna.ai (`pyragogy/Arianna.ai`)](https://github.com/pyragogy/Arianna.ai). Sarà messo a disposizione dei membri di Arianna Lab secondo le modalità di accesso del laboratorio. In [`.github`](https://github.com/ariannalab/.github) trovi la governance, i riferimenti al [quaderno di ricerca](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw) e i documenti di coordinamento del laboratorio. Il codice applicativo resta nella repository originaria.
 
 ---
 
