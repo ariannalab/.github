@@ -1,4 +1,10 @@
-<h1 align="center">Arianna Lab<br><sub>Open Health Continuity Lab</sub></h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/branding/arianna-lab-banner.png">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/branding/arianna-lab-banner.png">
+    <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/branding/arianna-lab-banner.png" alt="Arianna Lab — Open Health Continuity Lab" width="780" style="max-width: 100%; height: auto;">
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://github.com/ariannalab/.github/blob/main/LICENSE"><img src="https://img.shields.io/badge/Open%20source-Apache%202.0-347D69?style=flat-square" alt="Open source"></a>
