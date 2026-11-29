@@ -1,62 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="940" viewBox="0 0 900 940" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="815" viewBox="0 0 780 815" role="img" aria-labelledby="title desc">
   <title id="title">Arianna Lab: architettura organizzativa proposta</title>
   <desc id="desc">Pyragogy promuove Arianna Lab e il progetto Arianna.ai. Sei gruppi specialistici e un gruppo trasversale dedicato all'esperienza umana.</desc>
-  <style>
-    .bg { fill: transparent; }
-    .box-pyragogy { fill: #e9efed; stroke: #a8bbb3; }
-    .box-lab { fill: #d7eae1; stroke: #568d79; }
-    .box-app { fill: #e7f1eb; stroke: #568d79; }
-    .box-group-a { fill: #eef4f0; stroke: #80a493; }
-    .box-group-b { fill: #dcece3; stroke: #80a493; }
-    .box-cross { fill: #e1edf0; stroke: #779ca8; }
-    .line { stroke: #91aaa0; }
-    .text-dark { fill: #18362f; }
-    .text-mid { fill: #2d5a4a; }
-    @media (prefers-color-scheme: dark) {
-      .box-pyragogy { fill: #2a3d35; stroke: #6b8f80; }
-      .box-lab { fill: #1a3f33; stroke: #67b096; }
-      .box-app { fill: #1e3d34; stroke: #67b096; }
-      .box-group-a { fill: #1f352c; stroke: #6d9482; }
-      .box-group-b { fill: #183d31; stroke: #6d9482; }
-      .box-cross { fill: #1a3640; stroke: #6ba0b0; }
-      .line { stroke: #5f8a7a; }
-      .text-dark { fill: #cde0d9; }
-      .text-mid { fill: #9fc0b2; }
-    }
-  </style>
-  <rect class="bg" x="1" y="1" width="898" height="938" rx="24"/>
-  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" class="text-dark">
-    <g fill="none" class="line" stroke-width="3" stroke-linejoin="round">
-      <path d="M450 97 V126 M450 224 V253 M450 340 V366 H235 V390 M450 366 H665 V390 M450 366 V698 M450 512 H235 V536 M450 512 H665 V536 M450 658 H235 V682 M450 658 H665 V682"/>
+  <rect x="1" y="1" width="778" height="813" rx="20" fill="#f3f7f5"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#18362f">
+    <g fill="none" stroke="#91aaa0" stroke-width="2.5" stroke-linejoin="round">
+      <path d="M390 84 V108 M390 196 V220 M390 296 V318 H204 V340 M390 318 H576 V340 M390 340 V608 M390 446 H204 V468 M390 446 H576 V468 M390 574 H204 V596 M390 574 H576 V596"/>
     </g>
-    <rect x="260" y="30" width="380" height="67" rx="12" class="box-pyragogy"/>
-    <text x="450" y="72" font-size="25" font-weight="600" class="text-dark">Pyragogy.org</text>
-    <rect x="165" y="126" width="570" height="98" rx="15" class="box-lab"/>
-    <text x="450" y="165" font-size="32" font-weight="700" class="text-dark">Arianna Lab</text>
-    <text x="450" y="195" font-size="21" class="text-mid">Open Health Continuity Lab</text>
-    <rect x="165" y="253" width="570" height="87" rx="13" class="box-app"/>
-    <text x="450" y="288" font-size="28" font-weight="700" class="text-dark">Arianna.ai</text>
-    <text x="450" y="318" font-size="20" class="text-mid">Patient Continuity Layer</text>
-    <rect x="40" y="390" width="390" height="106" rx="13" class="box-group-a"/>
-    <text x="235" y="433" font-size="24" font-weight="700" class="text-dark">Piattaforma software</text>
-    <text x="235" y="465" font-size="19" class="text-mid">Applicazione e integrazione</text>
-    <rect x="470" y="390" width="390" height="106" rx="13" class="box-group-b"/>
-    <text x="665" y="433" font-size="24" font-weight="700" class="text-dark">Architettura della memoria</text>
-    <text x="665" y="465" font-size="19" class="text-mid">Storia sanitaria e provenienza</text>
-    <rect x="40" y="536" width="390" height="106" rx="13" class="box-group-b"/>
-    <text x="235" y="579" font-size="24" font-weight="700" class="text-dark">Privacy e sicurezza</text>
-    <text x="235" y="611" font-size="19" class="text-mid">Protezione e de-identificazione</text>
-    <rect x="470" y="536" width="390" height="106" rx="13" class="box-group-b"/>
-    <text x="665" y="579" font-size="24" font-weight="700" class="text-dark">Validazione clinica</text>
-    <text x="665" y="611" font-size="19" class="text-mid">Ricerca e valutazione</text>
-    <rect x="40" y="682" width="390" height="106" rx="13" class="box-group-a"/>
-    <text x="235" y="725" font-size="24" font-weight="700" class="text-dark">Interoperabilità</text>
-    <text x="235" y="757" font-size="19" class="text-mid">Standard e scambio dei dati</text>
-    <rect x="470" y="682" width="390" height="106" rx="13" class="box-group-a"/>
-    <text x="665" y="725" font-size="24" font-weight="700" class="text-dark">Intelligenza artificiale locale</text>
-    <text x="665" y="757" font-size="19" class="text-mid">Modelli e inferenza protetta</text>
-    <rect x="40" y="822" width="820" height="82" rx="13" class="box-cross"/>
-    <text x="450" y="855" font-size="25" font-weight="700" class="text-dark">Esperienza umana</text>
-    <text x="450" y="882" font-size="19" class="text-mid">Gruppo trasversale · Assistiti, caregiver e professionisti</text>
+    <rect x="225" y="26" width="330" height="58" rx="10" fill="#dfe8e4" stroke="#a0b8af"/>
+    <text x="390" y="63" font-size="20" font-weight="600">Pyragogy.org</text>
+    <rect x="140" y="108" width="500" height="88" rx="13" fill="#c8e3d6" stroke="#4a8270" stroke-width="2"/>
+    <text x="390" y="143" font-size="26" font-weight="700">Arianna Lab</text>
+    <text x="390" y="170" font-size="17">Open Health Continuity Lab</text>
+    <rect x="140" y="220" width="500" height="76" rx="11" fill="#d6e8dd" stroke="#4a8270" stroke-width="2"/>
+    <text x="390" y="252" font-size="23" font-weight="700">Arianna.ai</text>
+    <text x="390" y="276" font-size="16">Patient Continuity Layer</text>
+    <rect x="35" y="340" width="338" height="92" rx="11" fill="#e2ece6" stroke="#739f8c" stroke-width="1.5"/>
+    <text x="204" y="378" font-size="20" font-weight="700">Piattaforma software</text>
+    <text x="204" y="405" font-size="15">Applicazione e integrazione</text>
+    <rect x="407" y="340" width="338" height="92" rx="11" fill="#cce0d5" stroke="#739f8c" stroke-width="1.5"/>
+    <text x="576" y="378" font-size="20" font-weight="700">Architettura della memoria</text>
+    <text x="576" y="405" font-size="15">Storia sanitaria e provenienza</text>
+    <rect x="35" y="468" width="338" height="92" rx="11" fill="#cce0d5" stroke="#739f8c" stroke-width="1.5"/>
+    <text x="204" y="506" font-size="20" font-weight="700">Privacy e sicurezza</text>
+    <text x="204" y="533" font-size="15">Protezione e de-identificazione</text>
+    <rect x="407" y="468" width="338" height="92" rx="11" fill="#cce0d5" stroke="#739f8c" stroke-width="1.5"/>
+    <text x="576" y="506" font-size="20" font-weight="700">Validazione clinica</text>
+    <text x="576" y="533" font-size="15">Ricerca e valutazione</text>
+    <rect x="35" y="596" width="338" height="92" rx="11" fill="#e2ece6" stroke="#739f8c" stroke-width="1.5"/>
+    <text x="204" y="634" font-size="20" font-weight="700">Interoperabilità</text>
+    <text x="204" y="661" font-size="15">Standard e scambio dei dati</text>
+    <rect x="407" y="596" width="338" height="92" rx="11" fill="#e2ece6" stroke="#739f8c" stroke-width="1.5"/>
+    <text x="576" y="634" font-size="20" font-weight="700">Intelligenza artificiale locale</text>
+    <text x="576" y="661" font-size="15">Modelli e inferenza protetta</text>
+    <rect x="35" y="714" width="710" height="72" rx="11" fill="#d3e2e8" stroke="#6b95a3" stroke-width="1.5"/>
+    <text x="390" y="743" font-size="21" font-weight="700">Esperienza umana</text>
+    <text x="390" y="766" font-size="15">Gruppo trasversale · Assistiti, caregiver e professionisti</text>
   </g>
 </svg>

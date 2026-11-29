@@ -73,7 +73,13 @@ Servono competenze diverse. Per questo nasce **Arianna Lab**, uno spazio di rice
 
 Preferiamo dividere le responsabilità e le domande di ricerca prima di dividere il codice.
 
-<p align="center"><img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema.svg" alt="Arianna Lab e i sette gruppi di lavoro proposti" width="780"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema.svg">
+    <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema.svg" alt="Arianna Lab e i sette gruppi di lavoro proposti" width="780" style="max-width: 100%; height: auto;">
+  </picture>
+</p>
 
 ---
 
