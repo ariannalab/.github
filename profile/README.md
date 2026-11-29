@@ -75,9 +75,9 @@ Preferiamo dividere le responsabilità e le domande di ricerca prima di dividere
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema.svg">
-    <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema.svg" alt="Arianna Lab e i sette gruppi di lavoro proposti" width="780" style="max-width: 100%; height: auto;">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema-v2-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema-v2.svg">
+    <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-ecosistema-v2.svg" alt="Arianna Lab e i sette gruppi di lavoro proposti" width="780" style="max-width: 100%; height: auto;">
   </picture>
 </p>
 
@@ -89,12 +89,12 @@ Non sono gruppi già operativi. Li proponiamo come punti di partenza, da definir
 
 | Gruppo | Su cosa vorremmo lavorare |
 |:---|---|
-| **Piattaforma software** | Rendere il prototipo più solido e definire come integrare le nuove componenti. |
+| **Piattaforma Core** | Rendere il prototipo più solido e definire come integrare le nuove componenti. |
 | **Architettura della memoria** | Studiare il Memory Layer: come conservare la storia personale, distinguere le fonti e rappresentare ciò che è ancora incerto. |
 | **Privacy e sicurezza** | Proteggere i dati, studiare cifratura, gestione degli accessi e de-identificazione prima dell'elaborazione AI. |
 | **Validazione clinica** | Capire, attraverso prove riproducibili, se Arianna sia utile e sicura e quale lavoro richieda a persone e professionisti. |
 | **Interoperabilità** | Studiare il dialogo con il FSE, gli standard FHIR e gli altri sistemi sanitari. |
-| **Intelligenza artificiale locale** | Sperimentare modelli locali e sostituibili, senza affidare loro la custodia della memoria. |
+| **Intelligenza locale** | Sperimentare modelli locali e sostituibili, senza affidare loro la custodia della memoria. |
 | **Esperienza umana** | Coinvolgere assistiti, caregiver e professionisti nella progettazione, con attenzione all'accessibilità e al carico di lavoro. |
 
 Vorremmo partire dalla memoria, dalla protezione dei dati e dalla validazione clinica. Il gruppo dedicato all'esperienza umana dovrebbe contribuire a tutte le altre attività.
