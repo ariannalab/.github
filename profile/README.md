@@ -1,100 +1,125 @@
-# Arianna Lab
+# Arianna Lab — Open Health Continuity Lab
 
-### Tenere il filo della cura
+**Iniziativa aperta e collaborativa di ricerca e sviluppo per la continuità della cura centrata sulla persona.**
 
-**Laboratorio aperto di ricerca e sviluppo per la continuità della salute e della cura.**
+*Tenere il filo della cura.*
 
-[Esplora Arianna.ai](https://arianna.pyragogy.org/) · [Manifesto progettuale in preparazione](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw) · [Partecipa](https://arianna.pyragogy.org/partecipa/) · [English](https://github.com/ariannalab/.github/blob/main/en/profile.md)
+[Il progetto Arianna.ai](https://arianna.pyragogy.org/) · [Manifesto progettuale in preparazione](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw) · [Partecipa](https://arianna.pyragogy.org/partecipa/) · [English](https://github.com/ariannalab/.github/blob/main/en/profile.md)
+
+Promossa da [Pyragogy.org](https://pyragogy.org/) · Bergamo, Italia.
 
 ---
 
-## Perché Arianna
+## Perché nasce Arianna
 
-Un esame viene prescritto, prenotato, eseguito e refertato. Il documento è disponibile, ma la persona ha ancora una domanda da discutere con il medico. Nel frattempo conserva misure, annotazioni e indicazioni ricevute in momenti diversi.
+Un esame può essere richiesto, prenotato, eseguito e refertato, senza essere ancora stato discusso con la persona. Il referto è disponibile, le misure sono annotate altrove e la domanda per il medico è ancora da formulare. Spesso è l'assistito, o chi lo accompagna, a dover rimettere insieme questi elementi.
 
-Nessuno deve necessariamente aver commesso un errore perché il filo della cura si perda. Spesso è la persona, o chi le sta accanto, a dover ricostruire il percorso.
+È il lavoro invisibile della continuità. **Possiamo alleggerirlo senza trasferire nuove responsabilità cliniche alla persona?**
 
-**Possiamo alleggerire questo lavoro invisibile, senza trasferire nuove responsabilità cliniche all'assistito?**
+## Il progetto Arianna.ai
 
-Da questa domanda nasce Arianna.ai, un progetto indipendente avviato a Bergamo nell'ambito di [Pyragogy](https://pyragogy.org/).
-
-## Il progetto: Arianna.ai
-
-Arianna propone un *Patient Continuity Layer*: un livello di continuità informativa governato dalla persona, complementare ai sistemi sanitari esistenti. Non vuole sostituire il Fascicolo sanitario elettronico, le cartelle cliniche o la relazione con il professionista.
+Arianna.ai propone un *Patient Continuity Layer*: un livello di continuità informativa centrato sull'assistito, complementare al Fascicolo sanitario elettronico e alle cartelle cliniche, senza sostituire la relazione con il professionista.
 
 | Per la persona assistita | Per il professionista |
 |---|---|
 | Organizzare documenti, eventi e misure | Consultare un contesto sintetico e pertinente |
-| Annotare esperienze, dubbi e domande | Distinguere le fonti dalle dichiarazioni personali |
+| Annotare esperienze, dubbi e domande | Distinguere fonti e dichiarazioni personali |
 | Preparare il prossimo incontro | Risalire alle informazioni originali |
 | Riconoscere i passaggi ancora aperti | Chiarire insieme il prossimo passo |
 
-Il **ponte** fra le due prospettive è un obiettivo di ricerca: la persona dovrebbe poter scegliere che cosa condividere, con chi e per quale finalità, verificare gli accessi e revocarli nei limiti applicabili.
+Il ponte fra queste prospettive è un obiettivo di ricerca: una condivisione scelta dalla persona, finalizzata, tracciabile e revocabile nei limiti applicabili. Esiste già un prototipo con due viste esplorabili mediante dati inventati; il passaggio completo tra profili distinti e l'utilità clinica restano da verificare.
 
-```mermaid
-graph LR
- A["Persona assistita"] --> M["Memoria personale"]
- M --> P["Ponte autorizzato"]
- P --> C["Professionista"]
- C --> N["Prossimo passo da chiarire insieme"]
- N -.-> A
-```
+## Chi siamo
 
-*Percorso concettuale da costruire e verificare, non flusso clinico già validato.*
+Arianna Lab è un laboratorio indipendente di ricerca e sviluppo open source, nato nell'ambito di Pyragogy. Esplora come una **memoria sanitaria personale, portabile, governabile e verificabile** possa contribuire alla continuità della cura. Non è una struttura sanitaria, un ente giuridico autonomo o un servizio clinicamente validato.
 
-### A che punto siamo
+Crediamo nel principio di **dividere le responsabilità e le domande di ricerca prima di dividere il codice**. Vogliamo creare spazi di collaborazione che riducano, anziché moltiplicare, la complessità del progetto.
 
-Esiste un prototipo sperimentale con due viste esplorabili attraverso dati inventati: assistito e professionista. Il passaggio completo fra profili distinti, la condivisione tracciabile e revocabile e l'utilità nella pratica clinica restano da verificare. Il codice attuale è in [pyragogy/Arianna.ai](https://github.com/pyragogy/Arianna.ai).
+## Principi fondanti
 
-## Il laboratorio: Arianna Lab
+- Centralità e controllo dell'assistito, nei limiti dei diritti e degli obblighi applicabili.
+- Provenienza, temporalità e stato epistemico delle informazioni: distinguere fonti, racconti e inferenze.
+- Privacy e sicurezza fin dalla progettazione, minimizzazione e separazione dei privilegi.
+- Indipendenza della memoria dal modello AI.
+- Interoperabilità e portabilità, senza promesse premature di integrazione.
+- Validazione empirica, trasparenza sui limiti e riproducibilità.
+- Co-creazione umano–AI con responsabilità umane identificabili.
+- Nessun beneficio per il professionista a fronte di un carico aggiuntivo ingiustificato per assistiti e caregiver.
+- Nessun dato sanitario reale nelle repository pubbliche, nelle issue, nei log pubblici o nei dataset di test.
 
-Arianna Lab nasce per dare uno spazio di lavoro comune alle diverse competenze necessarie. Vogliamo separare le responsabilità e le domande di ricerca, senza frammentare prematuramente il software.
+## L'ecosistema di Arianna Lab
 
-```mermaid
-graph TD
- L["Arianna Lab"] --> C["WG-01 Piattaforma"]
- L --> M["WG-02 Memoria"]
- L --> P["WG-03 Privacy e sicurezza"]
- L --> R["WG-04 Validazione clinica"]
- L --> I["WG-05 Interoperabilita"]
- L --> A["WG-06 Intelligenza locale"]
- L --> H["WG-07 Esperienza umana"]
-```
+<p align="center"><img src="https://raw.githubusercontent.com/ariannalab/.github/main/profile/assets/arianna-ecosistema.svg" alt="Architettura organizzativa: Pyragogy, Arianna Lab, Arianna.ai e sette gruppi di lavoro proposti" width="780"></p>
 
-## I gruppi di lavoro che vogliamo costituire
+*Architettura organizzativa proposta. Il gruppo Esperienza umana ha una funzione trasversale.*
 
-I gruppi seguenti sono **proposti, in fase di costituzione**. I mandati e i primi risultati attesi sono punti di partenza da discutere con i partecipanti, non incarichi già assegnati.
+## I gruppi di lavoro
 
-| Gruppo | Su cosa lavorerà | Primo risultato atteso |
+Vogliamo costituire sette gruppi con mandati riconoscibili e risultati concreti. Sono ambiti aperti alla collaborazione, non gruppi già operativi.
+
+| Gruppo | Ambito di ricerca e sviluppo | Primo risultato atteso |
 |---|---|---|
-| WG-01 · Piattaforma Core | Applicazione, flussi assistito e clinico, contratti di integrazione | Mappa delle dipendenze |
-| **WG-02 · Architettura della memoria** | Memory Layer (AML), memoria longitudinale a tier, provenienza e incertezza | Specifica architetturale aperta |
-| **WG-03 · Privacy e sicurezza** | Custodia dei dati, minimizzazione, de-identificazione, accessi e minacce | Threat model e test sintetici |
-| **WG-04 · Validazione clinica** | Utilità, sicurezza, carico di lavoro e confronto con le pratiche esistenti | Protocollo di valutazione |
-| WG-05 · Interoperabilità | FSE, FHIR, scambio di dati e semantica | Inventario di standard e interfacce |
-| WG-06 · Intelligenza locale | Modelli sostituibili, inferenza locale e valutazione riproducibile | Benchmark con dati sintetici |
-| WG-07 · Esperienza umana | Accessibilità, usabilità, bisogni di assistiti e caregiver | Piano di ricerca con gli utenti |
+| Piattaforma software | Ingegneria del software, stabilità, flussi assistito e professionista | Mappa delle dipendenze |
+| **Architettura della memoria** | Memory Layer, memoria longitudinale a livelli, provenienza e conoscenza | Specifica architetturale aperta |
+| **Privacy e sicurezza** | Crittografia, custodia, de-identificazione e modellazione delle minacce | Modello delle minacce e test sintetici |
+| **Validazione clinica** | Protocolli, utilità, sicurezza, carico di lavoro e criteri di arresto | Protocollo di valutazione |
+| Interoperabilità | Informatica sanitaria, FSE, FHIR e compatibilità | Inventario di standard e interfacce |
+| Intelligenza artificiale locale | Inferenza locale, indipendenza dai modelli e valutazione | Benchmark riproducibile |
+| Esperienza umana | Usabilità, accessibilità e sostenibilità del carico per assistiti e caregiver | Piano di ricerca con gli utenti |
 
-**Le prime priorità sono memoria, privacy e validazione clinica.** Le repository specialistiche previste sono `arianna-memory`, `arianna-privacy` e `arianna-research`; saranno aperte progressivamente. Consulta i [mandati dei gruppi](https://github.com/ariannalab/.github/blob/main/docs/WORKING_GROUPS.md) e il [Blueprint organizzativo](https://github.com/ariannalab/.github/blob/main/docs/ORGANIZATION_BLUEPRINT.md).
+Le prime priorità sono memoria, privacy e validazione clinica. L'esperienza umana orienta trasversalmente il lavoro degli altri gruppi. I [mandati dettagliati](https://github.com/ariannalab/.github/blob/main/docs/WORKING_GROUPS.md) sono aperti alla discussione.
 
-## Come vogliamo lavorare
+## Le repository
 
-La memoria deve restare utilizzabile anche senza AI. Un documento, un racconto della persona e un'inferenza non sono la stessa cosa. Privacy e sicurezza devono essere vincoli dell'architettura. Il vantaggio per il professionista non deve dipendere da un carico ingiustificato per assistiti e caregiver.
+| Repository | Responsabilità | Fase |
+|---|---|---|
+| [`.github`](https://github.com/ariannalab/.github) | Profilo, governance e documentazione fondativa | Attiva |
+| `arianna-core` | Applicazione e dashboard | Migrazione da valutare |
+| `arianna-memory` | Memory Layer e provenienza | Prima priorità, pianificata |
+| `arianna-privacy` | De-identificazione e sicurezza | Prima priorità, pianificata |
+| `arianna-research` | Manoscritti, metodologia e protocolli | Prima priorità, pianificata |
+| `arianna-vault` | Custodia, cifratura e portabilità | Successiva |
+| `arianna-local-ai` | Modelli e inferenza locale | Successiva |
+| `arianna-interoperability` | Standard e integrazioni | Successiva |
+| `arianna-design` | Design, UX e accessibilità | Successiva |
+| `arianna-infrastructure` | Deployment e automazione | Successiva |
 
-Le decisioni saranno documentate e aperte alla critica; le ipotesi saranno distinte dai risultati osservati. La co-creazione umano–AI non delega alle macchine la responsabilità delle decisioni. Le attività a rischio clinico o di sicurezza richiedono revisione qualificata.
+I nomi sono provvisori. Il codice esistente rimane in [pyragogy/Arianna.ai](https://github.com/pyragogy/Arianna.ai) fino a una migrazione controllata e approvata esplicitamente. Nessun ambiente di produzione parallelo verrà introdotto per ragioni puramente organizzative.
 
-## Il tavolo è aperto
+## Da dove iniziare
 
-Non cerchiamo soltanto programmatori. Cerchiamo persone disposte a mettere in discussione il progetto e a costruirlo insieme: assistiti, caregiver, medici, professionisti sanitari, ricercatori, esperti di sicurezza, progettisti e sviluppatori.
+| Se sei… | Puoi iniziare da qui |
+|---|---|
+| Nuovo nel progetto | [Manifesto progettuale](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw) e [Blueprint organizzativo](https://github.com/ariannalab/.github/blob/main/docs/ORGANIZATION_BLUEPRINT.md) |
+| Sviluppatore | [Codice esistente](https://github.com/pyragogy/Arianna.ai) e mandato del gruppo Piattaforma o Memoria |
+| Esperto di privacy o sicurezza | Mandato del gruppo Privacy e sicurezza e [politica di sicurezza](https://github.com/ariannalab/.github/blob/main/SECURITY.md) |
+| Clinico o ricercatore | Mandato del gruppo Validazione clinica e manifesto progettuale |
+| Assistito o caregiver | [Pagina Partecipa](https://arianna.pyragogy.org/partecipa/) e gruppo Esperienza umana in costituzione |
 
-Puoi iniziare leggendo il [manifesto progettuale](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw), esplorando il [prototipo](https://arianna.pyragogy.org/), lasciando un contributo nella [pagina Partecipa](https://arianna.pyragogy.org/partecipa/) o proponendo un tema di lavoro nelle [issue GitHub](https://github.com/ariannalab/.github/issues). Non inserire informazioni personali o sanitarie nelle discussioni pubbliche.
+## Come contribuire
 
-## Documenti fondativi
+Non cerchiamo soltanto programmatori. Una critica metodologica, una domanda clinica, un'esperienza vissuta o una valutazione documentata possono contribuire quanto il codice.
 
-[Manifesto del laboratorio](https://github.com/ariannalab/.github/blob/main/MANIFESTO.md) · [Governance](https://github.com/ariannalab/.github/blob/main/GOVERNANCE.md) · [Contribuire](https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md) · [Gruppi di lavoro](https://github.com/ariannalab/.github/blob/main/docs/WORKING_GROUPS.md) · [Roadmap](https://github.com/ariannalab/.github/blob/main/ROADMAP.md) · [Sicurezza](https://github.com/ariannalab/.github/blob/main/SECURITY.md) · [Codice di condotta](https://github.com/ariannalab/.github/blob/main/CODE_OF_CONDUCT.md)
+Consulta la [guida alla partecipazione](https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md) e il [codice di condotta](https://github.com/ariannalab/.github/blob/main/CODE_OF_CONDUCT.md). Puoi proporre un tema non sensibile nelle [issue pubbliche](https://github.com/ariannalab/.github/issues) oppure nella [pagina Partecipa](https://arianna.pyragogy.org/partecipa/). Per vulnerabilità consulta la [politica di sicurezza](https://github.com/ariannalab/.github/blob/main/SECURITY.md).
 
-> **Stato del progetto:** Arianna è un prototipo sperimentale, non un servizio sanitario. Non è clinicamente validato, non diagnostica né prescrive. Le proposte architetturali non dimostrano conformità normativa o anonimato. Nello sviluppo pubblico utilizziamo esclusivamente dati sintetici.
+## Governance
+
+Il modello fondativo propone decisioni documentate, revisione dei contributi e progressiva delega delle responsabilità. Le proposte trasversali sono discusse attraverso RFC pubbliche; i registri delle decisioni architetturali (ADR) sono una pratica da introdurre nei gruppi. Le decisioni a rischio clinico o di sicurezza richiedono revisione specialistica prima del deployment.
+
+[Governance](https://github.com/ariannalab/.github/blob/main/GOVERNANCE.md) · [Blueprint organizzativo](https://github.com/ariannalab/.github/blob/main/docs/ORGANIZATION_BLUEPRINT.md) · [Roadmap](https://github.com/ariannalab/.github/blob/main/ROADMAP.md) · [Manifesto del laboratorio](https://github.com/ariannalab/.github/blob/main/MANIFESTO.md)
+
+## Stato del progetto e licenze
+
+Arianna è un prototipo sperimentale, non un servizio sanitario. Non è clinicamente validato, non diagnostica né prescrive. Le architetture proposte non dimostrano conformità normativa o anonimato. Non pubblicare dati sanitari reali, credenziali o informazioni personali sensibili.
+
+Il codice segue la licenza Apache 2.0 nel rispetto delle licenze dei componenti preesistenti, incluso Health Assistant. La repository fondativa contiene una [licenza Apache 2.0](https://github.com/ariannalab/.github/blob/main/LICENSE); la licenza del manoscritto e di eventuali altri materiali deve essere definita separatamente prima della pubblicazione definitiva.
+
+## Contatti e comunità
+
+[Il sito di Arianna.ai](https://arianna.pyragogy.org/) · [Partecipa](https://arianna.pyragogy.org/partecipa/) · [Centro di progettazione](https://arianna.pyragogy.org/centro-sviluppo/) · [Pyragogy.org](https://pyragogy.org/)
 
 ---
 
-*Un'iniziativa nata da [Pyragogy.org](https://pyragogy.org/) · Bergamo, Italia*
+**Il tavolo è aperto.**
+
+*Ricerca aperta · Tecnologia aperta · Continuità umana*
