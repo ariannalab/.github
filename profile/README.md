@@ -91,13 +91,15 @@ Preferiamo dividere le responsabilità e le domande di ricerca prima di dividere
 
 Non sono gruppi già operativi. Li proponiamo come punti di partenza, da definire con le persone interessate a partecipare.
 
-> **Piattaforma Core** — Rendere il prototipo più solido e definire come integrare le nuove componenti.
-> **Architettura della memoria** — Studiare il Memory Layer: come conservare la storia personale, distinguere le fonti e rappresentare ciò che è ancora incerto.
-> **Privacy e sicurezza** — Proteggere i dati, studiare cifratura, gestione degli accessi e de-identificazione prima dell'elaborazione AI.
-> **Validazione clinica** — Capire, attraverso prove riproducibili, se Arianna sia utile e sicura e quale lavoro richieda a persone e professionisti.
-> **Interoperabilità** — Studiare il dialogo con il FSE, gli standard FHIR e gli altri sistemi sanitari.
-> **Intelligenza locale** — Sperimentare modelli locali e sostituibili, senza affidare loro la custodia della memoria.
-> **Esperienza umana** — Coinvolgere assistiti, caregiver e professionisti nella progettazione, con attenzione all'accessibilità e al carico di lavoro.
+| Gruppo | Cosa fa |
+|:---|---|
+| **Piattaforma Core** | Consolida il prototipo e ne definisce l'architettura modulare per accogliere nuove componenti. |
+| **Architettura della memoria** | Progetta il Memory Layer: conservazione longitudinale, provenienza delle informazioni e gestione dell'incertezza. |
+| **Privacy e sicurezza** | Studia cifratura, controllo degli accessi e de-identificazione prima che i dati vengano elaborati. |
+| **Validazione clinica** | Verifica con prove riproducibili se Arianna è utile, sicura e sostenibile per persone e professionisti. |
+| **Interoperabilità** | Definisce il dialogo con FSE, standard FHIR e gli altri sistemi informativi sanitari. |
+| **Intelligenza locale** | Sperimenta modelli locali e sostituibili che non assumono la custodia della memoria personale. |
+| **Esperienza umana** | Coinvolge assistiti, caregiver e professionisti nella progettazione, con attenzione ad accessibilità e carico di lavoro. |
 
 Vorremmo partire dalla memoria, dalla protezione dei dati e dalla validazione clinica. Il gruppo dedicato all'esperienza umana dovrebbe contribuire a tutte le altre attività.
 
