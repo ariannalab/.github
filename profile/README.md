@@ -1,12 +1,27 @@
-# Arianna Lab — Open Health Continuity Lab
+<h1 align="center">Arianna Lab<br><sub>Open Health Continuity Lab</sub></h1>
 
-**Iniziativa aperta e collaborativa di ricerca e sviluppo per la continuità della cura centrata sulla persona.**
+<p align="center"><strong>Ricerca e sviluppo collaborativo per la continuità della cura centrata sulla persona.</strong></p>
 
-*Tenere il filo della cura.*
+<p align="center"><em>Tenere il filo della cura.</em></p>
 
-[Il progetto Arianna.ai](https://arianna.pyragogy.org/) · [Manifesto progettuale in preparazione](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw) · [Partecipa](https://arianna.pyragogy.org/partecipa/) · [English](https://github.com/ariannalab/.github/blob/main/en/profile.md)
+<p align="center">
+  <a href="https://github.com/ariannalab/.github/blob/main/LICENSE"><img src="https://img.shields.io/badge/Open%20source-Apache%202.0-347D69?style=flat-square" alt="Open source"></a>
+  <a href="https://github.com/ariannalab/.github/blob/main/MANIFESTO.md"><img src="https://img.shields.io/badge/Ricerca-aperta-367D91?style=flat-square" alt="Ricerca aperta"></a>
+  <a href="https://github.com/ariannalab/.github/blob/main/ROADMAP.md"><img src="https://img.shields.io/badge/Stato-fase%20fondativa-64748B?style=flat-square" alt="Fase fondativa"></a>
+  <br>
+  <a href="https://arianna.pyragogy.org/"><img src="https://img.shields.io/badge/Patient%20Continuity-Layer-438C82?style=flat-square" alt="Patient Continuity Layer"></a>
+  <a href="https://github.com/ariannalab/.github/blob/main/SECURITY.md"><img src="https://img.shields.io/badge/Privacy-by%20design-508774?style=flat-square" alt="Privacy by design"></a>
+  <a href="https://pyragogy.org/"><img src="https://img.shields.io/badge/Co--creazione-umano--AI-367D91?style=flat-square" alt="Co-creazione umano-AI"></a>
+</p>
 
-Promossa da [Pyragogy.org](https://pyragogy.org/) · Bergamo, Italia.
+<p align="center">
+  <a href="https://arianna.pyragogy.org/">Il progetto</a> ·
+  <a href="https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw">Manifesto in preparazione</a> ·
+  <a href="https://arianna.pyragogy.org/partecipa/">Partecipa</a> ·
+  <a href="https://github.com/ariannalab/.github/blob/main/en/profile.md">English</a>
+</p>
+
+<p align="center"><sub>Promossa da <a href="https://pyragogy.org/">Pyragogy.org</a> · Bergamo, Italia</sub></p>
 
 ---
 
@@ -69,7 +84,7 @@ Vogliamo costituire sette gruppi con mandati riconoscibili e risultati concreti.
 
 Le prime priorità sono memoria, privacy e validazione clinica. L'esperienza umana orienta trasversalmente il lavoro degli altri gruppi. I [mandati dettagliati](https://github.com/ariannalab/.github/blob/main/docs/WORKING_GROUPS.md) sono aperti alla discussione.
 
-## Le repository
+## Repository e sviluppo
 
 | Repository | Responsabilità | Fase |
 |---|---|---|
@@ -98,7 +113,7 @@ I nomi sono provvisori. Il codice esistente rimane in [pyragogy/Arianna.ai](http
 
 ## Come contribuire
 
-Non cerchiamo soltanto programmatori. Una critica metodologica, una domanda clinica, un'esperienza vissuta o una valutazione documentata possono contribuire quanto il codice.
+**Non occorre essere programmatori per partecipare.** Una critica metodologica, una domanda clinica, un'esperienza vissuta o una valutazione documentata possono contribuire quanto il codice.
 
 Consulta la [guida alla partecipazione](https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md) e il [codice di condotta](https://github.com/ariannalab/.github/blob/main/CODE_OF_CONDUCT.md). Puoi proporre un tema non sensibile nelle [issue pubbliche](https://github.com/ariannalab/.github/issues) oppure nella [pagina Partecipa](https://arianna.pyragogy.org/partecipa/). Per vulnerabilità consulta la [politica di sicurezza](https://github.com/ariannalab/.github/blob/main/SECURITY.md).
 
@@ -108,7 +123,7 @@ Il modello fondativo propone decisioni documentate, revisione dei contributi e p
 
 [Governance](https://github.com/ariannalab/.github/blob/main/GOVERNANCE.md) · [Blueprint organizzativo](https://github.com/ariannalab/.github/blob/main/docs/ORGANIZATION_BLUEPRINT.md) · [Roadmap](https://github.com/ariannalab/.github/blob/main/ROADMAP.md) · [Manifesto del laboratorio](https://github.com/ariannalab/.github/blob/main/MANIFESTO.md)
 
-## Stato del progetto e licenze
+## Stato del progetto, sicurezza e licenze
 
 Arianna è un prototipo sperimentale, non un servizio sanitario. Non è clinicamente validato, non diagnostica né prescrive. Le architetture proposte non dimostrano conformità normativa o anonimato. Non pubblicare dati sanitari reali, credenziali o informazioni personali sensibili.
 
@@ -120,6 +135,4 @@ Il codice segue la licenza Apache 2.0 nel rispetto delle licenze dei componenti 
 
 ---
 
-**Il tavolo è aperto.**
-
-*Ricerca aperta · Tecnologia aperta · Continuità umana*
+<p align="center"><strong>Il tavolo è aperto.</strong><br><em>Ricerca aperta · Tecnologia aperta · Continuità umana</em></p>
