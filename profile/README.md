@@ -10,13 +10,14 @@
   <a href="https://github.com/ariannalab/.github/blob/main/ROADMAP.md"><img src="https://img.shields.io/badge/Fase-Fondativa-8B5CF6?style=flat-square&labelColor=4C1D95" alt="Fase fondativa"></a>
   <a href="https://github.com/ariannalab/.github/blob/main/SECURITY.md"><img src="https://img.shields.io/badge/Privacy-By%20Design-0EA5E9?style=flat-square&labelColor=0369A1" alt="Privacy by design"></a>
   <a href="https://pyragogy.org/"><img src="https://img.shields.io/badge/Co--creazione-Umano%E2%80%93AI-6266AF?style=flat-square&labelColor=41457C" alt="Co-creazione umano–AI"></a>
+  <a href="https://github.com/ariannalab/.github/discussions"><img src="https://img.shields.io/badge/Discussione-Aperta-F59E0B?style=flat-square&labelColor=92400E" alt="Discussione — Aperta"></a>
   <a href="https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contribuisci-Welcome-22C55E?style=flat-square&labelColor=166534" alt="Contribuisci — Welcome"></a>
 </p>
 
 **Arianna Lab** è un laboratorio aperto di ricerca e sviluppo sulla continuità della cura. **Arianna.ai** è il primo prototipo da cui prende avvio il lavoro.
 
 <p align="center">
-  <a href="https://arianna.pyragogy.org/partecipa/">Partecipa</a> · <a href="https://arianna.pyragogy.org/">Esplora il prototipo</a> · <a href="https://github.com/ariannalab/.github/issues">Contribuisci su GitHub</a> · <a href="https://github.com/ariannalab/.github/blob/main/en/profile.md">English</a>
+  <a href="https://github.com/ariannalab/.github/discussions">Discuti</a> · <a href="https://arianna.pyragogy.org/partecipa/">Partecipa</a> · <a href="https://arianna.pyragogy.org/">Esplora il prototipo</a> · <a href="https://github.com/ariannalab/.github/issues">Issue</a> · <a href="https://github.com/ariannalab/.github/blob/main/en/profile.md">English</a>
 </p>
 
 ## Stato del progetto in 3 righe

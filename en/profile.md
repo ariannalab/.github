@@ -5,7 +5,7 @@
 **Arianna Lab** is an open research and development lab exploring continuity of care. **Arianna.ai** is the first prototype from which this work begins.
 
 <p align="center">
-  <a href="https://arianna.pyragogy.org/partecipa/">Get involved</a> · <a href="https://arianna.pyragogy.org/">Explore the prototype</a> · <a href="https://github.com/ariannalab/.github/issues">Contribute on GitHub</a> · <a href="../profile/README.md">Italiano</a>
+  <a href="https://github.com/ariannalab/.github/discussions">Discuss</a> · <a href="https://arianna.pyragogy.org/partecipa/">Get involved</a> · <a href="https://arianna.pyragogy.org/">Explore the prototype</a> · <a href="https://github.com/ariannalab/.github/issues">Issues</a> · <a href="../profile/README.md">Italiano</a>
 </p>
 
 ## Project status in three lines
