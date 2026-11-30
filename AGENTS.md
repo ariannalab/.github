@@ -42,6 +42,20 @@ Ogni agente che entra nel workspace deve leggere integralmente questi documenti,
 
 Se esiste una versione in italiano e una in inglese, prevale la versione italiana in caso di dubbio. Le eventuali divergenze vanno segnalate come issue.
 
+## Vincoli di stile e registro
+
+Tutte le attività relative ad Arianna Lab — analisi, progettazione, documentazione, sviluppo, test, verifica e revisione critica — devono utilizzare la skill `/pyragogy-professional` come riferimento metodologico.
+
+Il registro pyragogy-professional richiede:
+
+- Tono umano, sobrio e non promozionale.
+- Nessun corporate-speak, falsa cordialità, gerundivo aziendale o retorica da comunicato stampa.
+- Frasi di lunghezza variabile, asimmetria naturale, nessuna simmetria perfetta.
+- CTA presente solo dove richiesto (coordinamento, proposte), mai come pressione commerciale.
+- Chiarezza e rispetto del tempo del lettore.
+
+Questo vincolo si applica anche al contenuto generato con AI: ogni bozza va verificata contro i criteri del registro prima della pubblicazione.
+
 ## Regole universali
 
 1. **Non modificare repository, servizi o configurazioni esistenti di Arianna.ai** senza autorizzazione esplicita dal responsabile umano.
