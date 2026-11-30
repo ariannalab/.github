@@ -1,7 +1,7 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/branding/arianna-lab-banner.png"
        alt="Arianna Lab — Open Health Continuity Lab"
-       width="780" style="max-width: 100%; height: auto;">
+       width="860" style="max-width: 100%; height: auto;">
 </p>
 
 <p align="center">
