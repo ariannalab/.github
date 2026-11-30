@@ -46,11 +46,12 @@ E vorremmo che, quando serve, potesse condividere con il professionista ciò che
 
 Chiamiamo questa proposta **Patient Continuity Layer**. Vorremmo progettarlo fin dall'inizio per favorire l'interoperabilità tra i sistemi sanitari delle diverse regioni, affinché la storia della persona possa accompagnarla anche quando cambia territorio o struttura di cura. L'obiettivo è integrarsi con il Fascicolo sanitario elettronico e i sistemi esistenti, non sostituirli. Le integrazioni effettive restano da studiare e verificare.
 
+---
+
 Un altro filone di ricerca riguarda il ruolo dell'intelligenza artificiale nella continuità della cura. Non vogliamo costruire un medico virtuale, ma studiare come l'AI possa aiutare le persone e i professionisti a gestire meglio la complessità delle informazioni sanitarie.
 
-**Per gli assistiti e i caregiver**, questo significa poter organizzare documenti, ricostruire la propria storia sanitaria, collegare eventi e prepararsi agli incontri con i professionisti.
-
-**Per i medici di medicina generale e gli altri professionisti sanitari**, significa esplorare la possibilità di generare sintesi longitudinali avanzate e contestualizzate della storia dell'assistito, preservando la tracciabilità delle fonti, distinguendo i fatti documentati dalle interpretazioni e rendendo esplicite eventuali incertezze.
+- **Per gli assistiti e i caregiver** — poter organizzare documenti, ricostruire la propria storia sanitaria, collegare eventi e prepararsi agli incontri con i professionisti.
+- **Per i medici di medicina generale e gli altri professionisti sanitari** — esplorare la possibilità di generare sintesi longitudinali avanzate e contestualizzate della storia dell'assistito, preservando la tracciabilità delle fonti, distinguendo i fatti documentati dalle interpretazioni e rendendo esplicite eventuali incertezze.
 
 L'utilità, l'affidabilità e la sicurezza di queste applicazioni saranno oggetto di studio, sperimentazione e validazione.
 

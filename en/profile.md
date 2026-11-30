@@ -34,11 +34,12 @@ When needed, they should be able to share what they consider useful with a healt
 
 We call this proposal the **Patient Continuity Layer**. We want to design it from the outset to support interoperability across regional healthcare systems, so that a person's health history can follow them when they move between regions or care settings. The aim is to integrate with Italy's electronic health record (FSE) and existing systems, not replace them. Actual integrations remain to be studied and verified.
 
+---
+
 Another line of research concerns the role of artificial intelligence in continuity of care. We are not trying to build a virtual doctor, but rather to study how AI can help patients, caregivers and professionals better manage the complexity of health information.
 
-**For patients and caregivers**, this means being able to organise documents, reconstruct their own health history, connect events and prepare for appointments with healthcare professionals.
-
-**For general practitioners and other healthcare professionals**, it means exploring the possibility of generating advanced, contextualised longitudinal summaries of a patient's history while preserving source traceability, distinguishing documented facts from interpretations and making any uncertainties explicit.
+- **For patients and caregivers** — being able to organise documents, reconstruct their own health history, connect events and prepare for appointments with healthcare professionals.
+- **For general practitioners and other healthcare professionals** — exploring the possibility of generating advanced, contextualised longitudinal summaries of a patient's history while preserving source traceability, distinguishing documented facts from interpretations and making any uncertainties explicit.
 
 The usefulness, reliability and safety of these applications will be the subject of study, experimentation and validation.
 
