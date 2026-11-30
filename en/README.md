@@ -2,7 +2,7 @@
 
 [Public profile](profile.md) · [Italiano](../README.md)
 
-This repository brings together the principles, collaboration guidelines and organisational architecture of [Arianna Lab](https://github.com/ariannalab). It does not contain the application or manage deployments. The research aims to support interoperability across regional healthcare systems and integration with existing systems, subject to further study and verification.
+This repository brings together the principles, collaboration guidelines and organisational architecture of [Arianna Lab](https://github.com/ariannalab). It does not contain the application or manage deployments. The research also explores the role of artificial intelligence for continuity of care and aims to support interoperability across regional healthcare systems and integration with existing systems, subject to further study and verification.
 
 ## Project status in three lines
 

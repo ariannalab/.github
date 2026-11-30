@@ -2,7 +2,7 @@
 
 [Profilo pubblico](profile/README.md) · [English](en/README.md)
 
-Questa repository raccoglie principi, regole di collaborazione e architettura organizzativa di [Arianna Lab](https://github.com/ariannalab). Non contiene l'applicazione e non gestisce deployment. La ricerca mira a favorire l'interoperabilità tra sistemi sanitari regionali e l'integrazione con quelli esistenti, da studiare e verificare.
+Questa repository raccoglie principi, regole di collaborazione e architettura organizzativa di [Arianna Lab](https://github.com/ariannalab). Non contiene l'applicazione e non gestisce deployment. La ricerca esplora anche il ruolo dell'intelligenza artificiale per la continuità della cura e mira a favorire l'interoperabilità tra sistemi sanitari regionali e l'integrazione con quelli esistenti, da studiare e verificare.
 
 ## Stato del progetto in 3 righe
 
