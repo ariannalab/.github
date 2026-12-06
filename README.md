@@ -1,28 +1,21 @@
-# Arianna Lab — Documenti fondativi
+# Arianna Lab
 
-[Profilo pubblico](profile/README.md) · [English](en/README.md)
+Arianna Lab è un laboratorio aperto che studia come aiutare le persone a **tenere il filo della propria storia di salute tra una visita e l’altra**. Arianna.ai è il prototipo con cui stiamo esplorando questa idea.
 
-Questa repository raccoglie principi, regole di collaborazione e architettura organizzativa di [Arianna Lab](https://github.com/ariannalab). Non contiene l'applicazione e non gestisce deployment. La ricerca esplora anche il ruolo dell'intelligenza artificiale per la continuità della cura e mira a favorire l'interoperabilità tra sistemi sanitari regionali e l'integrazione con quelli esistenti, da studiare e verificare.
+[Apri la demo](https://arianna.pyragogy.org/) · [Fai una prima prova e raccontaci com’è andata](CONTRIBUTING.md) · [Profilo del laboratorio](profile/README.md) · [English](en/README.md)
 
-## Stato del progetto in 3 righe
+[Manifesto pubblico di Arianna.ai](https://doi.org/10.5281/zenodo.24889863) · [Principi fondativi del laboratorio](MANIFESTO.md)
 
-- **Cosa esiste oggi:** un [prototipo esplorabile](https://arianna.pyragogy.org/) con due viste, assistito e professionista, e dati sintetici; i documenti fondativi del laboratorio.
-- **Cosa è in costruzione:** l'architettura della memoria, i criteri di privacy e sicurezza e i protocolli di validazione clinica.
-- **Prossimo traguardo:** avviare il lavoro dei tre gruppi prioritari e definire le specifiche minime del *Patient Continuity Layer*.
+## Da dove partire
 
-La mappa organizzativa comprende sette gruppi. Le priorità iniziali sono memoria (02), privacy e sicurezza (03) e validazione clinica (04), con il contributo trasversale dell'esperienza umana (07). I gruppi non sono ancora operativi; gli altri saranno attivati quando ci saranno contributori e competenze sufficienti.
+- **Voglio capire che cos’è.** Il [profilo di Arianna Lab](profile/README.md) spiega il problema che affrontiamo, cosa puoi provare e chi cerchiamo.
+- **Voglio dare una mano.** La [guida per partecipare](CONTRIBUTING.md) propone una prova breve, un esempio di feedback e il posto dove lasciarlo. Non serve scrivere codice, appartenere a un gruppo o leggere tutta la documentazione.
+- **Voglio capire come funziona il laboratorio.** Consulta [governance](GOVERNANCE.md), [roadmap](ROADMAP.md) e [mandati dei gruppi](docs/WORKING_GROUPS.md).
 
-| Documento | Funzione |
-|---|---|
-| [Manifesto](MANIFESTO.md) | Missione e principi |
-| [Governance](GOVERNANCE.md) | Ruoli e decisioni |
-| [Partecipazione](CONTRIBUTING.md) | Come contribuire |
-| [Codice di condotta](CODE_OF_CONDUCT.md) | Regole della comunità |
-| [Sicurezza](SECURITY.md) | Segnalazioni e vincoli |
-| [Roadmap](ROADMAP.md) | Fasi di sviluppo |
-| [Blueprint](docs/ORGANIZATION_BLUEPRINT.md) | Architettura organizzativa |
-| [Gruppi di lavoro](docs/WORKING_GROUPS.md) | Mandati proposti |
+## Che cosa trovi qui
 
-L'italiano è la lingua principale; le versioni inglesi favoriscono la collaborazione internazionale. Eventuali divergenze vanno discusse e corrette in entrambe le versioni.
+Questa repository pubblica raccoglie i documenti del laboratorio: principi, regole di collaborazione, proposte e decisioni. Non contiene il codice dell’applicazione e non gestisce i rilasci. Il [codice sperimentale di Arianna.ai](https://github.com/pyragogy/Arianna.ai) è in una repository privata; l’accesso segue le modalità del laboratorio.
 
-I documenti sono proposte fondative da consolidare con i partecipanti. Il codice sorgente del prototipo sperimentale rimane nella repository privata [pyragogy/Arianna.ai](https://github.com/pyragogy/Arianna.ai) e sarà messo a disposizione dei membri del laboratorio secondo le modalità di accesso previste. Qui trovi governance, coordinamento e riferimenti al [quaderno di ricerca](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw). Licenza: [Apache 2.0](LICENSE).
+La demo mostra due viste, per la persona assistita e per il professionista, e usa solo dati inventati. Non è un servizio sanitario e non è validata per uso clinico. Condivisione, revoca e integrazioni con i sistemi esistenti sono aspetti da studiare e verificare.
+
+[Discussioni](https://github.com/ariannalab/.github/discussions) · [Segnalazioni operative](https://github.com/ariannalab/.github/issues) · [Quaderno di ricerca](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw) · [Codice di condotta](CODE_OF_CONDUCT.md) · [Sicurezza](SECURITY.md) · [Licenza Apache 2.0](LICENSE)
