@@ -16,8 +16,10 @@
 
 **Arianna Lab** è un laboratorio aperto di ricerca e sviluppo sulla continuità della cura. **Arianna.ai** è il primo prototipo da cui prende avvio il lavoro.
 
+**Manifesto di Arianna.ai · *Tenere il filo della cura*.** Per capire da dove nasce il progetto, che cosa mostra il prototipo e quali prove restano da fare. [Leggi il manifesto v1.0 su Zenodo](https://doi.org/10.5281/zenodo.24889863).
+
 <p align="center">
-  <a href="https://github.com/ariannalab/.github/discussions">Discuti</a> · <a href="https://arianna.pyragogy.org/partecipa/">Partecipa</a> · <a href="https://arianna.pyragogy.org/">Esplora il prototipo</a> · <a href="https://doi.org/10.5281/zenodo.24889863">Leggi il manifesto</a> · <a href="https://github.com/ariannalab/.github/issues">Issue</a> · <a href="https://github.com/ariannalab/.github/blob/main/en/profile.md">English</a>
+  <a href="https://github.com/ariannalab/.github/discussions">Discuti</a> · <a href="https://arianna.pyragogy.org/partecipa/">Partecipa</a> · <a href="https://arianna.pyragogy.org/">Esplora il prototipo</a> · <a href="https://github.com/ariannalab/.github/issues">Issue</a> · <a href="https://github.com/ariannalab/.github/blob/main/en/profile.md">English</a>
 </p>
 
 ## Stato del progetto in 3 righe
@@ -35,8 +37,6 @@ Un esame viene prescritto, prenotato, eseguito e refertato. Il documento è nel 
 Chi ha vissuto un percorso di cura, o ha accompagnato un familiare, conosce bene questo lavoro.
 
 Arianna.ai nasce a Bergamo, nell'ambito di [Pyragogy](https://pyragogy.org/), per capire se la tecnologia possa renderlo un po' più semplice.
-
-Il manifesto di Arianna.ai, *Tenere il filo della cura*, racconta da dove nasce il progetto, che cosa mostra oggi il prototipo e quali prove restano da fare. [Leggi la versione 1.0 su Zenodo](https://doi.org/10.5281/zenodo.24889863).
 
 ---
 
