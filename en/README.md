@@ -1,28 +1,21 @@
-# Arianna Lab — Foundational documents
+# Arianna Lab
 
-[Public profile](profile.md) · [Italiano](../README.md)
+Arianna Lab is an open research lab studying how to **help people keep track of their health history between appointments**. Arianna.ai is the prototype we are using to explore that idea.
 
-This repository brings together the principles, collaboration guidelines and organisational architecture of [Arianna Lab](https://github.com/ariannalab). It does not contain the application or manage deployments. The research also explores the role of artificial intelligence for continuity of care and aims to support interoperability across regional healthcare systems and integration with existing systems, subject to further study and verification.
+[Open the demo](https://arianna.pyragogy.org/) · [Try one task and tell us how it went](CONTRIBUTING.md) · [Lab profile](profile.md) · [Italiano](../README.md)
 
-## Project status in three lines
+[Arianna.ai public manifesto (Italian)](https://doi.org/10.5281/zenodo.24889863) · [The lab’s founding principles](MANIFESTO.md)
 
-- **What exists today:** an [explorable prototype](https://arianna.pyragogy.org/) with patient and healthcare professional views, using synthetic data; and the lab's foundational documents.
-- **What is being developed:** the memory architecture, privacy and security criteria, and clinical validation protocols.
-- **Next milestone:** begin the work of the three priority groups and define the minimum specifications for the *Patient Continuity Layer*.
+## Where to start
 
-The organisational map includes seven working groups. The initial priorities are memory architecture (02), privacy and security (03), and clinical validation (04), with cross-cutting input from human experience (07). The groups are not yet operational; the remaining groups will begin work when sufficient contributors and expertise are available.
+- **I want to understand the project.** The [Arianna Lab profile](profile.md) explains the problem, what you can try and who we’re looking for.
+- **I want to help.** The [contribution guide](CONTRIBUTING.md) gives you a quick task, an example of useful feedback and a place to share it. You don’t need to write code, join a team or read every document.
+- **I want to know how the lab works.** See the [governance](GOVERNANCE.md), [roadmap](ROADMAP.md) and [working-group briefs](docs/WORKING_GROUPS.md).
 
-| Document | Purpose |
-|---|---|
-| [Manifesto](MANIFESTO.md) | Mission and principles |
-| [Governance](GOVERNANCE.md) | Roles and decision-making |
-| [Contributing](CONTRIBUTING.md) | How to participate |
-| [Code of conduct](CODE_OF_CONDUCT.md) | Community standards |
-| [Security](SECURITY.md) | Reporting and safeguards |
-| [Roadmap](ROADMAP.md) | Development stages |
-| [Organisation blueprint](docs/ORGANIZATION_BLUEPRINT.md) | Organisational architecture |
-| [Working groups](docs/WORKING_GROUPS.md) | Proposed mandates |
+## What’s in this repository
 
-Italian is the primary language; English versions support international collaboration. Any discrepancies should be discussed and corrected in both versions.
+This public repository holds the lab’s principles, collaboration rules, proposals and decisions. It does not host the application code or manage releases. The [Arianna.ai prototype code](https://github.com/pyragogy/Arianna.ai) is in a private repository; access follows the lab’s process.
 
-These documents are foundational proposals to be developed with participants. The experimental prototype's source code remains in the private [pyragogy/Arianna.ai](https://github.com/pyragogy/Arianna.ai) repository and will be made available to lab members in accordance with the lab's access arrangements. This repository contains governance, coordination documents and references to the [research notebook](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw). Licence: [Apache 2.0](../LICENSE).
+The demo has two views, for patients and professionals, and uses fictional data only. It isn’t a healthcare service and hasn’t been clinically validated. Sharing, revocation and integration with existing systems still need further study and testing.
+
+[Discussions](https://github.com/ariannalab/.github/discussions) · [Issues](https://github.com/ariannalab/.github/issues) · [Research notebook (Italian)](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [Apache 2.0 licence](../LICENSE)
