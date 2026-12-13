@@ -8,19 +8,15 @@
   <a href="https://github.com/ariannalab/.github/blob/main/LICENSE"><img src="https://img.shields.io/badge/Open%20Source-Apache%202.0-2D8F6F?style=flat-square&labelColor=1A4D3E" alt="Open Source — Apache 2.0"></a>
   <a href="https://github.com/ariannalab/.github/blob/main/MANIFESTO.md"><img src="https://img.shields.io/badge/Ricerca-Aperta-2B7A9C?style=flat-square&labelColor=1A4A5E" alt="Ricerca aperta"></a>
   <a href="https://github.com/ariannalab/.github/blob/main/ROADMAP.md"><img src="https://img.shields.io/badge/Fase-Fondativa-8B5CF6?style=flat-square&labelColor=4C1D95" alt="Fase fondativa"></a>
-  <a href="https://github.com/ariannalab/.github/blob/main/SECURITY.md"><img src="https://img.shields.io/badge/Privacy-By%20Design-0EA5E9?style=flat-square&labelColor=0369A1" alt="Privacy by design"></a>
-  <a href="https://pyragogy.org/"><img src="https://img.shields.io/badge/Co--creazione-Umano%E2%80%93AI-6266AF?style=flat-square&labelColor=41457C" alt="Co-creazione umano–AI"></a>
-  <a href="https://github.com/ariannalab/.github/discussions"><img src="https://img.shields.io/badge/Discussione-Aperta-F59E0B?style=flat-square&labelColor=92400E" alt="Discussione — Aperta"></a>
-  <a href="https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contribuisci-Welcome-22C55E?style=flat-square&labelColor=166534" alt="Contribuisci — Welcome"></a>
 </p>
 
 ## Tenere il filo della cura
 
-Hai una visita domani e dieci anni di referti nel fascicolo. **Come scegli cosa portare, cosa raccontare e quali domande fare?**
+Hai una visita domani e dieci anni di referti nel fascicolo. **Da dove cominci?**
 
-Da questa difficoltà nasce **Arianna Lab**, un laboratorio aperto di ricerca sulla continuità della cura, nato a Bergamo nell’ambito di [Pyragogy](https://pyragogy.org/).
+Magari trovi subito l’ultimo esame. Più difficile è ricordare perché te l’avevano prescritto, che cosa avevate deciso dopo e quale domanda era rimasta in sospeso.
 
-Con **Arianna.ai** stiamo studiando come aiutare le persone a mettere in ordine la propria storia sanitaria e preparare una sintesi per la visita. Nel prototipo puoi esplorare lo stesso caso inventato dal punto di vista dell’assistito e del professionista.
+Ad **Arianna Lab** studiamo come aiutare le persone a tenere insieme questi pezzi della propria storia. Il nostro primo prototipo, **Arianna.ai**, serve a mettere in ordine le informazioni e preparare una sintesi da portare alla visita.
 
 <p align="center">
   <strong><a href="https://arianna.pyragogy.org/">Prova Arianna.ai</a></strong> ·
@@ -29,36 +25,21 @@ Con **Arianna.ai** stiamo studiando come aiutare le persone a mettere in ordine 
   <a href="https://github.com/ariannalab/.github/blob/main/en/profile.md">English</a>
 </p>
 
-## Una prima prova
+## Ci dai una mano con una prova?
 
-Apri la demo e scegli un referto. Immagina di avere un minuto per spiegare al medico perché è importante. **Che cosa ti manca per riuscirci?**
+Nella demo trovi una storia inventata. Puoi leggerla sia dal punto di vista della persona assistita sia da quello del professionista.
 
-[Scrivici anche solo una frase](https://arianna.pyragogy.org/partecipa/). Puoi cominciare così, senza conoscere GitHub o scegliere un gruppo.
+Scegli un referto. **Riesci a capire che cosa è successo dopo quell’esame?**
+
+Se a un certo punto perdi il filo, ci interessa sapere dove. Puoi [scriverci anche una sola frase](https://arianna.pyragogy.org/partecipa/).
 
 > Ho trovato il referto, ma non riesco a capire se ne avevo già parlato con il medico.
 
-**Non inserire dati sanitari reali.**
+Da un’osservazione così nasce una prova concreta. Se colleghiamo il referto alla visita in cui se ne è discusso, chi legge la storia riesce a ricostruire quel passaggio?
 
----
+Puoi partecipare senza conoscere GitHub o scegliere un gruppo. **Non inserire dati sanitari reali.**
 
-## Che cosa stiamo costruendo
-
-Vorremmo che una persona potesse raccogliere e organizzare la propria storia sanitaria nel tempo: i referti, le visite, le terapie, le misure prese a casa, ma anche le domande e le esperienze che difficilmente trovano spazio in un documento clinico.
-
-E vorremmo che, quando serve, potesse condividere con il professionista ciò che ritiene utile, senza dover ogni volta ricostruire tutto da capo. Il medico dovrebbe poter leggere una sintesi e risalire alle fonti, distinguendo ciò che è documentato da ciò che la persona racconta.
-
-Chiamiamo questa proposta **Patient Continuity Layer**. Vorremmo progettarlo fin dall'inizio per favorire l'interoperabilità tra i sistemi sanitari delle diverse regioni, affinché la storia della persona possa accompagnarla anche quando cambia territorio o struttura di cura. L'obiettivo è integrarsi con il Fascicolo sanitario elettronico e i sistemi esistenti, non sostituirli. Le integrazioni effettive restano da studiare e verificare.
-
----
-
-Studiamo anche come usare l’**IA locale** per organizzare i documenti, fare domande sul loro contenuto e approfondire le informazioni. L’obiettivo è elaborare i dati sul dispositivo della persona, senza inviarli a servizi esterni né usarli per addestrare modelli.
-
-- **Per gli assistiti e i caregiver** — poter organizzare documenti, ricostruire la propria storia sanitaria, collegare eventi e prepararsi agli incontri con i professionisti.
-- **Per i medici di medicina generale e gli altri professionisti sanitari** — esplorare la possibilità di generare sintesi longitudinali avanzate e contestualizzate della storia dell'assistito, preservando la tracciabilità delle fonti, distinguendo i fatti documentati dalle interpretazioni e rendendo esplicite eventuali incertezze.
-
-L'utilità, l'affidabilità e la sicurezza di queste applicazioni saranno oggetto di studio, sperimentazione e validazione.
-
-La condivisione tra profili distinti, la tracciabilità degli accessi, la revoca e l'utilità nella pratica clinica sono ancora da verificare.
+## A che punto siamo
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/screenshots/Confronto_viste.webp"
@@ -67,13 +48,29 @@ La condivisione tra profili distinti, la tracciabilità degli accessi, la revoca
   <br><em>Arianna.ai — Le due prospettive della continuità della cura: Assistito e Professionista.</em>
 </p>
 
----
+Oggi puoi esplorare le due viste del prototipo. Stiamo ancora studiando come permettere alla persona di scegliere cosa condividere, verificare chi ha avuto accesso ai documenti e revocare il consenso.
 
-## Perché un laboratorio
+Vogliamo anche capire se un’**intelligenza artificiale locale** possa aiutare a organizzare i referti, fare domande sul loro contenuto e approfondire le informazioni. L’obiettivo è lavorare sul dispositivo della persona, senza inviare i dati a servizi esterni né usarli per addestrare modelli.
 
-Lavorando ad Arianna ci siamo accorti che alcune domande vanno ben oltre lo sviluppo di un'applicazione. Come si conserva una memoria sanitaria nel tempo? Come si proteggono i dati? Come si verifica che uno strumento sia davvero utile a chi lo usa?
+Per noi una sintesi è utile se puoi risalire al documento originale, distinguere ciò che hai raccontato da ciò che è scritto nel referto e correggere eventuali errori. La tua storia deve restare consultabile anche senza IA.
 
-Servono competenze diverse. Per questo nasce **Arianna Lab**, uno spazio di ricerca e sviluppo aperto a chi vuole approfondire questi problemi insieme a noi.
+Chiamiamo questa proposta *Patient Continuity Layer*. L’integrazione con il Fascicolo sanitario elettronico e con i sistemi delle diverse regioni è ancora da studiare. Il prototipo non è clinicamente validato e non formula diagnosi né suggerisce terapie.
+
+## Come teniamo il filo della ricerca
+
+Anche in un gruppo di ricerca capita di ritrovare un documento e chiedersi perché si fosse presa una certa decisione. **Chi arriva oggi riuscirebbe a capirlo senza dover chiedere a chi c’era all’inizio?**
+
+È una delle domande da cui nasce **HAO — Human–Agentic Orchestration**, il protocollo sperimentale che sviluppiamo in [Pyragogy.org](https://pyragogy.org/) per studiare come le persone costruiscono conoscenza tra pari e con i propri assistenti di IA.
+
+Arianna Lab sarà il primo laboratorio in cui lo metteremo alla prova. Vorremmo chiedere a due nuovi partecipanti di ricostruire, separatamente, la stessa decisione a partire dai materiali condivisi. Confrontando le loro letture potremo scoprire dove manca una fonte, un passaggio o il motivo di un ripensamento.
+
+Renderemo progressivamente pubblici il protocollo HAO, il metodo e i risultati delle prove. Le memorie individuali e le conversazioni personali con gli assistenti di IA resteranno private.
+
+## Come partecipare
+
+Se hai accompagnato qualcuno a una visita, **che cosa avete dovuto ricostruire insieme?** Se lavori in ambulatorio, quale informazione cerchi per prima quando hai poco tempo?
+
+[Raccontaci il passaggio più difficile](https://arianna.pyragogy.org/partecipa/) usando un esempio inventato. Se vuoi proporre una prova, discutere il metodo o contribuire al codice, [apri una discussione su GitHub](https://github.com/ariannalab/.github/discussions).
 
 <details>
 <summary><strong>Esplora i sette gruppi di ricerca e le competenze utili</strong></summary>
@@ -108,41 +105,16 @@ Approfondisci: [mandati dei gruppi](https://github.com/ariannalab/.github/blob/m
 
 </details>
 
-## Anche il nostro modo di fare ricerca è oggetto di ricerca
+<details>
+<summary><strong>Metodo di lavoro e accesso al codice</strong></summary>
 
-Con Arianna.ai studiamo la continuità della cura. Nel laboratorio ci poniamo una domanda simile sulla continuità della conoscenza. **Chi si unisce oggi alla ricerca riesce a ricostruire che cosa abbiamo imparato, su quali fonti ci siamo basati e perché abbiamo cambiato idea?**
-
-Nell’ambito di [Pyragogy.org](https://pyragogy.org/) stiamo sviluppando **HAO — Human–Agentic Orchestration**, un protocollo sperimentale per aiutare persone con competenze diverse a costruire conoscenza insieme, tra pari e con i propri assistenti di intelligenza artificiale.
-
-AriannaLab sarà il primo laboratorio in cui metteremo alla prova HAO. Per esempio, potremmo chiedere a due persone che arrivano a ricerca già avviata di provare a ricostruire la stessa decisione a partire dai materiali condivisi. Dove le loro ricostruzioni divergono, torniamo alle fonti per capire che cosa manca o si presta a interpretazioni diverse.
-
-**Renderemo progressivamente pubblici il protocollo HAO, il metodo di lavoro e i risultati delle prove** perché chiunque possa esaminarli, ripetere gli esperimenti e proporre miglioramenti. Le memorie individuali e le conversazioni personali con gli assistenti AI resteranno private.
-
-## Come lavoreremo
-
-La memoria deve rimanere utilizzabile anche senza intelligenza artificiale. Una sintesi generata da un modello non ha lo stesso valore della fonte da cui deriva. Chi usa Arianna dovrebbe poter capire da dove provengono le informazioni, correggerle e governarne la condivisione.
-
-Non sappiamo ancora se tutte le soluzioni che stiamo immaginando funzioneranno. Vogliamo documentare le prove, rendere visibili gli errori e accogliere anche i risultati che contraddicono le nostre ipotesi. Le scelte con implicazioni cliniche o di sicurezza richiedono una revisione qualificata. La responsabilità delle decisioni resta umana.
+Vogliamo documentare le prove, rendere visibili gli errori e accogliere anche i risultati che contraddicono le nostre ipotesi. Le scelte con implicazioni cliniche o di sicurezza richiedono una revisione qualificata. La responsabilità delle decisioni resta umana.
 
 Se uno strumento fa risparmiare tempo al professionista ma aggiunge un carico ingiustificato alla persona assistita, dovremo ripensarlo.
 
----
+Il codice del prototipo si trova nella repository privata [Arianna.ai](https://github.com/pyragogy/Arianna.ai). Per proporre un intervento puoi [aprire una issue](https://github.com/ariannalab/.github/issues) o consultare la [guida per contribuire](https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md).
 
-## Il codice e le repository
-
-Il codice sorgente del prototipo sperimentale è attualmente custodito nella repository privata [Arianna.ai (`pyragogy/Arianna.ai`)](https://github.com/pyragogy/Arianna.ai). Sarà messo a disposizione dei membri di Arianna Lab secondo le modalità di accesso del laboratorio. In [`.github`](https://github.com/ariannalab/.github) trovi la governance, i riferimenti al [quaderno di ricerca](https://hedgedoc.pyragogy.org/yz5AmKPITRea8Pk2WKPUVw) e i documenti di coordinamento del laboratorio. Il codice applicativo resta nella repository originaria.
-
----
-
-## Il tavolo è aperto
-
-Non occorre essere programmatori, né conoscere già il progetto. Se hai vissuto un percorso di cura, lavori in ambito sanitario o hai semplicemente un'idea, una domanda o una critica, ci piacerebbe ascoltarti.
-
-Raccontaci un problema che conosci nella [pagina Partecipa](https://arianna.pyragogy.org/partecipa/). Se vuoi contribuire alla ricerca o al codice, trovi uno spazio di confronto nelle [issue su GitHub](https://github.com/ariannalab/.github/issues).
-
-**Non inserire dati sanitari reali o informazioni personali negli spazi pubblici.**
-
----
+</details>
 
 ## Documenti e riferimenti
 
