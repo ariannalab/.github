@@ -103,6 +103,16 @@ Approfondisci: [mandati dei gruppi](https://github.com/ariannalab/.github/blob/m
 
 </details>
 
+## Anche il nostro modo di fare ricerca è oggetto di ricerca
+
+Con Arianna.ai studiamo la continuità della cura. Nel laboratorio ci poniamo una domanda simile sulla continuità della conoscenza. **Chi si unisce oggi alla ricerca riesce a ricostruire che cosa abbiamo imparato, su quali fonti ci siamo basati e perché abbiamo cambiato idea?**
+
+Nell’ambito di [Pyragogy.org](https://pyragogy.org/) stiamo sviluppando **HAO — Human–Agentic Orchestration**, un protocollo sperimentale per aiutare persone con competenze diverse a costruire conoscenza insieme, tra pari e con i propri assistenti di intelligenza artificiale.
+
+AriannaLab sarà il primo laboratorio in cui metteremo alla prova HAO. Per esempio, potremmo chiedere a due persone che arrivano a ricerca già avviata di provare a ricostruire la stessa decisione a partire dai materiali condivisi. Dove le loro ricostruzioni divergono, torniamo alle fonti per capire che cosa manca o si presta a interpretazioni diverse.
+
+**Renderemo progressivamente pubblici il protocollo HAO, il metodo di lavoro e i risultati delle prove** perché chiunque possa esaminarli, ripetere gli esperimenti e proporre miglioramenti. Le memorie individuali e le conversazioni personali con gli assistenti AI resteranno private.
+
 ## Come lavoreremo
 
 La memoria deve rimanere utilizzabile anche senza intelligenza artificiale. Una sintesi generata da un modello non ha lo stesso valore della fonte da cui deriva. Chi usa Arianna dovrebbe poter capire da dove provengono le informazioni, correggerle e governarne la condivisione.
