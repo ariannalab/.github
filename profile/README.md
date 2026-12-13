@@ -22,7 +22,12 @@ Da questa difficoltà nasce **Arianna Lab**, un laboratorio aperto di ricerca su
 
 Con **Arianna.ai** stiamo studiando come aiutare le persone a mettere in ordine la propria storia sanitaria e preparare una sintesi per la visita. Nel prototipo puoi esplorare lo stesso caso inventato dal punto di vista dell’assistito e del professionista.
 
-**[Prova Arianna.ai](https://arianna.pyragogy.org/)** · **[Partecipa alla ricerca](https://arianna.pyragogy.org/partecipa/)** · [Leggi il manifesto su Zenodo](https://doi.org/10.5281/zenodo.24889863) · [English](https://github.com/ariannalab/.github/blob/main/en/profile.md)
+<p align="center">
+  <strong><a href="https://arianna.pyragogy.org/">Prova Arianna.ai</a></strong> ·
+  <strong><a href="https://arianna.pyragogy.org/partecipa/">Partecipa alla ricerca</a></strong> ·
+  <a href="https://doi.org/10.5281/zenodo.24889863">Leggi il manifesto su Zenodo</a> ·
+  <a href="https://github.com/ariannalab/.github/blob/main/en/profile.md">English</a>
+</p>
 
 ## Una prima prova
 
