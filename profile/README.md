@@ -16,7 +16,10 @@ Hai una visita domani e dieci anni di referti nel fascicolo. **Da dove cominci?*
 
 Magari trovi subito l’ultimo esame. Più difficile è ricordare perché te l’avevano prescritto, che cosa avevate deciso dopo e quale domanda era rimasta in sospeso.
 
-Ad **Arianna Lab** studiamo come aiutare le persone a tenere insieme questi pezzi della propria storia. Il nostro primo prototipo, **Arianna.ai**, serve a mettere in ordine le informazioni e preparare una sintesi da portare alla visita.
+Ad **Arianna Lab** lavoriamo su due domande legate tra loro.
+
+- **Arianna.ai · Continuità della cura.** Come possiamo aiutare una persona a riordinare la propria storia sanitaria e preparare una sintesi per la visita?
+- **HAO · Continuità della conoscenza.** Come può un gruppo di persone che lavora con assistenti di IA conservare e condividere ciò che ha imparato?
 
 <p align="center">
   <strong><a href="https://arianna.pyragogy.org/">Prova Arianna.ai</a></strong> ·
@@ -35,7 +38,7 @@ Se a un certo punto perdi il filo, ci interessa sapere dove. Puoi [scriverci anc
 
 > Ho trovato il referto, ma non riesco a capire se ne avevo già parlato con il medico.
 
-Da un’osservazione così nasce una prova concreta. Se colleghiamo il referto alla visita in cui se ne è discusso, chi legge la storia riesce a ricostruire quel passaggio?
+Il tuo commento ci aiuterebbe a verificare se un collegamento tra referto e visita rende più facile ritrovare le decisioni prese con il medico.
 
 Puoi partecipare senza conoscere GitHub o scegliere un gruppo. **Non inserire dati sanitari reali.**
 
@@ -48,15 +51,15 @@ Puoi partecipare senza conoscere GitHub o scegliere un gruppo. **Non inserire da
   <br><em>Arianna.ai — Le due prospettive della continuità della cura: Assistito e Professionista.</em>
 </p>
 
-Oggi puoi esplorare le due viste del prototipo. Stiamo ancora studiando come permettere alla persona di scegliere cosa condividere, verificare chi ha avuto accesso ai documenti e revocare il consenso.
+**Oggi** puoi esplorare il prototipo di Arianna.ai con dati inventati, nelle viste per l’assistito e per il professionista. Il prototipo non è clinicamente validato e non formula diagnosi né suggerisce terapie.
 
-Vogliamo anche capire se un’**intelligenza artificiale locale** possa aiutare a organizzare i referti, fare domande sul loro contenuto e approfondire le informazioni. L’obiettivo è lavorare sul dispositivo della persona, senza inviare i dati a servizi esterni né usarli per addestrare modelli.
+**In sperimentazione** c’è il modo di preparare una sintesi per la visita. Per valutarla verificheremo se chi la legge riesce a risalire al referto originale, distinguere le parole della persona da quanto è documentato e correggere eventuali errori.
 
-Per noi una sintesi è utile se puoi risalire al documento originale, distinguere ciò che hai raccontato da ciò che è scritto nel referto e correggere eventuali errori. La tua storia deve restare consultabile anche senza IA.
+**Da studiare** sono ancora la condivisione dei documenti, la verifica degli accessi e la revoca del consenso. Vogliamo anche capire come integrare la nostra proposta, il *Patient Continuity Layer*, con il Fascicolo sanitario elettronico e i sistemi regionali.
 
-Chiamiamo questa proposta *Patient Continuity Layer*. L’integrazione con il Fascicolo sanitario elettronico e con i sistemi delle diverse regioni è ancora da studiare. Il prototipo non è clinicamente validato e non formula diagnosi né suggerisce terapie.
+Un’altra domanda riguarda l’**IA locale**. Possiamo usarla per organizzare i referti e fare domande sul loro contenuto direttamente sul dispositivo, senza inviare i dati a servizi esterni né usarli per addestrare modelli? La storia sanitaria dovrà restare consultabile anche senza IA.
 
-## Come teniamo il filo della ricerca
+## Come condividiamo ciò che impariamo
 
 Anche in un gruppo di ricerca capita di ritrovare un documento e chiedersi perché si fosse presa una certa decisione. **Chi arriva oggi riuscirebbe a capirlo senza dover chiedere a chi c’era all’inizio?**
 
@@ -66,11 +69,15 @@ Arianna Lab sarà il primo laboratorio in cui lo metteremo alla prova. Vorremmo 
 
 Renderemo progressivamente pubblici il protocollo HAO, il metodo e i risultati delle prove. Le memorie individuali e le conversazioni personali con gli assistenti di IA resteranno private.
 
+Documenteremo anche gli errori e i risultati che contraddicono le nostre ipotesi. Le decisioni che riguardano la pratica clinica o la sicurezza richiedono una revisione a cura di professionisti qualificati e restano responsabilità delle persone.
+
 ## Come partecipare
 
 Se hai accompagnato qualcuno a una visita, **che cosa avete dovuto ricostruire insieme?** Se lavori in ambulatorio, quale informazione cerchi per prima quando hai poco tempo?
 
-[Raccontaci il passaggio più difficile](https://arianna.pyragogy.org/partecipa/) usando un esempio inventato. Se vuoi proporre una prova, discutere il metodo o contribuire al codice, [apri una discussione su GitHub](https://github.com/ariannalab/.github/discussions).
+[Raccontaci il passaggio più difficile](https://arianna.pyragogy.org/partecipa/) usando un esempio inventato. Puoi anche proporre una prova o discutere il metodo.
+
+**Vuoi lavorare al codice?** Il codice di Arianna.ai è per ora privato. [Scrivici nelle discussioni su GitHub](https://github.com/ariannalab/.github/discussions) e raccontaci a cosa ti piacerebbe lavorare.
 
 <details>
 <summary><strong>Esplora i sette gruppi di ricerca e le competenze utili</strong></summary>
@@ -81,10 +88,6 @@ Se hai accompagnato qualcuno a una visita, **che cosa avete dovuto ricostruire i
        width="660" style="max-width: 100%; height: auto;">
 </p>
 
----
-
-## I gruppi che vogliamo costruire
-
 I sette gruppi rappresentano la mappa complessiva del laboratorio. Gli spazi organizzativi su GitHub sono stati creati, ma i gruppi non sono ancora operativi. I numeri corrispondono ai nodi del diagramma.
 
 | # | Gruppo | Perché esiste | Su cosa lavorerà | Chi può contribuire |
@@ -94,21 +97,17 @@ I sette gruppi rappresentano la mappa complessiva del laboratorio. Gli spazi org
 | <img src="https://img.shields.io/badge/3-C5A12B?style=flat-square" alt="3"> | **[Privacy e sicurezza](https://github.com/orgs/ariannalab/teams/privacy)** | Per dare alla persona il controllo dei propri dati. | Cifratura, accessi, portabilità e de-identificazione. | Esperti di sicurezza, privacy e diritto. |
 | <img src="https://img.shields.io/badge/4-469367?style=flat-square" alt="4"> | **[Validazione clinica](https://github.com/orgs/ariannalab/teams/clinical-research)** | Per capire se Arianna aiuta davvero e quali rischi introduce. | Protocolli di valutazione, utilità, sicurezza e carico di lavoro. | Clinici, ricercatori, metodologi, statistici. |
 | <img src="https://img.shields.io/badge/5-4789C2?style=flat-square" alt="5"> | **[Interoperabilità](https://github.com/orgs/ariannalab/teams/interoperability)** | Per evitare che Arianna diventi un altro sistema isolato. | Studio del FSE, degli standard FHIR e dello scambio di informazioni tra sistemi sanitari regionali. | Esperti di informatica sanitaria e integrazione. |
-| <img src="https://img.shields.io/badge/6-6266AF?style=flat-square" alt="6"> | **[Intelligenza locale](https://github.com/orgs/ariannalab/teams/local-ai)** | Per usare l'AI riducendo la dipendenza dal cloud. | Sperimentazione e confronto di modelli locali su dati sintetici. | Ricercatori AI, sviluppatori ML, esperti di inferenza locale. |
+| <img src="https://img.shields.io/badge/6-6266AF?style=flat-square" alt="6"> | **[Intelligenza locale](https://github.com/orgs/ariannalab/teams/local-ai)** | Per usare l’IA riducendo la dipendenza dal cloud. | Sperimentazione e confronto di modelli locali su dati sintetici. | Ricercatori in IA, sviluppatori ML, esperti di inferenza locale. |
 | <img src="https://img.shields.io/badge/7-9760AE?style=flat-square" alt="7"> | **[Esperienza umana](https://github.com/orgs/ariannalab/teams/human-experience)** | Per costruire qualcosa che le persone riescano e desiderino usare. | Progettazione partecipata, accessibilità, usabilità e carico di lavoro. | Assistiti, caregiver, professionisti, designer e ricercatori sociali. |
 
 **Nella fase iniziale concentreremo il lavoro su tre gruppi:** 2. Architettura della memoria, 3. Privacy e sicurezza e 4. Validazione clinica, con il contributo trasversale del gruppo 7. Esperienza umana. Gli altri gruppi saranno attivati quando ci saranno abbastanza contributori e competenze per sostenere il lavoro e la sua revisione. L'obiettivo rimane comune: non sette prodotti separati.
 
 Approfondisci: [mandati dei gruppi](https://github.com/ariannalab/.github/blob/main/docs/WORKING_GROUPS.md) e [proposta organizzativa](https://github.com/ariannalab/.github/blob/main/docs/ORGANIZATION_BLUEPRINT.md).
 
----
-
 </details>
 
 <details>
 <summary><strong>Metodo di lavoro e accesso al codice</strong></summary>
-
-Vogliamo documentare le prove, rendere visibili gli errori e accogliere anche i risultati che contraddicono le nostre ipotesi. Le scelte con implicazioni cliniche o di sicurezza richiedono una revisione qualificata. La responsabilità delle decisioni resta umana.
 
 Se uno strumento fa risparmiare tempo al professionista ma aggiunge un carico ingiustificato alla persona assistita, dovremo ripensarlo.
 
@@ -138,7 +137,5 @@ Il codice del prototipo si trova nella repository privata [Arianna.ai](https://g
 </p>
 
 ---
-
-<p align="center">This profile is also available in <a href="https://github.com/ariannalab/.github/blob/main/en/profile.md">English</a>.</p>
 
 <p align="center"><em>Un progetto nato da <a href="https://pyragogy.org/">Pyragogy.org</a> · Bergamo, Italia</em></p>
