@@ -14,29 +14,25 @@
   <a href="https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md"><img src="https://img.shields.io/badge/Contribuisci-Welcome-22C55E?style=flat-square&labelColor=166534" alt="Contribuisci — Welcome"></a>
 </p>
 
-**Arianna Lab** è un laboratorio aperto di ricerca e sviluppo sulla continuità della cura. **Arianna.ai** è il primo prototipo da cui prende avvio il lavoro.
-
-**Manifesto di Arianna.ai · *Tenere il filo della cura*.** Per capire da dove nasce il progetto, che cosa mostra il prototipo e quali prove restano da fare. [Leggi il manifesto v1.0 su Zenodo](https://doi.org/10.5281/zenodo.24889863).
-
-<p align="center">
-  <a href="https://github.com/ariannalab/.github/discussions">Discuti</a> · <a href="https://arianna.pyragogy.org/partecipa/">Partecipa</a> · <a href="https://arianna.pyragogy.org/">Esplora il prototipo</a> · <a href="https://github.com/ariannalab/.github/issues">Issue</a> · <a href="https://github.com/ariannalab/.github/blob/main/en/profile.md">English</a>
-</p>
-
-## Stato del progetto in 3 righe
-
-- **Cosa esiste oggi:** un [prototipo esplorabile](https://arianna.pyragogy.org/) con due viste, assistito e professionista, e dati sintetici; i documenti fondativi del laboratorio.
-- **Cosa è in costruzione:** l'architettura della memoria, i criteri di privacy e sicurezza e i protocolli di validazione clinica.
-- **Prossimo traguardo:** avviare il lavoro dei tre gruppi prioritari e definire le specifiche minime del *Patient Continuity Layer*.
-
----
-
 ## Tenere il filo della cura
 
-Un esame viene prescritto, prenotato, eseguito e refertato. Il documento è nel fascicolo, ma magari nessuno ne ha ancora parlato con la persona. Alla visita successiva bisogna ritrovare il referto, ricordare le indicazioni ricevute e spiegare da capo il motivo di una domanda.
+Hai una visita domani e dieci anni di referti nel fascicolo. **Come scegli cosa portare, cosa raccontare e quali domande fare?**
 
-Chi ha vissuto un percorso di cura, o ha accompagnato un familiare, conosce bene questo lavoro.
+Da questa difficoltà nasce **Arianna Lab**, un laboratorio aperto di ricerca sulla continuità della cura, nato a Bergamo nell’ambito di [Pyragogy](https://pyragogy.org/).
 
-Arianna.ai nasce a Bergamo, nell'ambito di [Pyragogy](https://pyragogy.org/), per capire se la tecnologia possa renderlo un po' più semplice.
+Con **Arianna.ai** stiamo studiando come aiutare le persone a mettere in ordine la propria storia sanitaria e preparare una sintesi per la visita. Nel prototipo puoi esplorare lo stesso caso inventato dal punto di vista dell’assistito e del professionista.
+
+**[Prova Arianna.ai](https://arianna.pyragogy.org/)** · **[Partecipa alla ricerca](https://arianna.pyragogy.org/partecipa/)** · [Leggi il manifesto su Zenodo](https://doi.org/10.5281/zenodo.24889863) · [English](https://github.com/ariannalab/.github/blob/main/en/profile.md)
+
+## Una prima prova
+
+Apri la demo e scegli un referto. Immagina di avere un minuto per spiegare al medico perché è importante. **Che cosa ti manca per riuscirci?**
+
+[Scrivici anche solo una frase](https://arianna.pyragogy.org/partecipa/). Puoi cominciare così, senza conoscere GitHub o scegliere un gruppo.
+
+> Ho trovato il referto, ma non riesco a capire se ne avevo già parlato con il medico.
+
+**Non inserire dati sanitari reali.**
 
 ---
 
@@ -50,14 +46,14 @@ Chiamiamo questa proposta **Patient Continuity Layer**. Vorremmo progettarlo fin
 
 ---
 
-Un altro filone di ricerca riguarda il ruolo dell'intelligenza artificiale nella continuità della cura. Non vogliamo costruire un medico virtuale, ma studiare come l'AI possa aiutare le persone e i professionisti a gestire meglio la complessità delle informazioni sanitarie.
+Studiamo anche come usare l’**IA locale** per organizzare i documenti, fare domande sul loro contenuto e approfondire le informazioni. L’obiettivo è elaborare i dati sul dispositivo della persona, senza inviarli a servizi esterni né usarli per addestrare modelli.
 
 - **Per gli assistiti e i caregiver** — poter organizzare documenti, ricostruire la propria storia sanitaria, collegare eventi e prepararsi agli incontri con i professionisti.
 - **Per i medici di medicina generale e gli altri professionisti sanitari** — esplorare la possibilità di generare sintesi longitudinali avanzate e contestualizzate della storia dell'assistito, preservando la tracciabilità delle fonti, distinguendo i fatti documentati dalle interpretazioni e rendendo esplicite eventuali incertezze.
 
 L'utilità, l'affidabilità e la sicurezza di queste applicazioni saranno oggetto di studio, sperimentazione e validazione.
 
-Oggi esiste un [prototipo esplorabile](https://arianna.pyragogy.org/) con due viste, una per l'assistito e una per il professionista, e dati inventati. La condivisione tra profili distinti, la tracciabilità degli accessi, la revoca e l'utilità nella pratica clinica sono ancora da verificare.
+La condivisione tra profili distinti, la tracciabilità degli accessi, la revoca e l'utilità nella pratica clinica sono ancora da verificare.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/screenshots/Confronto_viste.webp"
@@ -73,6 +69,9 @@ Oggi esiste un [prototipo esplorabile](https://arianna.pyragogy.org/) con due vi
 Lavorando ad Arianna ci siamo accorti che alcune domande vanno ben oltre lo sviluppo di un'applicazione. Come si conserva una memoria sanitaria nel tempo? Come si proteggono i dati? Come si verifica che uno strumento sia davvero utile a chi lo usa?
 
 Servono competenze diverse. Per questo nasce **Arianna Lab**, uno spazio di ricerca e sviluppo aperto a chi vuole approfondire questi problemi insieme a noi.
+
+<details>
+<summary><strong>Esplora i sette gruppi di ricerca e le competenze utili</strong></summary>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/diagrams/arianna-gruppi.svg"
@@ -101,6 +100,8 @@ I sette gruppi rappresentano la mappa complessiva del laboratorio. Gli spazi org
 Approfondisci: [mandati dei gruppi](https://github.com/ariannalab/.github/blob/main/docs/WORKING_GROUPS.md) e [proposta organizzativa](https://github.com/ariannalab/.github/blob/main/docs/ORGANIZATION_BLUEPRINT.md).
 
 ---
+
+</details>
 
 ## Come lavoreremo
 
