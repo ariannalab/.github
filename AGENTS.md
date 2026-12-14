@@ -133,3 +133,6 @@ La richiesta deve includere: contesto, alternativa, rischio, e una proposta di d
 Nessun agente AI può sostituire la responsabilità decisionale umana. Le scelte con implicazioni cliniche, di sicurezza, legali o organizzative richiedono **revisione qualificata e approvazione esplicita** di una persona responsabile.
 
 Gli agenti sono strumenti di coordinamento, documentazione e supporto operativo — non autorità decisionali.
+## Collaborazione e attribuzione
+
+Segui [CONTRIBUTING.md](CONTRIBUTING.md). Distingui la ricerca pubblica dallo sviluppo interno. Non promettere accessi o ruoli. Non trasferire nel pubblico appunti privati, chat o riferimenti riservati. Per le sintesi verifica l’approvazione degli autori. Collega le fonti pubbliche, indica la data e separa il suggerimento dell’IA dalla verifica umana e dalla decisione.

@@ -1,29 +1,27 @@
-# Get involved in Arianna Lab
+# Working with AriannaLab
 
-[Italiano](../CONTRIBUTING.md) · [Back to the overview](README.md)
+[Italiano](../CONTRIBUTING.md) · [Project](profile.md)
 
-You don’t need to join a team or write code. Start with a five-minute task, a question or an observation. See the [lab profile](profile.md) for what we’re building and who we’re looking for.
+We publish research questions, methods and findings. We develop Arianna.ai privately. You can read, test the demo or challenge a claim without joining a team.
 
-## A five-minute first task
+## A useful first contribution
 
-1. Open the [Arianna.ai demo](https://arianna.pyragogy.org/) and choose the **Assistito** (patient) view. Use only the fictional data already in the demo.
-2. Imagine you have an appointment tomorrow. Find a test that is already listed. Can you tell when it took place and where you would look to find the report?
-3. Tell us about one step: where you looked, what you found and what you expected. If you couldn’t get into the demo or find the test, that’s useful too.
+In [Maria’s demo](https://arianna.pyragogy.org/), a doctor orders three tests. Which document would you need before writing that Maria had them? If the report leaves you unsure, point to the sentence and explain how you read it. A question can change a design decision.
 
-Fictional example: “On my phone I looked under Esami (Tests). I could see the name and date, but I couldn’t tell where to open the report. I expected a button on the same card.”
+Share an observation in [Discussions](https://github.com/orgs/ariannalab/discussions) or through [the website](https://arianna.pyragogy.org/partecipa/). For a reproducible problem, [open an issue](https://github.com/ariannalab/.github/issues) with the steps, what happened and what you expected. For security concerns use the [private reporting channel](SECURITY.md).
 
-If you’re a health professional, try the **Professionista** view: pick one item from the summary and tell us what source you would check before relying on it. If you work in research, suggest how to test whether two people find the same information and source.
+Use fictional examples only. Leave out personal health records, credentials, private conversations and production logs.
 
-## Where to share your contribution
+## What we owe contributors
 
-- **Don’t use GitHub?** Start with the [participation page in Italian](https://arianna.pyragogy.org/partecipa/), which has spaces for patients and professionals.
-- **Have a question, idea or feedback on the demo?** Post in [GitHub Discussions](https://github.com/ariannalab/.github/discussions). Italian and English are welcome.
-- **Found a reproducible problem or have a specific change in mind?** Check the [existing issues](https://github.com/ariannalab/.github/issues) first. If it’s new, open an issue with the screen, steps, actual result and expected result. Report security issues through the [private route](SECURITY.md), not in public issues.
+When we use a contribution, we record what changed, when and why. We link the public source and agree on credit with the author. A conversation can stay a conversation. We ask before publishing a synthesis of private work and agree on the wording and attribution with everyone involved.
 
-**Don’t send real health data, names, identifiers, credentials, screenshots with personal details, or production logs.** Recreate any situation you want to describe with fictional data.
+We publish findings in stages, including unsuccessful trials. We describe the method, sources, limits and open questions so another person can check the result. If an AI assistant helped, say what it suggested and how a person checked it.
 
-## If you want to propose a change
+## Working on the prototype
 
-Discuss the scope of substantial changes in an issue before working on them. For public documentation, work from a fork or a dedicated branch and open a focused pull request. Include reproducible tests or evaluation, sources, limitations and any material AI assistance where relevant. Address reviews and preserve upstream attribution and notices. If your change concerns the application itself, talk to the lab first: this repository does not contain the prototype code.
+A public contribution does not grant access to the code, research notes or study diary. When a concrete contribution leads to a shared task, the maintainer and contributor agree on the scope, permissions and a review date. Access depends on the work and the trust built together. We remove access when the task ends. An assistant cannot grant it.
+
+For public documents, discuss substantial changes in an issue before submitting a focused pull request. Preserve upstream credits and notices.
 
 Participation is voluntary and does not confer clinical credentials. Follow our [code of conduct](CODE_OF_CONDUCT.md). Unless separately agreed, contributions are distributed under the [repository licence](../LICENSE). Submit only material you have the right to share. Authorship of scientific publications is discussed separately based on actual contributions.

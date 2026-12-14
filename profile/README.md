@@ -26,3 +26,5 @@ Stiamo studiando quanto di quel lavoro si possa fare direttamente sul telefono, 
 
 - [IA sul telefono](https://github.com/ariannalab/arianna-local-ai) · Quali passaggi richiedono davvero un modello di IA?
 - [HAO](https://github.com/ariannalab/arianna-hao-engine) · Come possiamo ricostruire le ragioni di una decisione presa lavorando con altre persone e assistenti di IA?
+
+[Come collaboriamo e riconosciamo i contributi](https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md)

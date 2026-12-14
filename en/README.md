@@ -7,3 +7,5 @@ We develop Arianna.ai in a private repository. This repository holds the public 
 ## Lab documents
 
 [Principles](MANIFESTO.md) · [Governance](GOVERNANCE.md) · [Roadmap](ROADMAP.md) · [Code of conduct](CODE_OF_CONDUCT.md) · [Security](SECURITY.md) · [License](../LICENSE)
+
+[How we collaborate and credit contributions](CONTRIBUTING.md)

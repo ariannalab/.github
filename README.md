@@ -7,3 +7,5 @@ Sviluppiamo Arianna.ai in una repository privata. Qui conserviamo il profilo pub
 ## Documenti del laboratorio
 
 [Principi](MANIFESTO.md) · [Governance](GOVERNANCE.md) · [Roadmap](ROADMAP.md) · [Codice di condotta](CODE_OF_CONDUCT.md) · [Sicurezza](SECURITY.md) · [Licenza](LICENSE)
+
+[Come collaboriamo e riconosciamo i contributi](CONTRIBUTING.md)

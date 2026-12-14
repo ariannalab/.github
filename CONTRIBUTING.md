@@ -1,29 +1,27 @@
-# Partecipa ad Arianna Lab
+# Collaborare con AriannaLab
 
-[English](en/CONTRIBUTING.md) · [Torna alla panoramica](README.md)
+[English](en/CONTRIBUTING.md) · [Il progetto](profile/README.md)
 
-Non serve iscriversi a un gruppo né saper programmare. Puoi cominciare con una prova di cinque minuti, una domanda o un’osservazione. Se il progetto non ti è ancora chiaro, [qui trovi la presentazione e chi cerchiamo](profile/README.md).
+Pubblichiamo le domande di ricerca, i metodi e i risultati. Sviluppiamo Arianna.ai in privato. Puoi leggere, provare la demo o mettere in discussione una nostra conclusione senza entrare in un gruppo.
 
-## Una prima prova in cinque minuti
+## Da dove cominciare
 
-1. Apri la [demo di Arianna.ai](https://arianna.pyragogy.org/) e scegli la vista **Assistito**. Usa soltanto i dati inventati che trovi nella demo.
-2. Immagina di avere una visita domani. Cerca un esame già presente. Riesci a capire quando è stato fatto e dove guarderesti per trovare il referto?
-3. Raccontaci un solo passaggio: dove hai cercato, cosa hai trovato e cosa ti aspettavi. Se non sei riuscito a entrare o a trovare l’esame, anche quello è un risultato utile.
+Nella [demo di Maria](https://arianna.pyragogy.org/) il medico richiede tre esami. Quale documento ti servirebbe per scrivere che Maria li ha fatti? Se il report ti lascia un dubbio, indicaci la frase e raccontaci come l’hai interpretata. Anche una domanda può cambiare una scelta di progetto.
 
-Esempio inventato: «Da telefono ho cercato in Esami. Ho visto il nome e la data, ma non ho capito dove aprire il referto. Mi aspettavo un pulsante nella stessa scheda.»
+Puoi scrivere nelle [discussioni](https://github.com/orgs/ariannalab/discussions) o [dal sito](https://arianna.pyragogy.org/partecipa/). Se hai trovato un problema riproducibile, [apri una segnalazione](https://github.com/ariannalab/.github/issues) con i passaggi, cosa è successo e cosa ti aspettavi. Per la sicurezza usa il [canale riservato](SECURITY.md).
 
-Se lavori in ambito sanitario, puoi fare la stessa prova dalla vista **Professionista**: scegli una voce del riepilogo e indica quale fonte controlleresti prima di usarla. Se ti occupi di ricerca, proponi come verificare che due persone ritrovino la stessa informazione e la stessa fonte.
+Usa solo esempi inventati. Lascia fuori referti reali, dati personali, credenziali, conversazioni private e registri di produzione.
 
-## Dove lasciare il contributo
+## Cosa ci impegniamo a restituire
 
-- **Non usi GitHub?** Parti dalla [pagina Partecipa](https://arianna.pyragogy.org/partecipa/), con gli spazi per assistiti e professionisti.
-- **Hai una domanda, un’idea o un feedback sulla demo?** Scrivi nelle [Discussioni](https://github.com/ariannalab/.github/discussions). Puoi usare l’italiano o l’inglese.
-- **Hai individuato un problema riproducibile o una modifica precisa?** Cerca prima tra le [segnalazioni già aperte](https://github.com/ariannalab/.github/issues). Se non c’è, aprine una indicando lo schermo, i passaggi, il risultato e quello atteso. Per un tema di sicurezza usa il [canale privato](SECURITY.md), non le segnalazioni pubbliche.
+Quando un contributo entra nel progetto, annotiamo che cosa ha cambiato, quando e perché. Colleghiamo la fonte pubblica e concordiamo con l’autore come riconoscerne il lavoro. Una conversazione può restare tale. Prima di pubblicare una sintesi di lavoro riservato chiediamo il consenso delle persone coinvolte e concordiamo testo e firma.
 
-**Non inviare dati sanitari reali, nomi, identificativi, credenziali, screenshot con dati personali o log di produzione.** Se vuoi raccontare un problema che conosci, ricrea la situazione con dati inventati.
+Pubblichiamo i risultati per tappe, compresi i tentativi falliti. Descriviamo metodo, fonti, limiti e domande aperte perché altri possano verificare il lavoro. Se hai usato un assistente IA, racconta cosa ha suggerito e come hai controllato il risultato.
 
-## Se vuoi proporre una modifica
+## Lavorare al prototipo
 
-Concorda il perimetro di una modifica sostanziale in una segnalazione prima di lavorarci. Per i contributi ai documenti pubblici, usa un fork o un branch dedicato e apri una pull request circoscritta. Aggiungi, quando pertinenti, prove riproducibili, fonti, limiti e l’eventuale contributo significativo di strumenti IA. Rispondi alle revisioni e conserva attribuzioni e avvisi dei progetti a monte. Per modifiche all’applicazione, confrontati prima con il laboratorio: il codice del prototipo non è in questa repository.
+Un contributo pubblico non dà accesso automatico al codice, agli appunti di ricerca o al diario. Quando da un contributo concreto nasce un lavoro comune, chi segue il progetto concorda con la persona l’obiettivo, i permessi necessari e quando rivederli. Contano il lavoro da svolgere e la fiducia costruita insieme. Alla fine dell’attività si revocano gli accessi concessi per quel compito. Un assistente non può autorizzarli.
+
+Per modifiche importanti ai documenti pubblici, discutiamo prima la proposta in una segnalazione. Presenta poi una pull request circoscritta, conservando i crediti e gli avvisi dei progetti di origine.
 
 Partecipare è volontario e non conferisce qualifiche cliniche. Segui il [codice di condotta](CODE_OF_CONDUCT.md). Salvo accordi separati, i contributi sono distribuiti secondo la [licenza della repository](LICENSE). Invia solo materiale per cui hai i diritti necessari; l’autorialità delle pubblicazioni scientifiche si discute separatamente sulla base dei contributi effettivi.

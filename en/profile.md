@@ -26,3 +26,5 @@ We’re studying how much of this work a phone can do while keeping the document
 
 - [On-device AI](https://github.com/ariannalab/arianna-local-ai) · Which steps actually need an AI model?
 - [HAO](https://github.com/ariannalab/arianna-hao-engine) · How can we retrace the reasons behind a decision made with peers and AI assistants?
+
+[How we collaborate and credit contributions](CONTRIBUTING.md)
