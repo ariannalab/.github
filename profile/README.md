@@ -38,10 +38,10 @@ La demo usa dati inventati e un report preparato da noi. Arianna non formula dia
 
 > **Gestire la complessità è la nostra responsabilità. La semplicità dell’esperienza la misura del nostro lavoro.**
 
-- **Arianna.ai** — Una persona vuole preparare una visita.
-- **AriannaLab** — Una persona vuole contribuire.
-- **HAO Learning** — Una persona vuole imparare.
-- **Second Brain** — Una persona vuole ritrovare un’intuizione.
-- **HAO Foundation** — Una persona vuole migliorare il metodo.
+- **Arianna.ai** — Per chi vuole preparare una visita.
+- **AriannaLab** — Per chi desidera contribuire.
+- **HAO Learning** — Per chi vuole imparare.
+- **Second Brain** — Per chi ha  bisogno di capire.
+- **HAO Foundation** — Per coloro che praticano il metodo.
 
-*Ogni nostro progetto comincia da una domanda che nasce dalla vita reale.*
+*Ogni nostro contributo comincia da una domanda che nasce dalla vita reale.*
