@@ -36,7 +36,7 @@ La demo usa dati inventati e un report preparato da noi. Arianna non formula dia
 
 ### La nostra filosofia progettuale
 
-> **La semplicità dell’esperienza umana è una responsabilità dell’architettura.**
+> **Governare la complessità è la nostra responsabilità. La semplicità dell’esperienza umana è la misura del nostro lavoro.**
 
 - **Arianna.ai** — Una persona vuole preparare una visita.
 - **AriannaLab** — Una persona vuole contribuire.
@@ -44,4 +44,4 @@ La demo usa dati inventati e un report preparato da noi. Arianna non formula dia
 - **Second Brain** — Una persona vuole ritrovare un’intuizione.
 - **HAO Foundation** — Una persona vuole migliorare il metodo.
 
-*Ogni nostro progetto comincia da un’intenzione umana.*
+*Ogni nostro progetto comincia da una domanda che nasce dalla vita reale.*

@@ -36,7 +36,7 @@ The demo uses fictional data and a report we wrote. Arianna does not diagnose co
 
 ### Our design philosophy
 
-> **Our architecture carries the responsibility of keeping the human experience simple.**
+> **Managing complexity is our responsibility. We measure the quality of our work by how simple the experience is for people.**
 
 - **Arianna.ai** — Someone wants to prepare for an appointment.
 - **AriannaLab** — Someone wants to contribute.
@@ -44,4 +44,4 @@ The demo uses fictional data and a report we wrote. Arianna does not diagnose co
 - **Second Brain** — Someone wants to rediscover an insight.
 - **HAO Foundation** — Someone wants to improve the method.
 
-*Every project we undertake begins with something a person wants to do.*
+*Every project we undertake begins with a question rooted in real life.*
