@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="344" height="28" viewBox="0 0 344 28" role="img" aria-label="#OpenResearch #Pyragogy #HAOLearning">
+  <title>AriannaLab · Open Research · Pyragogy · HAO Learning</title>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600" text-anchor="middle" fill="#144D44">
+    <g transform="translate(0 0)">
+      <rect x=".5" y=".5" width="122" height="27" rx="13.5" fill="#E9F5F0" stroke="#B9DAD0"/>
+      <text x="61.5" y="18.2"><tspan fill="#267668">#</tspan>OpenResearch</text>
+    </g>
+    <g transform="translate(131 0)">
+      <rect x=".5" y=".5" width="91" height="27" rx="13.5" fill="#FFF4D7" stroke="#E7C778"/>
+      <text x="46" y="18.2"><tspan fill="#93610F">#</tspan>Pyragogy</text>
+    </g>
+    <g transform="translate(231 0)">
+      <rect x=".5" y=".5" width="112" height="27" rx="13.5" fill="#E9F5F0" stroke="#B9DAD0"/>
+      <text x="56.5" y="18.2"><tspan fill="#267668">#</tspan>HAOLearning</text>
+    </g>
+  </g>
+</svg>

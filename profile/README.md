@@ -1,5 +1,6 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/branding/arianna-lab-banner.png" alt="AriannaLab · Open Continuity of Care" width="460">
+  <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/branding/arianna-lab-banner.png" alt="AriannaLab · Open Continuity of Care" width="460"><br>
+  <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/badges/identity.svg" alt="#OpenResearch · #Pyragogy · #HAOLearning" width="344">
 </p>
 
 ## Dieci anni di referti. Domani la visita.
