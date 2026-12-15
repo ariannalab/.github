@@ -1,30 +1,28 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/branding/arianna-lab-banner.png"
-       alt="Arianna Lab — Open Health Continuity Lab"
-       width="860" style="max-width: 100%; height: auto;">
+  <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/branding/arianna-lab-banner.png" alt="AriannaLab · Open Continuity of Care" width="460">
 </p>
 
-## Ten years of medical records. An appointment tomorrow. Where do you start?
+## Ten years of medical records. An appointment tomorrow.
 
-We’re building **Arianna.ai** to help people piece together their health history and decide what to bring to an appointment.
+> “On November 7 I was asked to have three blood tests. I can’t find the results.”
 
-In the demo, Maria prepares a report with her questions, past measurements and a note from a previous visit. One word matters. Her doctor *ordered* three tests. We would need another record to say she *had* them.
+Maria wants to work out what’s missing with her doctor. In Bergamo, Italy, we’re building **Arianna.ai** to help people find their records, piece together their health history and bring their unanswered questions to an appointment.
 
 <p align="center">
-  <a href="https://arianna.pyragogy.org/"><strong>Try Arianna.ai</strong></a> ·
-  <a href="https://doi.org/10.5281/zenodo.24889863">Read the manifesto</a> ·
-  <a href="https://github.com/ariannalab">Italiano</a>
+  <a href="https://arianna.pyragogy.org/"><img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/badges/en-demo.svg" width="140" height="38" alt="Try Arianna"></a> <a href="https://arianna.pyragogy.org/partecipa/"><img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/badges/en-partecipa.svg" width="118" height="38" alt="Take part"></a>
 </p>
 
-### Where we are
+### Will you read Maria’s report with us?
 
-We develop Arianna in-house. The code is private. The demo uses fictional data and a sample report we prepared. Arianna does not diagnose conditions or recommend treatment. Please keep real health data out of the demo.
+Open **Preparo la visita** in the Italian demo. The note on the last page says her doctor *ordered* three tests. If the summary said Maria *had* three tests, one word would change her story.
 
-We’re studying how much of this work a phone can do while keeping the documents on the device. That question is still open.
+**What would you ask Maria before handing her the report?** [Tell the lab](https://arianna.pyragogy.org/partecipa/). A single sentence is enough.
 
-### Research at AriannaLab
+### Two questions we’re exploring
 
-- [On-device AI](https://github.com/ariannalab/arianna-local-ai) · Which steps actually need an AI model?
-- [HAO](https://github.com/ariannalab/arianna-hao-engine) · How can we retrace the reasons behind a decision made with peers and AI assistants?
+- **[Arianna.ai](https://github.com/ariannalab/arianna-local-ai)** · How can Maria check each sentence while keeping her records on her phone?
+- **[HAO Learning](https://github.com/ariannalab/arianna-hao-engine)** · If your observation changes our minds today, how will someone joining tomorrow understand why?
 
-[How we collaborate and credit contributions](CONTRIBUTING.md)
+The demo uses fictional data and a report we wrote. The prototype’s code is private. Arianna does not diagnose conditions or recommend treatment. **Please leave out real health data.**
+
+[How we credit contributions](CONTRIBUTING.md) · [Manifesto on Zenodo](https://doi.org/10.5281/zenodo.24889863) · [Italiano](https://github.com/ariannalab)

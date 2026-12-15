@@ -1,30 +1,28 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/branding/arianna-lab-banner.png"
-       alt="Arianna Lab — Open Health Continuity Lab"
-       width="860" style="max-width: 100%; height: auto;">
+  <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/branding/arianna-lab-banner.png" alt="AriannaLab · Open Continuity of Care" width="460">
 </p>
 
-## Dieci anni di referti. Domani hai una visita. Da dove cominci?
+## Dieci anni di referti. Domani la visita.
 
-Con **Arianna.ai** vogliamo aiutare le persone a ricostruire la propria storia sanitaria e decidere cosa portare al medico.
+> «Il 7 novembre mi avevano chiesto tre esami del sangue. Non trovo i risultati.»
 
-Nella demo puoi seguire Maria mentre prepara la visita. Nel suo report trovi le domande che vuole fare, i dati raccolti nel tempo e la scheda di un incontro precedente. Una parola conta. Il medico aveva *richiesto* tre esami. Per dire che Maria li ha *fatti* serve un altro documento.
+Maria vuole capire insieme al medico che cosa manca. A Bergamo stiamo costruendo **Arianna.ai** per aiutare chi si prepara a una visita a ritrovare i documenti, ricostruire la propria storia e portare con sé le domande ancora aperte.
 
 <p align="center">
-  <a href="https://arianna.pyragogy.org/"><strong>Prova Arianna.ai</strong></a> ·
-  <a href="https://doi.org/10.5281/zenodo.24889863">Leggi il manifesto</a> ·
-  <a href="https://github.com/ariannalab/.github/blob/main/en/profile.md">English</a>
+  <a href="https://arianna.pyragogy.org/"><img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/badges/it-demo.svg" width="140" height="38" alt="Prova Arianna"></a> <a href="https://arianna.pyragogy.org/partecipa/"><img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/badges/it-partecipa.svg" width="118" height="38" alt="Partecipa"></a>
 </p>
 
-### A che punto siamo
+### Ci aiuti a rileggere il report di Maria?
 
-Sviluppiamo Arianna internamente. Il codice è privato. La demo usa dati inventati e un report di esempio preparato da noi. Arianna non formula diagnosi né suggerisce terapie. Non inserire dati sanitari reali.
+Nella demo apri **Preparo la visita**. La scheda nell’ultima pagina del report dice che il medico ha *richiesto* tre esami. Se nel riepilogo scrivessimo che Maria li ha *fatti*, una sola parola cambierebbe la sua storia.
 
-Stiamo studiando quanto di quel lavoro si possa fare direttamente sul telefono, lasciando i documenti sul dispositivo. È una domanda ancora aperta.
+**Quale domanda faresti a Maria prima di consegnarle il report?** [Scrivila al laboratorio](https://arianna.pyragogy.org/partecipa/). Basta una riga.
 
-### La ricerca di AriannaLab
+### Due domande su cui lavoriamo
 
-- [IA sul telefono](https://github.com/ariannalab/arianna-local-ai) · Quali passaggi richiedono davvero un modello di IA?
-- [HAO](https://github.com/ariannalab/arianna-hao-engine) · Come possiamo ricostruire le ragioni di una decisione presa lavorando con altre persone e assistenti di IA?
+- **[Arianna.ai](https://github.com/ariannalab/arianna-local-ai)** · Come può Maria controllare ogni frase del report senza far uscire i documenti dal telefono?
+- **[HAO Learning](https://github.com/ariannalab/arianna-hao-engine)** · Se oggi la tua osservazione ci fa cambiare idea, come potrà chi arriva domani ricostruirne il perché?
 
-[Come collaboriamo e riconosciamo i contributi](https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md)
+La demo usa dati inventati e un report preparato da noi. Il codice del prototipo è privato. Arianna non formula diagnosi né suggerisce terapie. **Non inserire dati sanitari reali.**
+
+[Come riconosciamo i contributi](https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md) · [Manifesto su Zenodo](https://doi.org/10.5281/zenodo.24889863) · [English](https://github.com/ariannalab/.github/blob/main/en/profile.md)

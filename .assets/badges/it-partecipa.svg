@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="118" height="38" viewBox="0 0 118 38" role="img" aria-label="Partecipa">
+  <title>Partecipa</title>
+  <rect x=".5" y=".5" width="117" height="37" rx="8" fill="#FBC34C" stroke="#DFAC3A"/>
+  <path d="M2 3h14v10H8l-5 3v-3H2zM6 8h6" transform="translate(11 10)" fill="none" stroke="#173D36" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="72" y="24" font-family="Arial, Helvetica, sans-serif" font-size="13" font-weight="bold" text-anchor="middle" fill="#173D36">Partecipa</text>
+</svg>
