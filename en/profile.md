@@ -31,3 +31,17 @@ Access to the Arianna.ai source code is currently limited to lab members working
 The demo uses fictional data and a report we wrote. Arianna does not diagnose conditions or recommend treatment. **Please leave out real health data.**
 
 [How we credit contributions](CONTRIBUTING.md) · [Manifesto on Zenodo](https://doi.org/10.5281/zenodo.24889863) · [Italiano](https://github.com/ariannalab)
+
+---
+
+### Our design philosophy
+
+> **Our architecture carries the responsibility of keeping the human experience simple.**
+
+- **Arianna.ai** — Someone wants to prepare for an appointment.
+- **AriannaLab** — Someone wants to contribute.
+- **HAO Learning** — Someone wants to learn.
+- **Second Brain** — Someone wants to rediscover an insight.
+- **HAO Foundation** — Someone wants to improve the method.
+
+*Every project we undertake begins with something a person wants to do.*

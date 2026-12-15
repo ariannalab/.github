@@ -31,3 +31,17 @@ Per ora il codice di Arianna.ai è riservato ai membri del laboratorio che lavor
 La demo usa dati inventati e un report preparato da noi. Arianna non formula diagnosi né suggerisce terapie. **Non inserire dati sanitari reali.**
 
 [Come riconosciamo i contributi](https://github.com/ariannalab/.github/blob/main/CONTRIBUTING.md) · [Manifesto su Zenodo](https://doi.org/10.5281/zenodo.24889863) · [English](https://github.com/ariannalab/.github/blob/main/en/profile.md)
+
+---
+
+### La nostra filosofia progettuale
+
+> **La semplicità dell’esperienza umana è una responsabilità dell’architettura.**
+
+- **Arianna.ai** — Una persona vuole preparare una visita.
+- **AriannaLab** — Una persona vuole contribuire.
+- **HAO Learning** — Una persona vuole imparare.
+- **Second Brain** — Una persona vuole ritrovare un’intuizione.
+- **HAO Foundation** — Una persona vuole migliorare il metodo.
+
+*Ogni nostro progetto comincia da un’intenzione umana.*
