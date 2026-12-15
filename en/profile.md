@@ -13,17 +13,21 @@ Maria wants to work out what’s missing with her doctor. In Bergamo, Italy, we�
   <a href="https://arianna.pyragogy.org/"><img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/badges/en-demo.svg" width="140" height="38" alt="Try Arianna"></a> <a href="https://arianna.pyragogy.org/partecipa/"><img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/badges/en-partecipa.svg" width="118" height="38" alt="Take part"></a>
 </p>
 
-### Will you read Maria’s report with us?
+### How can you help?
 
-Open **Preparo la visita** in the Italian demo. The note on the last page says her doctor *ordered* three tests. If the summary said Maria *had* three tests, one word would change her story.
+Open **Preparo la visita** in the demo and read Maria’s report. The note on the last page says her doctor *ordered* three tests. If the summary said Maria *had* them, one word would change her story.
 
-**What would you ask Maria before handing her the report?** [Tell the lab](https://arianna.pyragogy.org/partecipa/). A single sentence is enough.
+- **Reading as Maria or someone who cares for her?** [Tell us](https://arianna.pyragogy.org/partecipa/) which question you’d put first.
+- **Working in healthcare?** [What’s missing](https://arianna.pyragogy.org/partecipa/) from the report that you’d want to know before meeting Maria?
+- **Want to work on the code?** [Join the discussion](https://github.com/orgs/ariannalab/discussions) and tell us what you’d like to build, even if it’s just a small change.
+
+Access to the Arianna.ai source code is currently limited to lab members working on implementation. We’ll release it publicly once the software is stable.
 
 ### Two questions we’re exploring
 
 - **[Arianna.ai](https://github.com/ariannalab/arianna-local-ai)** · How can Maria check each sentence while keeping her records on her phone?
 - **[HAO Learning](https://github.com/ariannalab/arianna-hao-engine)** · If your observation changes our minds today, how will someone joining tomorrow understand why?
 
-The demo uses fictional data and a report we wrote. The prototype’s code is private. Arianna does not diagnose conditions or recommend treatment. **Please leave out real health data.**
+The demo uses fictional data and a report we wrote. Arianna does not diagnose conditions or recommend treatment. **Please leave out real health data.**
 
 [How we credit contributions](CONTRIBUTING.md) · [Manifesto on Zenodo](https://doi.org/10.5281/zenodo.24889863) · [Italiano](https://github.com/ariannalab)
