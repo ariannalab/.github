@@ -13,6 +13,20 @@ Maria vuole capire insieme al medico che cosa manca. A Bergamo stiamo costruendo
   <a href="https://arianna.pyragogy.org/"><img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/badges/it-demo.svg" width="140" height="38" alt="Prova Arianna"></a> <a href="https://arianna.pyragogy.org/partecipa/"><img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/badges/it-partecipa.svg" width="118" height="38" alt="Partecipa"></a>
 </p>
 
+### Cosa stiamo costruendo
+
+Arianna.ai è un prototipo per tenere insieme la storia di salute di una persona, anche quando cambiano le visite e chi la segue. Due dashboard mostrano come la stessa storia può servire a due persone.
+
+- **Assistito** — Organizza referti, misure e domande e decide cosa portare alla prossima visita.
+- **Professionista** — Può leggere una sintesi e risalire alle fonti disponibili.
+
+Studiamo quanto di questo lavoro si possa fare direttamente sul dispositivo della persona. La condivisione tra le due viste e l’utilità nella pratica clinica restano da verificare.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/screenshots/Confronto_viste.webp" alt="Arianna.ai · Dashboard Assistito e Professionista" width="780">
+  <br><em>Le due viste del prototipo, con dati inventati.</em>
+</p>
+
 ### Come puoi dare una mano?
 
 Nella demo apri **Preparo la visita** e leggi il report di Maria. La scheda in fondo dice che il medico ha *richiesto* tre esami. Scrivere che Maria li ha *fatti* cambierebbe la sua storia.

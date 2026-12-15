@@ -13,6 +13,20 @@ Maria wants to work out what’s missing with her doctor. In Bergamo, Italy, we�
   <a href="https://arianna.pyragogy.org/"><img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/badges/en-demo.svg" width="140" height="38" alt="Try Arianna"></a> <a href="https://arianna.pyragogy.org/partecipa/"><img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/badges/en-partecipa.svg" width="118" height="38" alt="Take part"></a>
 </p>
 
+### What we’re building
+
+Arianna.ai is a prototype for keeping a person’s health history connected across visits. The two dashboards show how the same story can serve two people.
+
+- **Patient** — Organise records, measurements and questions, and decide what to bring to the next appointment.
+- **Healthcare professional** — Read a concise summary and trace its statements back to the available sources.
+
+We’re studying how much of this work can happen on the person’s own device. Sharing between the two views and their use in clinical practice still need to be tested.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/ariannalab/.github/main/.assets/screenshots/Confronto_viste.webp" alt="Arianna.ai · Patient and healthcare professional dashboards" width="780">
+  <br><em>The two prototype views, using fictional data.</em>
+</p>
+
 ### How can you help?
 
 Open **Preparo la visita** in the demo and read Maria’s report. The note on the last page says her doctor *ordered* three tests. If the summary said Maria *had* them, one word would change her story.
