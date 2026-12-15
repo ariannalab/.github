@@ -36,7 +36,7 @@ La demo usa dati inventati e un report preparato da noi. Arianna non formula dia
 
 ### La nostra filosofia progettuale
 
-> **Governare la complessità è la nostra responsabilità. La semplicità dell’esperienza umana è la misura del nostro lavoro.**
+> **Governare la complessità è la nostra responsabilità. La semplicità dell’esperienza la misura del nostro lavoro.**
 
 - **Arianna.ai** — Una persona vuole preparare una visita.
 - **AriannaLab** — Una persona vuole contribuire.
